@@ -26,6 +26,8 @@ FOOT = f'© {YEAR} Paula · IGCSE & A Level Tutor · For personal use only — p
 ap = argparse.ArgumentParser()
 ap.add_argument('subject', help='e.g. chemistry (page folder igcse-<subject>-notes)')
 ap.add_argument('--out', required=True)
+ap.add_argument('--with-html', action='store_true',
+                help="READ ME also describes '4 Interactive Notes (personal copy).html' (added per buyer by the Order Maker)")
 a = ap.parse_args()
 OUT = os.path.abspath(os.path.expanduser(a.out))
 if OUT == REPO or OUT.startswith(REPO + os.sep):
@@ -431,6 +433,21 @@ open(os.path.join(VAULT, start + '.md'), 'w').write('\n'.join(idx))
 
 # ------------------------------------------------------------------ README + zip
 total_pages = sum(len(fitz.open(s['pdf'])) for s in sections)
+pp_page = os.path.join(REPO, 'resources', SLUG.replace('-notes', '-past-papers'), 'index.html')
+PPQ = (open(pp_page).read() if os.path.exists(pp_page) else page).count('class="pp-ref"')
+HTML_ITEM = (f'''
+• 4 Interactive Notes (personal copy).html
+   An interactive version of the notes made just for you (your name is on it), which opens in any web browser
+   with no internet needed: a sidebar to jump between topics, the diagrams, and''' +
+   (f''' {PPQ} topical past-paper questions with
+   full-mark model answers (tap "Show answer" to check yourself).''' if PPQ else ' every worked example.') + '''
+   Best for: revising on your phone or laptop, and practising exam questions topic by topic.
+''') if a.with_html else ''
+FORMATS = 'four formats' if a.with_html else 'three formats'
+SAME_NOTES = ('All four contain the same notes (the interactive version adds the past-paper questions), so use whichever suits you.'
+              if a.with_html and PPQ else f'The {FORMATS} contain the same notes, so use whichever suits you.')
+HTML_OPEN = ('• Interactive Notes (.html): double-click it, or open it in Chrome, Safari or Edge. On a phone, open it from\n'
+             '  the Files app and choose Chrome or Safari if asked. No internet needed.\n') if a.with_html else ''
 readme = f'''IGCSE {SUBJECT.upper()} STUDY PACK  ·  Cambridge IGCSE {SUBJECT} {CODE}  ·  {YEARS} syllabus
 Written by Paula, IGCSE, GCSE & A Level Tutor (Kuala Lumpur)
 ==========================================================================================
@@ -451,13 +468,13 @@ WHAT'S INSIDE
 • 3 {SUBJECT} {CODE} Obsidian Vault (folder)
    The same notes as {len(sections)} linked Markdown notes plus a "Start Here" page, with the diagrams as images.
    Best for: students who like to edit, highlight, add their own notes and link ideas together.
-
-The three formats contain the same notes, so use whichever suits you.
+{HTML_ITEM}
+{SAME_NOTES}
 
 HOW TO OPEN THE FILES
 ---------------------
 • First, unzip (extract) the pack. On a phone: open the .zip in the Files app and tap Extract/Unzip.
-• PDFs: open with any PDF reader (phone, tablet, laptop). To write on them, import into GoodNotes, Notability,
+{HTML_OPEN}• PDFs: open with any PDF reader (phone, tablet, laptop). To write on them, import into GoodNotes, Notability,
   Samsung Notes, OneNote or Xodo. The PDFs print normally.
 • Obsidian: download Obsidian (free) from obsidian.md, choose "Open folder as vault", and pick the
   "{SUBJECT} {CODE} Obsidian Vault" folder. Start with "{start}".
