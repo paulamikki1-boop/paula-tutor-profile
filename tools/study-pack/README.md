@@ -13,7 +13,8 @@ pack always matches the checked website notes:
 - `2 Detailed Notes/`: one PDF per section (Exam Guide, topics, Illustrated Examples), spacious, own cover.
 - `3 <Subject> <code> Obsidian Vault/`: one Markdown note per section, a Start Here index, prev/next and `[[links]]`,
   `#supplement` tags, callouts for tips/mistakes/examples, diagrams rendered to PNG in `assets/`.
-- `READ ME FIRST.txt`: what each file is and how to open it.
+- `READ ME FIRST.txt`: what each file is and how to open it. With `--with-html` it also describes
+  `4 Interactive Notes (personal copy).html`, which the Order Maker adds per buyer.
 
 Every PDF page has a faint "© Paula · IGCSE Tutor" watermark, a footer "© <year> Paula … personal use only" and page
 numbers. PDFs open **without a password** (owner's choice); printing is allowed, copying/editing is switched off with a
