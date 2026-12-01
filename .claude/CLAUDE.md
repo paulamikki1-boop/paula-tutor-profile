@@ -82,8 +82,8 @@ it sets how to plan, split the work into steps, check the result in a browser an
     reviewed). Headings keep the old (pre-2027) sub-topic numbers the papers were set on; a `.syl-tag` beside each heading
     gives the 2027–2029 number where it differs. Papers/mark schemes/examiner reports came from pastpapers.papacambridge.com.
     Paper 1 (MCQ) not covered. "Get it marked" links → marking page.
-  - `resources/igcse-accounting-notes/` (0452 NEW syllabus 2027–2029: exam technique, 7 topics, 30 worked examples + "Illustrated Examples" section `#illustrated` (8 original examples, 11 inline SVG diagrams) + "Past-Paper Examples" sidebar group `#pp-t1`…`#pp-t7` (one section per syllabus topic; 40 real 0452 Paper 2 questions 2023–2025, verbatim + cited, 64 original SVG diagrams, original model answers; figures checked against the mark schemes. Note: `extract_questions.py` mislabels some Paper 2 question numbers (e.g. M/J/25 Jasmine is Q3 not Q4), so always take numbers from the printed paper; some column headings that wrap across lines in the PDF are not quoted verbatim, and a few advice answers use extra figures worked out from the paper, labelled as such). Full QC pass done Nov 2026 (every calculation re-worked, explanations corrected), then aligned with the official 2027–2029 syllabus PDF (owner uploaded it): syllabus terminology in the original notes (statement of profit or loss, allowance for irrecoverable debts, owner’s equity, uncredited deposits, statement of changes in equity), the ten syllabus ratios with syllabus formulas (ROCE = profit before interest ÷ capital employed), Paper 1 40 MCQs/1h30/30% and Paper 2 five 20-mark questions/1h45/70%, the 16 syllabus command words, and every topic bullet covered (incl. revaluation method, 7.3 data storage). Past-paper answers keep the older papers’ wording, with a note;
-    `table.ledger` / `table.statement` layouts, `ledger colsN` adds the Dr/Cr divider; sidebar sub-topics: each syllabus topic has an arrow toggle + `.subnav` list of its h3s (ids `st-<section>-<n>`, e.g. `#st-procedures-2` deep-links), inline list for the open topic, hover flyout on desktop, scroll-spy highlight. `tools/build-search-index.py` links search hits to `st-` anchors)
+  - `resources/igcse-accounting-notes/` (0452 NEW syllabus 2027–2029: exam technique, 7 topics, 30 worked examples + "Illustrated Examples" section `#illustrated` (8 original examples, 11 inline SVG diagrams) + "Past-Paper Examples" sidebar group `#pp-t1`…`#pp-t7` (one section per syllabus topic; 55 real 0452 Paper 2 questions 2023–2026 (15 from F/M and M/J 2026 added Nov 2026; M/J 2026 Papers 21 and 23 are identical, cited as /21/), verbatim + cited, 83 original SVG diagrams, original model answers; figures checked against the mark schemes, new ones independently reviewed. Headings are numbered "Past paper 1…55" in page order; to add questions, insert blocks before each section's `p.pp-credit` and renumber. Note: `extract_questions.py` mislabels some Paper 2 question numbers (e.g. M/J/25 Jasmine is Q3 not Q4), so always take numbers from the printed paper; some column headings that wrap across lines in the PDF are not quoted verbatim, and a few advice answers use extra figures worked out from the paper, labelled as such). Full QC pass done Nov 2026 (every calculation re-worked, explanations corrected), then aligned with the official 2027–2029 syllabus PDF (owner uploaded it): syllabus terminology in the original notes (statement of profit or loss, allowance for irrecoverable debts, owner’s equity, uncredited deposits, statement of changes in equity), the ten syllabus ratios with syllabus formulas (ROCE = profit before interest ÷ capital employed), Paper 1 40 MCQs/1h30/30% and Paper 2 five 20-mark questions/1h45/70%, the 16 syllabus command words, and every topic bullet covered (incl. revaluation method, 7.3 data storage). Past-paper answers keep the older papers’ wording, with a note;
+    `table.ledger` / `table.statement` layouts, `ledger colsN` adds the Dr/Cr divider; sidebar sub-topics: every sidebar item (7 notes topics, 4 worked-answer sections, Illustrated, the 7 past-paper sections) has an arrow toggle + `.subnav` list of its h3s (ids `st-<section>-<n>`, e.g. `#st-procedures-2`, `#st-pp-t5-15` deep-link; past-paper/answer h3 ids go by position, so they shift if blocks are inserted), inline list for the open topic, hover flyout on desktop, scroll-spy highlight. `tools/build-search-index.py` links search hits to `st-` anchors)
   - `resources/igcse-business-notes/` (**Cambridge IGCSE Business 0264**, 2027–2029 syllabus **version 2** (owner uploaded it,
     Nov 2026; `/Images/718123-2027-2029-syllabus.pdf`), which replaced Business Studies 0450; 2027 specimen mark schemes
     `/Images/718522-…` (P1) and `/Images/718525-…` (P2) from cambridgeinternational.org). Page title "IGCSE Business Notes".
@@ -135,7 +135,7 @@ it sets how to plan, split the work into steps, check the result in a browser an
   Biology and Business notes, Chemistry/Economics/Physics past-papers pages). It hides each past-paper answer behind a
   "Show answer" button (question = first bold-only paragraph in the `example-block`; Accounting's multi-part blocks get one
   button per bold "(a)…" part) plus its "Why this scores" box, and adds one "Show all answers" switch per section;
-  printing shows everything. `make_offline.py` pastes it into offline copies. Any new past-paper page must load it.
+  printing shows everything. A `div.pp-stimulus` between two parts stays visible (it ends the previous part's answer). `make_offline.py` pastes it into offline copies. Any new past-paper page must load it.
 - Search: `resources/search.js` + `resources/search-index.json` (hits link to `st-`/`pp-` h3 anchors). **Rebuild after editing notes:** `python3 tools/build-search-index.py`.
   New notes page → add to `PAGES` in that script and include `<script src="../search.js"></script>`.
 - `sitemap.xml`, `DEPLOY.md` (structure + search instructions).
@@ -165,6 +165,11 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   never commit them.
 - Built with Playwright/Chromium HTML→PDF (`page.pdf`, A4) + PyMuPDF for page numbers, watermark and encryption. The build
   scripts lived in a temporary session folder and are NOT in the repo; recreate from the notes pages' HTML if needed.
+- **Study pack builder (Nov 2026):** `tools/study-pack/build_study_pack.py <subject> --out <dir outside repo>` builds Compact PDF +
+  one Detailed PDF per section + Obsidian vault + READ ME FIRST.txt + zip straight from the live notes page (see its README).
+  Owner chose no open-password; copy/edit blocked, © watermark/footer, no website mentions, past papers left out.
+  Chemistry pack built 28 Nov 2026 (compact 83 pp, detailed 14 PDFs/122 pp, vault 15 notes/17 diagrams) with a Shopee
+  listing text + two 1080² listing images (made outside the repo, sent to the owner).
 
 ## Offline personal copies (selling on Shopee)
 - `tools/offline-edition/make_offline.py <subject> --buyer "Name" --order N --out <folder outside repo>` makes one
@@ -175,7 +180,10 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   never mention or link to the free site (no Resources/Marking/Shop, no "free notes", no marking card) — script enforces it.
 - **Order Maker** (`tools/offline-edition/build_order_maker.py --out <dir>`): one ~3 MB `Order-Maker.html` the owner keeps on her
   laptop; makes buyer copies in the browser with no tokens (identical to make_offline.py output). Rebuild and send it to her
-  whenever notes change (shows its build date).
+  whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,
+  when "Full study pack" is ticked, saves one zip per buyer: pack + `4 Interactive Notes (personal copy).html` (owner chose
+  option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). ~15 MB.
+  Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
   Registered Business (SSM) — owner to confirm her shop status. Delivery = send the file/link per order.
 
