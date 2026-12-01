@@ -84,11 +84,27 @@ it sets how to plan, split the work into steps, check the result in a browser an
     Paper 1 (MCQ) not covered. "Get it marked" links → marking page.
   - `resources/igcse-accounting-notes/` (0452 NEW syllabus 2027–2029: exam technique, 7 topics, 30 worked examples + "Illustrated Examples" section `#illustrated` (8 original examples, 11 inline SVG diagrams) + "Past-Paper Examples" sidebar group `#pp-t1`…`#pp-t7` (one section per syllabus topic; 40 real 0452 Paper 2 questions 2023–2025, verbatim + cited, 64 original SVG diagrams, original model answers; figures checked against the mark schemes. Note: `extract_questions.py` mislabels some Paper 2 question numbers (e.g. M/J/25 Jasmine is Q3 not Q4), so always take numbers from the printed paper; some column headings that wrap across lines in the PDF are not quoted verbatim, and a few advice answers use extra figures worked out from the paper, labelled as such). Full QC pass done Nov 2026 (every calculation re-worked, explanations corrected), then aligned with the official 2027–2029 syllabus PDF (owner uploaded it): syllabus terminology in the original notes (statement of profit or loss, allowance for irrecoverable debts, owner’s equity, uncredited deposits, statement of changes in equity), the ten syllabus ratios with syllabus formulas (ROCE = profit before interest ÷ capital employed), Paper 1 40 MCQs/1h30/30% and Paper 2 five 20-mark questions/1h45/70%, the 16 syllabus command words, and every topic bullet covered (incl. revaluation method, 7.3 data storage). Past-paper answers keep the older papers’ wording, with a note;
     `table.ledger` / `table.statement` layouts, `ledger colsN` adds the Dr/Cr divider; sidebar sub-topics: each syllabus topic has an arrow toggle + `.subnav` list of its h3s (ids `st-<section>-<n>`, e.g. `#st-procedures-2` deep-links), inline list for the open topic, hover flyout on desktop, scroll-spy highlight. `tools/build-search-index.py` links search hits to `st-` anchors)
-  - `resources/igcse-business-notes/` (0450: exam technique, 6 topics (1.1–6.3), Key Formulas page, 3 model-answer sections with
-    original cases — Siti's Batik Studio, Arjun's FixIt, KL Scoot, BrewHaus — 4 SVG diagrams; notes also flag Edexcel 4BS1 / OxfordAQA 9225)
-    plus "Topical Past Papers" sidebar group: `#pp-unit1`…`#pp-unit6` (148 questions across 25 sub-topics 1.1–6.3, `h3#pp-3-3` etc.).
+  - `resources/igcse-business-notes/` (**Cambridge IGCSE Business 0264**, 2027–2029 syllabus **version 2** (owner uploaded it,
+    Nov 2026; `/Images/718123-2027-2029-syllabus.pdf`), which replaced Business Studies 0450; 2027 specimen mark schemes
+    `/Images/718522-…` (P1) and `/Images/718525-…` (P2) from cambridgeinternational.org). Page title "IGCSE Business Notes".
+    Exam Technique `#exam-technique` (P1 Short Answer & Data Response and P2 Case Study, each 1h30, 80 marks, 50%, four
+    compulsory 20-mark questions; P1 parts (a) 2 · (b) 4 · (c) 6 · (d) 8 per the specimen, (d) point-marked 2 K + 2 App + 2 An
+    + 2 Eval; P2 (a) 8 · (b) 12 levels-marked L1 1–4 / L2 5–8 / L3 9–12; AO weights 35/30/22/13 (P1 40/30/20/10, P2 30/30/25/15);
+    the **8** syllabus command words). Six topics whose h3s are exactly the syllabus sub-topics (1.1–6.5: e.g. 2.1 HRM,
+    2.4 Motivating employees, 4.2 Technology, 4.3 Sustainable production, 3.4 Legal controls, 6.4 Ethics, 6.5 Pressure groups)
+    with h4s for each 1.1.1-style sub-sub-topic. Full QC + syllabus alignment done Dec 2026 (every calculation re-worked,
+    every bullet covered, independently reviewed); off-syllabus items tagged `key-term bg-term` "Background" /
+    `.background-note` (specialisation, PED, TQM, delayering, debt factoring, exchange-rate calculations, etc.).
+    Key Formulas `#formulas` = the syllabus formula list (p.23–24) with worked examples. "Illustrated Examples"
+    `#illustrated` (12 original worked examples, two per topic, 13 SVGs drawn to scale). 3 model-answer sections with
+    original cases (Siti's Batik Studio, Arjun's FixIt, KL Scoot, BrewHaus) in the 0264 [2]/[4]/[6]/[8]/[12] format.
+    "Topical Past Papers" sidebar group: `#pp-unit1`…`#pp-unit6` (148 questions across 25 sub-topics, `h3#pp-3-3` etc.).
     Real 0450 Paper 1 (11/12/13) and Paper 2 case-study (21/22/23, stimulus quoted from the insert) questions 2020–2025,
-    verbatim + cited, original answers, most sub-topics include a 6-mark (e) or 12-mark (b); "Get it marked" links → marking page.
+    verbatim + cited, original answers, 45 "Revision diagram (not required by the question)" SVGs (Dec 2026, reviewed);
+    headings keep the old 0450 sub-topic numbers with a `.syl-tag` giving the 0264 number; questions on content not in 0264
+    carry a "Background for 2027–29" tag; "Get it marked" links → marking page. Sidebar sub-topics as on Chemistry (arrow
+    toggle, hover flyout, scroll-spy; same JS): notes h3 ids `st-<section>-<n>` (e.g. `#st-operations-4` = 4.4), past-paper
+    units list their `pp-` h3s. Figures with viewBox ≥ 440 wide get `.diagram.wide`.
   - `resources/igcse-physics-notes/` (0625, 2026–2028, official syllabus **version 2**, Dec 2025; all six topics, one section per
     sub-topic: 1.1–1.8 Motion/forces/energy (ids `physical-quantities`, `motion`, `mass-weight`, `density`, `forces`, `turning-effect`,
     `momentum`, `energy-work-power`, `energy-resources`, `pressure`), 2.1–2.3 Thermal, 3.1–3.4 Waves, 4.1–4.5 Electricity & magnetism
@@ -172,7 +188,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
 - Owner to confirm dates: tutoring since 2020 vs 2021; A Level certificate shows June 2022 series.
 - Official syllabus PDFs can be downloaded from the subject
   page on cambridgeinternational.org (link "2026-2028 syllabus" → `/Images/<id>-2026-2028-syllabus.pdf`).
-- Business notes: paper layout described is the 0450 format (P1 4×20: 2/2/4/6/6; P2 case 4×20: 8/12) — check against the
-  current syllabus year. Owner's sample questions were OxfordAQA 9225 style; model answers use original cases, not past-paper text.
+- Business notes now follow 0264 (P1 4×20: 2/4/6/8; P2 case 4×20: 8/12). No real 0264 papers exist yet (first exams 2027);
+  when they appear, past-paper sections could add them. Owner's sample questions were OxfordAQA 9225 style; model answers use original cases.
 - Possible next: Physics PDFs, Maths notes, Business PDFs, Economics detailed PDFs, custom domain
   (Cloudflare Pages or Netlify), Accounting on the marking page, store name (top picks: "Notes by Paula", "A* Starts Here").
