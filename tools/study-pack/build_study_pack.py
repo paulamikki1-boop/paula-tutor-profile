@@ -202,8 +202,18 @@ def finish_pdf(path, title, skip_first=True):
     os.replace(tmp, path)
 
 def section_pages(path, first=0):
-    """first page (1-based) of each section, found by its h2 text (search starts after the cover/contents)."""
+    """first page (1-based) of each section. Chromium keeps the contents links' targets (#sec-<id>) as named
+    destinations, which give the exact page; searching for the h2 text is only a fallback (a short title such as
+    "Enzymes" or "Drugs" also appears in the text of earlier topics, which put the wrong number in the contents)."""
     d = fitz.open(path)
+    try:
+        names = d.resolve_names()
+    except Exception:
+        names = {}
+    if all(f'sec-{s["id"]}' in names for s in sections):
+        out = [names[f'sec-{s["id"]}']['page'] + 1 for s in sections]
+        d.close()
+        return out
     out, start = [], first
     for s in sections:
         key = re.sub(r'\s+', ' ', s['title'])[:40]
@@ -285,7 +295,11 @@ def inline(node):
         elif 'key-term' in cls:
             out.append(' *(Background)* ' if 'bg-term' in cls else ' *(Supplement)* #supplement ')
         elif ch.name in ('strong', 'b'):
-            t = inline(ch).strip(); out.append(f'**{t}**' if t else '')
+            ch = ch.__copy__()                                # a Supplement/Background tag inside bold goes in front of it
+            tags = [inline(BeautifulSoup(f'<x>{k}</x>', 'lxml').x) for k in ch.select('.key-term')]
+            for k in ch.select('.key-term'):
+                k.decompose()
+            t = inline(ch).strip(); out.append(''.join(tags) + (f'**{t}**' if t else ''))
         elif ch.name in ('em', 'i'):
             t = inline(ch).strip(); out.append(f'*{t}*' if t else '')
         elif ch.name in ('sub', 'sup'):
@@ -317,6 +331,16 @@ def figure(fig):
     shutil.copy(os.path.join(figdir, f), os.path.join(VAULT, 'assets', new))
     cap = fig.find('figcaption')
     return [f'![[{new}]]'] + ([f'*{inline(cap).strip()}*'] if cap else []) + ['']
+
+def bold(tag, after=''):
+    """**text** for a label, with any Supplement/Background tag placed in front of the bold, not inside it."""
+    if tag is None:
+        return f'**{after}**' if after else ''
+    t = inline(tag).strip()
+    tags = re.findall(r'\s*\*\((?:Supplement|Background)\)\*\s*(?:#supplement)?\s*', t)
+    for x in tags:
+        t = t.replace(x, ' ', 1)
+    return ' '.join(x.strip() for x in tags) + (' ' if tags else '') + f'**{t.strip()}{after}**'
 
 INLINE_TAGS = {'strong', 'b', 'em', 'i', 'sub', 'sup', 'a', 'span', 'br', 'code', 'small', 'u'}
 
@@ -394,13 +418,13 @@ def blocks(el, depth=0):
         elif cls == 'conventions':
             for it in ch.select('.convention-item'):
                 lab = it.select_one('.conv-label'); val = it.select_one('.conv-value')
-                L.append(f'- **{inline(lab).strip() if lab else ""}:** {inline(val).strip() if val else ""}')
+                L.append(f'- {bold(lab, ":")} {inline(val).strip() if val else ""}')
             L.append('')
         elif cls == 'structure-card':
             for st in ch.select('.step'):
                 num = st.select_one('.step-num'); sc = st.select_one('.step-content')
-                t = sc.find('strong'); body = sc.find('span')
-                L.append(f'{num.get_text(strip=True) if num else "-"}. **{inline(t).strip() if t else ""}** — {inline(body).strip() if body else ""}')
+                t = sc.find('strong', recursive=False); body = sc.find('span', recursive=False)   # not the Supplement tag inside <strong>
+                L.append(f'{num.get_text(strip=True) if num else "-"}. {bold(t)} — {inline(body).strip() if body else ""}')
             L.append('')
         elif cls == 'mnemonic':
             L += ['> ' + ' '.join(inline(sp).strip() for sp in ch.find_all('span', recursive=False)), '']
@@ -513,14 +537,20 @@ with zipfile.ZipFile(zpath, 'w', zipfile.ZIP_DEFLATED) as z:
 shutil.rmtree(work, ignore_errors=True)
 
 # no website mentions anywhere in the pack
-bad = []
+bad, leak = [], []
 for dp, dn, fn in os.walk(ROOT):
     for f in fn:
         p = os.path.join(dp, f)
         txt = open(p, errors='ignore').read() if f.endswith(('.md', '.txt')) else ''.join(pg.get_text() for pg in fitz.open(p)) if f.endswith('.pdf') else ''
-        if re.search(r'github\.io|paulamikki1-boop|free (notes|revision)|resources/|marking|payhip', txt, re.I):
+        # "marking" alone is ordinary Biology wording ("marking point", "marking pathogens"); look for the marking service
+        if re.search(r'github\.io|paulamikki1-boop|free (notes|revision)|resources/|/marking|marking (page|service)|'
+                     r'get (it|this|your \w+) marked|payhip', txt, re.I):
             bad.append(f)
+        if re.search(r'UCLES|\b0\d{3}/\d{2}/[A-Z]/[A-Z]/\d{2}\b|Topical Past Papers', txt):
+            leak.append(f)                                    # past papers must stay out of the pack
 print(f'{zpath}  ({os.path.getsize(zpath) // 1024} KB)')
 print(f'compact: {len(fitz.open(cpath))} pages; detailed: {len(sections)} PDFs, {total_pages} pages; vault: {len(sections) + 1} notes, {len(fig_files)} diagrams')
 if bad:
     print('WARNING: website mentions in', bad)
+if leak:
+    print('WARNING: past-paper material in', leak)

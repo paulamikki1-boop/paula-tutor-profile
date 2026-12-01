@@ -170,6 +170,10 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   Owner chose no open-password; copy/edit blocked, © watermark/footer, no website mentions, past papers left out.
   Chemistry pack built 28 Nov 2026 (compact 83 pp, detailed 14 PDFs/122 pp, vault 15 notes/17 diagrams) with a Shopee
   listing text + two 1080² listing images (made outside the repo, sent to the owner).
+  Biology pack built 1 Dec 2026 (compact 95 pp, detailed 23 PDFs/147 pp, vault 24 notes/10 diagrams; the other 62 Biology
+  SVGs are past-paper diagrams, left out) + Shopee listing/images. Contents page numbers now come from the PDF's named
+  destinations (text search put short titles like "Enzymes" on the wrong page). The website check ignores ordinary
+  "marking point" wording and also flags past-paper material (UCLES, paper references).
 
 ## Offline personal copies (selling on Shopee)
 - `tools/offline-edition/make_offline.py <subject> --buyer "Name" --order N --out <folder outside repo>` makes one
@@ -182,7 +186,8 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   laptop; makes buyer copies in the browser with no tokens (identical to make_offline.py output). Rebuild and send it to her
   whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,
   when "Full study pack" is ticked, saves one zip per buyer: pack + `4 Interactive Notes (personal copy).html` (owner chose
-  option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). ~15 MB.
+  option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). Current build:
+  `--packs chemistry,biology` (~27 MB, Dec 2026); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
   Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
   Registered Business (SSM) — owner to confirm her shop status. Delivery = send the file/link per order.

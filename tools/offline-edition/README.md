@@ -45,4 +45,5 @@ and "Full study pack" is ticked, the browser writes one zip per buyer:
 `IGCSE-<Subject>-Study-Pack-<Buyer>-<order>.zip` = the pack (Compact PDF, Detailed PDFs, Obsidian vault, READ ME) plus
 `4 Interactive Notes (personal copy).html` (the named web copy, identical to `make_offline.py`, past papers included by
 the owner's choice). Tested: every CRC checks, the web copy is byte-identical, subjects without a pack still give the web
-copy only. With the Chemistry pack the Order Maker is about 15 MB.
+copy only. With the Chemistry pack the Order Maker is about 15 MB; with `--packs chemistry,biology` about 27 MB
+(tested Dec 2026 offline with a name containing quotes, &, <, %, ! and accents).
