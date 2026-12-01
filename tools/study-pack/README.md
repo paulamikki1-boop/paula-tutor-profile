@@ -24,3 +24,7 @@ be resold). The script checks that nothing mentions the free website. Format con
 Uses the notes page's own CSS (screen look, shadows removed so files stay small), the DM fonts from
 `tools/offline-edition/fonts/`, Playwright/Chromium for HTML→PDF and PNG, PyMuPDF for stamps, bookmarks and permissions.
 Never commit the output (paid product).
+
+Tested on Chemistry and Biology. The contents page numbers come from the PDF's named destinations (`#sec-<id>`), so a
+short title that also appears in earlier text cannot land on the wrong page. The final check prints a WARNING if any file
+mentions the website or contains past-paper material (UCLES, paper references such as 0610/42/M/J/24).
