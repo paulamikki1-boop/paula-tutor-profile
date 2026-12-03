@@ -162,6 +162,8 @@ const jobs = JSON.parse(require('fs').readFileSync(process.argv[2], 'utf8'));
                              margin: { top: j.m, bottom: j.mb, left: j.m, right: j.m } });
     if (j.figs) {
       await p.setViewportSize({ width: 760, height: 1000 });
+      // the caption is written as text under the picture in the notes, so leave it out of the picture itself
+      await p.addStyleTag({ content: 'figure.diagram figcaption { display: none !important; }' });
       const els = await p.$$('figure.diagram');
       for (let i = 0; i < els.length; i++) await els[i].screenshot({ path: j.figs + '/fig-' + String(i + 1).padStart(3, '0') + '.png' });
     }
