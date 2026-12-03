@@ -189,6 +189,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). Current build:
   `--packs chemistry,biology` (~27 MB, Dec 2026); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
   Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
+  Listing images (cover, contents + 4 real sample pages) now come from `tools/study-pack/listing_images.py` (see its README).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
   Registered Business (SSM) — owner to confirm her shop status. Delivery = send the file/link per order.
 

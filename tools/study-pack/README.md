@@ -28,3 +28,17 @@ Never commit the output (paid product).
 Tested on Chemistry and Biology. The contents page numbers come from the PDF's named destinations (`#sec-<id>`), so a
 short title that also appears in earlier text cannot land on the wrong page. The final check prints a WARNING if any file
 mentions the website or contains past-paper material (UCLES, paper references such as 0610/42/M/J/24).
+
+## Shopee listing images
+
+```bash
+python3 tools/offline-edition/make_offline.py <subject> --buyer "Your Name" --order 2612030001 --out <dir>
+python3 tools/study-pack/listing_images.py <dir>/IGCSE-<Subject>-Study-Pack --web <dir>/IGCSE-<Subject>-Notes-Your-Name-2612030001.html --out <dir>
+```
+
+Makes six 1080 × 1080 PNGs from the built pack (everything shown is real pack content): `1-cover`, `2-contents`
+(every section + past-paper count), and four samples: `3-sample-compact` (start of a middle topic), `4-sample-detailed`
+(the page with that topic's first diagram, found by its caption), `5-sample-obsidian` (the same note in an
+Obsidian-style window, scrolled to the diagram) and `6-sample-interactive` (a past-paper question with its answer shown,
+plus the "Personal copy for Your Name" banner). Same style as the site: DM Sans, soft blue/green background.
+Keep the output outside the repo.
