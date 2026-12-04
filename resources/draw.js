@@ -17,12 +17,12 @@
     '.ptd-canvas{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:60;pointer-events:none}',
     '.ptd-canvas.hi{mix-blend-mode:multiply}',
     '.ptd-on .ptd-canvas.ink{pointer-events:auto;touch-action:none;cursor:crosshair}',
-    '.ptd-fab{position:fixed;right:16px;bottom:16px;z-index:70;font:600 15px/1 "DM Sans",system-ui,sans-serif;',
+    '.ptd-fab{position:fixed;right:16px;bottom:16px;z-index:150;font:600 15px/1 "DM Sans",system-ui,sans-serif;',
     'background:#0a1628;color:#fff;border:0;border-radius:999px;padding:13px 18px;cursor:pointer;',
     'box-shadow:0 6px 20px rgba(10,22,40,.25);display:flex;align-items:center;gap:8px}',
     '.ptd-fab:hover{background:#1e3a5f}',
     '.ptd-on .ptd-fab{display:none}',
-    '.ptd-bar{position:fixed;left:0;right:0;margin:0 auto;width:max-content;bottom:14px;z-index:70;display:none;',
+    '.ptd-bar{position:fixed;left:0;right:0;margin:0 auto;width:max-content;bottom:14px;z-index:150;display:none;',
     'flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;padding:8px;max-width:calc(100vw - 32px);',
     'box-sizing:border-box;background:#fff;border:1px solid #d6e2f3;border-radius:18px;',
     'box-shadow:0 10px 30px rgba(10,22,40,.2);font:600 14px/1 "DM Sans",system-ui,sans-serif}',
@@ -37,10 +37,17 @@
     '.ptd-bar .ptd-done{background:#4a90d9;color:#fff}',
     '.ptd-bar .ptd-done:hover{background:#1e3a5f}',
     '.ptd-bar svg{width:20px;height:20px;flex:none}',
-    '.ptd-tip{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:71;background:#0a1628;color:#fff;',
+    '.ptd-tip{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:151;background:#0a1628;color:#fff;',
     'font:500 14px/1.4 "DM Sans",system-ui,sans-serif;padding:10px 14px;border-radius:12px;max-width:calc(100vw - 48px);',
     'text-align:center;opacity:0;transition:opacity .3s;pointer-events:none}',
     '.ptd-tip.show{opacity:1}',
+    '.ptd-board{position:fixed;inset:0;z-index:1000;background:#fff;display:none}',
+    '.ptd-board.grid{background-color:#fff;background-image:linear-gradient(#e3ebf7 1px,transparent 1px),linear-gradient(90deg,#e3ebf7 1px,transparent 1px);background-size:28px 28px}',
+    '.ptd-board-on .ptd-board{display:block}',
+    '.ptd-board-on .ptd-canvas{z-index:1001}',
+    '.ptd-board-on .ptd-bar,.ptd-board-on .ptd-tip{z-index:1002}',
+    '.ptd-board-title{position:fixed;left:16px;top:12px;z-index:1002;display:none;font:600 13px/1 "DM Mono",ui-monospace,monospace;letter-spacing:.08em;color:#6b7c93;text-transform:uppercase}',
+    '.ptd-board-on .ptd-board-title{display:block}',
     '@media (max-width:560px){.ptd-bar .ptd-lbl{display:none}.ptd-bar{bottom:10px;width:auto;left:12px;right:12px;max-width:none;gap:5px;padding:7px}.ptd-bar .ptd-sep{display:none}.ptd-bar button{min-width:42px;height:42px;padding:0 8px}.ptd-bar .ptd-sw{min-width:32px;width:32px;height:32px}.ptd-tip{top:70px;bottom:auto}}',
     '@media print{.ptd-canvas,.ptd-fab,.ptd-bar,.ptd-tip{display:none!important}}'
   ].join('');
@@ -50,6 +57,8 @@
     high: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-3 3v3h3l3-3"/><path d="M9 14l6-9 4 4-9 6z"/><path d="M4 21h16"/></svg>',
     erase: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h12"/><path d="M4.5 15.5l9-9a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L12 18H7z"/><path d="M9 11l5 5"/></svg>',
     undo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>',
+    board: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/></svg>',
+    grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/></svg>',
     clear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg>'
   };
 
@@ -58,17 +67,19 @@
   var strokes = [], history = [], secKey = null, sec = null;
   var cur = null, pointers = {}, penSeen = false, panY = null, erasing = false;
   var ink, hi, ictx, hctx, bar, fab, tip, dpr = 1, raf = 0;
+  var boardOn = false, board, boardBtn, gridBtn, boardTitle;
 
   function store(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 
   function activeSection() {
+    if (boardOn) return board;
     return document.querySelector('.section.active') || document.querySelector('main') || document.body;
   }
 
   function syncSection() {
     var s = activeSection();
-    var k = KEY + (s.id || 'page');
+    var k = boardOn ? 'pt-draw:whiteboard' : KEY + (s.id || 'page');
     if (k === secKey && s === sec) return;
     sec = s; secKey = k; history = []; cur = null;
     try { strokes = JSON.parse(load(k) || '[]'); } catch (e) { strokes = []; }
@@ -116,7 +127,7 @@
       if (d < bd || (d === bd && r.height < bh)) { best = list[i]; bd = d; bh = r.height; }
     }
     var p = best && pathTo(best);
-    return p ? { el: best, path: p, fig: best.tagName === 'FIGURE' ? 1 : 0 } : { el: sec, path: [], fig: 0 };
+    return p ? { el: best, path: p, fig: best.tagName === 'FIGURE' ? 1 : 0 } : { el: sec, path: [], fig: sec === board ? 1 : 0 };
   }
   function pin(stroke, an) {
     // Re-express a finished stroke relative to the block under its middle
@@ -225,7 +236,7 @@
     e.preventDefault();
     syncSection();
     // Two fingers (or one finger once a stylus has been used) scroll the page instead of drawing
-    if (e.pointerType === 'touch' && (touchCount() > 1 || penSeen)) {
+    if (e.pointerType === 'touch' && !boardOn && (touchCount() > 1 || penSeen)) {
       if (cur) { cur = null; schedule(); }
       erasing = false; panY = e.clientY; return;
     }
@@ -299,11 +310,27 @@
   function clearAll() {
     syncSection();
     if (!strokes.length) return;
-    if (!window.confirm('Clear all your drawings on this section?')) return;
+    if (!window.confirm(boardOn ? 'Wipe the whiteboard?' : 'Clear all your drawings on this section?')) return;
     history.push({ t: 'clear', s: strokes }); strokes = []; save(); schedule();
+  }
+  function setBoard(v) {
+    boardOn = v;
+    document.documentElement.classList.toggle('ptd-board-on', v);
+    boardBtn.setAttribute('aria-pressed', v ? 'true' : 'false');
+    boardBtn.title = v ? 'Back to the notes' : 'Blank whiteboard';
+    boardBtn.querySelector('.ptd-lbl').textContent = v ? 'Notes' : 'Board';
+    gridBtn.style.display = v ? '' : 'none';
+    if (cur) cur = null;
+    syncSection(); schedule();
+  }
+  function setGrid(v) {
+    board.classList.toggle('grid', v);
+    gridBtn.setAttribute('aria-pressed', v ? 'true' : 'false');
+    store('pt-draw-grid', v ? '1' : null);
   }
   function setOn(v) {
     on = v;
+    if (!v && boardOn) setBoard(false);
     document.documentElement.classList.toggle('ptd-on', v);
     fab.setAttribute('aria-pressed', v ? 'true' : 'false');
     syncSection();
@@ -318,6 +345,9 @@
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     hi = document.createElement('canvas'); hi.className = 'ptd-canvas hi'; hi.setAttribute('aria-hidden', 'true');
     ink = document.createElement('canvas'); ink.className = 'ptd-canvas ink'; ink.setAttribute('aria-hidden', 'true');
+    board = document.createElement('div'); board.className = 'ptd-board'; board.setAttribute('aria-hidden', 'true');
+    boardTitle = document.createElement('div'); boardTitle.className = 'ptd-board-title'; boardTitle.textContent = 'Whiteboard';
+    document.body.appendChild(board); document.body.appendChild(boardTitle);
     document.body.appendChild(hi); document.body.appendChild(ink);
     ictx = ink.getContext('2d'); hctx = hi.getContext('2d');
 
@@ -335,6 +365,10 @@
     swatchWrap = document.createElement('span'); swatchWrap.style.display = 'inline-flex'; swatchWrap.style.gap = '6px';
     bar.appendChild(swatchWrap);
     sep();
+    boardBtn = btn(I.board + '<span class="ptd-lbl">Board</span>', 'Blank whiteboard', function () { setBoard(!boardOn); });
+    gridBtn = btn(I.grid, 'Squared paper', function () { setGrid(!board.classList.contains('grid')); });
+    gridBtn.style.display = 'none';
+    sep();
     btn(I.undo, 'Undo', undo);
     btn(I.clear, 'Clear this section', clearAll);
     btn('Done', 'Stop drawing', function () { setOn(false); }, 'ptd-done');
@@ -342,6 +376,7 @@
     tip = document.createElement('div'); tip.className = 'ptd-tip'; tip.setAttribute('role', 'status');
     document.body.appendChild(fab); document.body.appendChild(bar); document.body.appendChild(tip);
     setTool('pen');
+    setGrid(load('pt-draw-grid') === '1');
 
     ink.addEventListener('pointerdown', down);
     ink.addEventListener('pointermove', move);

@@ -139,6 +139,8 @@ it sets how to plan, split the work into steps, check the result in a browser an
 - Drawing: `resources/draw.js` adds a "Draw" button (pen, highlighter, rubber, 4 colours each, undo, clear); drawings are
   saved per section in the student's browser (localStorage), each stroke pinned to the paragraph/heading/figure/table row
   under its middle so it follows reflow. Two fingers scroll while drawing; after a stylus is used, one finger scrolls.
+  Toolbar "Board" button opens a full-screen blank whiteboard (optional squared paper; one board per browser, key
+  `pt-draw:whiteboard`) for working things out or teaching on a shared screen.
   Pilot (Dec 2026): only on the Chemistry notes page (loaded before `../search.js`); owner to approve rolling it out.
 - Search: `resources/search.js` + `resources/search-index.json` (hits link to `st-`/`pp-` h3 anchors). **Rebuild after editing notes:** `python3 tools/build-search-index.py`.
   New notes page → add to `PAGES` in that script and include `<script src="../search.js"></script>`.
