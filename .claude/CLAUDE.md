@@ -141,7 +141,8 @@ it sets how to plan, split the work into steps, check the result in a browser an
   under its middle so it follows reflow. Two fingers scroll while drawing; after a stylus is used, one finger scrolls.
   Toolbar "Board" button opens a full-screen blank whiteboard (optional squared paper; one board per browser, key
   `pt-draw:whiteboard`) for working things out or teaching on a shared screen.
-  Pilot (Dec 2026): only on the Chemistry notes page (loaded before `../search.js`); owner to approve rolling it out.
+  On every notes and past-paper page (Dec 2026), loaded just before `../search.js`; a new notes page must load it too.
+  `make_offline.py` pastes it into offline copies (rebuild the Order Maker to pick it up).
 - Search: `resources/search.js` + `resources/search-index.json` (hits link to `st-`/`pp-` h3 anchors). **Rebuild after editing notes:** `python3 tools/build-search-index.py`.
   New notes page → add to `PAGES` in that script and include `<script src="../search.js"></script>`.
 - `sitemap.xml`, `DEPLOY.md` (structure + search instructions).
