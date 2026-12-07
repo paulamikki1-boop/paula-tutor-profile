@@ -50,6 +50,9 @@ it sets how to plan, split the work into steps, check the result in a browser an
     P3/P4 1h15 80 marks 50%, P5 1h15 / P6 1h 40 marks 20%) and "Illustrated Examples" `#illustrated` (10 original worked
     examples with SVG diagrams). Full QC + syllabus alignment done Nov 2026 (every calculation re-worked, every Core/Supplement
     bullet covered and labelled, off-syllabus items tagged `key-term bg-term` "Background" or `.background-note`).
+    **64 original notes SVGs** (Dec 2026: 57 added, 3–6 per topic, each right after the paragraph/table it explains; ids
+    prefixed `c<topic>-`; independently reviewed against the syllabus) + 10 in Illustrated Examples; figures with viewBox
+    ≥ 440 wide get `.diagram.wide` (rule added Dec 2026; the new ones are all ≤ 430 so they fit a phone without scrolling).
     Sidebar sub-topics as on Accounting (arrow toggle, hover flyout, scroll-spy): notes h3 ids `st-<section>-<n>` (e.g.
     `#st-stoichiometry-5`). Each topic has a `a.pp-link-box` under its header and one at the end (`.end`) linking to its
     past-paper unit; the sidebar has a "Topical Past Papers" box (styled `.pdf-promo`) linking to the separate page.
@@ -175,7 +178,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
 - **Study pack builder (Nov 2026):** `tools/study-pack/build_study_pack.py <subject> --out <dir outside repo>` builds Compact PDF +
   one Detailed PDF per section + Obsidian vault + READ ME FIRST.txt + zip straight from the live notes page (see its README).
   Owner chose no open-password; copy/edit blocked, © watermark/footer, no website mentions, past papers left out.
-  Chemistry pack built 28 Nov 2026 (compact 83 pp, detailed 14 PDFs/122 pp, vault 15 notes/17 diagrams) with a Shopee
+  Chemistry pack built 28 Nov 2026, rebuilt 7 Dec 2026 after the new diagrams (compact 104 pp, detailed 14 PDFs/149 pp, vault 15 notes/74 diagrams) with a Shopee
   listing text + two 1080² listing images (made outside the repo, sent to the owner).
   Biology pack built 1 Dec 2026 (compact 95 pp, detailed 23 PDFs/147 pp, vault 24 notes/10 diagrams; the other 62 Biology
   SVGs are past-paper diagrams, left out) + Shopee listing/images. Contents page numbers now come from the PDF's named
@@ -194,7 +197,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,
   when "Full study pack" is ticked, saves one zip per buyer: pack + `4 Interactive Notes (personal copy).html` (owner chose
   option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). Current build:
-  `--packs chemistry,biology` (~27 MB, Dec 2026); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
+  `--packs chemistry,biology` (~35 MB, 7 Dec 2026); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
   Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
   Listing images (cover, contents + 4 real sample pages) now come from `tools/study-pack/listing_images.py` (see its README).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
