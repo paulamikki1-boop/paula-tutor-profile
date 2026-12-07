@@ -117,7 +117,9 @@ it sets how to plan, split the work into steps, check the result in a browser an
     from the syllabus: P1/P2 45 min 40 MCQ 30%, P3/P4 1h15 80 marks 50%, P5 1h15 / P6 1h 40 marks 20%), "Key Equations"
     (every equation in topics 1–6, Supplement-tagged) and "Illustrated Examples" `#illustrated` (10 original worked examples with
     SVGs); landing section is 1.1. Full QC + syllabus alignment done Nov 2026 (every calculation re-worked, every Core/Supplement
-    bullet covered and labelled; off-syllabus items tagged `key-term bg-term` "Background" / `.background-note`). 52 notes SVGs;
+    bullet covered and labelled; off-syllabus items tagged `key-term bg-term` "Background" / `.background-note`). **88 original notes SVGs** (Dec 2026: 46 added,
+    aimed at sections that had none and Paper 4 drawing topics, each right after the text it explains; ids prefixed
+    `p-<section>-`; independently reviewed against the syllabus; all new ones ≤ 430 wide so they fit a phone) + 10 in Illustrated Examples;
     `.formula-box`, `.nuclide` (A/Z stacked) classes; figures with viewBox ≥ 440 wide get `.diagram.wide` (scroll inside the figure
     on phones so labels stay legible). Sidebar sub-topics as on Chemistry (arrow toggle, hover flyout, scroll-spy): notes h3 ids
     `st-<section>-<n>` (e.g. `#st-motor-effect-6`), past-paper units list their `pp-` h3s. Malaysian mains quoted as 230 V.
@@ -197,7 +199,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,
   when "Full study pack" is ticked, saves one zip per buyer: pack + `4 Interactive Notes (personal copy).html` (owner chose
   option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). Current build:
-  `--packs chemistry,biology` (~35 MB, 7 Dec 2026); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
+  `--packs chemistry,biology` (~35 MB, rebuilt 7 Dec 2026 after the new Physics diagrams); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
   Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
   Listing images (cover, contents + 4 real sample pages) now come from `tools/study-pack/listing_images.py` (see its README).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
