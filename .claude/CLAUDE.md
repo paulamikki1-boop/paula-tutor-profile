@@ -32,7 +32,10 @@ it sets how to plan, split the work into steps, check the result in a browser an
     order so links still work). "Exam Guide" `#exam-guide` first in the sidebar (papers/timing from the syllabus: P1/P2 45 min
     40 MCQ 30%, P3/P4 1h15 80 marks 50%, P5 1h15 / P6 1h 40 marks 20%; AO1 50 / AO2 30 / AO3 20; the **14** syllabus command
     words; key calculations; practical contexts; table/graph/drawing rules). "Illustrated Examples" `#illustrated` (10 original
-    worked examples with SVGs, `st-illustrated-1`…`10`). Full QC + syllabus alignment done Nov 2026 (every Core/Supplement
+    worked examples with SVGs, `st-illustrated-1`…`10`). **24 original notes SVGs** (Dec 2026, batch 1 of the diagram job: Cells 4, Transport in plants 3,
+    Transport in animals 3, Gas exchange 2, Coordination 5, Reproduction 4, Inheritance 3; each right after the text it
+    explains; ids prefixed `b-<section>-`; all ≤ 430 wide; independently reviewed against syllabus v3). The other 14 topics
+    have no notes diagrams yet (batch 2 to do), and the Biology study pack / Order Maker were not rebuilt after batch 1. Full QC + syllabus alignment done Nov 2026 (every Core/Supplement
     bullet covered and labelled, practical methods added, off-syllabus items tagged `key-term bg-term` "Background" /
     `.background-note`, e.g. deficiency symptoms, 2,4-D, loop of Henle, fitness).
     "Topical Past Papers" sidebar group: `#pp-unit1`…`#pp-unit21` (**290 questions** across 39 sub-topics, e.g. `h3#pp-14-3`):
