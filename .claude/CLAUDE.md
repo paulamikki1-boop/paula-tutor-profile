@@ -32,10 +32,10 @@ it sets how to plan, split the work into steps, check the result in a browser an
     order so links still work). "Exam Guide" `#exam-guide` first in the sidebar (papers/timing from the syllabus: P1/P2 45 min
     40 MCQ 30%, P3/P4 1h15 80 marks 50%, P5 1h15 / P6 1h 40 marks 20%; AO1 50 / AO2 30 / AO3 20; the **14** syllabus command
     words; key calculations; practical contexts; table/graph/drawing rules). "Illustrated Examples" `#illustrated` (10 original
-    worked examples with SVGs, `st-illustrated-1`…`10`). **24 original notes SVGs** (Dec 2026, batch 1 of the diagram job: Cells 4, Transport in plants 3,
-    Transport in animals 3, Gas exchange 2, Coordination 5, Reproduction 4, Inheritance 3; each right after the text it
-    explains; ids prefixed `b-<section>-`; all ≤ 430 wide; independently reviewed against syllabus v3). The other 14 topics
-    have no notes diagrams yet (batch 2 to do), and the Biology study pack / Order Maker were not rebuilt after batch 1. Full QC + syllabus alignment done Nov 2026 (every Core/Supplement
+    worked examples with SVGs, `st-illustrated-1`…`10`). **66 original notes SVGs** (Dec 2026, 2–5 per topic in all 21 topics, each right after the text it
+    explains; ids prefixed `b-<section>-`; all ≤ 430 wide; independently reviewed against syllabus v3; deliberately no
+    repeats of the Illustrated Examples or past-paper revision diagrams, so e.g. virus, fermenter, nitrogen cycle and
+    sigmoid curve stay in the past papers only). Full QC + syllabus alignment done Nov 2026 (every Core/Supplement
     bullet covered and labelled, practical methods added, off-syllabus items tagged `key-term bg-term` "Background" /
     `.background-note`, e.g. deficiency symptoms, 2,4-D, loop of Henle, fitness).
     "Topical Past Papers" sidebar group: `#pp-unit1`…`#pp-unit21` (**290 questions** across 39 sub-topics, e.g. `h3#pp-14-3`):
@@ -185,8 +185,8 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   Owner chose no open-password; copy/edit blocked, © watermark/footer, no website mentions, past papers left out.
   Chemistry pack built 28 Nov 2026, rebuilt 7 Dec 2026 after the new diagrams (compact 104 pp, detailed 14 PDFs/149 pp, vault 15 notes/74 diagrams) with a Shopee
   listing text + two 1080² listing images (made outside the repo, sent to the owner).
-  Biology pack built 1 Dec 2026 (compact 95 pp, detailed 23 PDFs/147 pp, vault 24 notes/10 diagrams; the other 62 Biology
-  SVGs are past-paper diagrams, left out) + Shopee listing/images. Contents page numbers now come from the PDF's named
+  Biology pack rebuilt 10 Dec 2026 after the 66 new notes diagrams (compact 123 pp, detailed 23 PDFs/178 pp, vault 24 notes/
+  76 diagrams; the 62 past-paper SVGs are left out) + new listing images. Contents page numbers now come from the PDF's named
   destinations (text search put short titles like "Enzymes" on the wrong page). The website check ignores ordinary
   "marking point" wording and also flags past-paper material (UCLES, paper references).
 
@@ -202,7 +202,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,
   when "Full study pack" is ticked, saves one zip per buyer: pack + `4 Interactive Notes (personal copy).html` (owner chose
   option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). Current build:
-  `--packs chemistry,biology` (~35 MB, rebuilt 7 Dec 2026 after the new Physics diagrams); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
+  `--packs chemistry,biology` (~43 MB, rebuilt 10 Dec 2026 after the new Biology diagrams); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
   Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
   Listing images (cover, contents + 4 real sample pages) now come from `tools/study-pack/listing_images.py` (see its README).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
