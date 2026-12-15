@@ -67,6 +67,18 @@ it sets how to plan, split the work into steps, check the result in a browser an
     "← Back to the notes" box. Same CSS/JS as the notes page. No "Get it marked" links (marking page only offers
     full-paper marking for Chemistry). Economics and Physics were split the same way; Biology, Business and Accounting still keep past papers inside their notes page. Figures sit in `figure.diagram`; `.example-block`
     text is italic, so the page sets `.diagram { font-style: normal }`.
+  - `resources/igcse-chemistry-paper-6/` — **Paper 6 (Alternative to Practical)** page (Dec 2026, owner asked, based on her uploaded
+    third-party P6 revision PDFs used as a topic checklist only). Revision notes (original): `#p6-guide` (format from syllabus
+    v2: 1 h, 40 marks, 20%, AO3; question types Q1 5–9, Q2 15–20, Q3 6–11, Q4 planning 6; command words; examiner advice),
+    `#p6-apparatus`, `#p6-separation`, `#p6-tests` (follows the qualitative-analysis notes printed in the 2026 papers: sulfite =
+    acidified KMnO4, Ca orange-red / Ba light green flames, Fe2+ ppt browns on standing), `#p6-experiments`, `#p6-data`,
+    `#p6-evaluation`, `#p6-planning` (6 original model plans); h3 ids `st-p6-<x>-<n>`. Practice: `#p6-paper` = the whole of
+    0620/61/M/J/26 as a timed paper; `#p6-q1`…`#p6-q4` = 26 more real P6 questions by question type (6 / 4 / 6 / 10), h3 ids
+    `pp-p6-<sec>-<n>`; all quotes verbatim + cited, figures redrawn as original SVGs, answers checked against mark schemes
+    (no examiner reports exist for s20, s24, w23–w25, s26). **Burettes on Paper 6 are recorded to 1 d.p.** (mark schemes
+    2020–26), not 2 d.p. Page CSS = notes CSS + `th { text-transform: none }` so units in headings keep their case.
+    Built from fragments with scripts kept outside the repo; edit the page HTML directly now. Linked from the notes sidebar,
+    exam guide and Topic 12, the past-papers sidebar and the hub.
   - `resources/igcse-economics-notes/` (0455 NEW syllabus 2027–2029, official syllabus PDF from cambridgeinternational.org
     `/Images/718148-2027-2029-syllabus.pdf`; 2027 specimen Paper 2 + mark scheme `/Images/718809-…`, `/Images/718805-…`).
     Exam Technique (P1 40 MCQ 1h 30%; P2 2h 80 marks 70%: Section A Q1 (a)–(f) 20 marks, Section B three from four, 2/4/6/8;
