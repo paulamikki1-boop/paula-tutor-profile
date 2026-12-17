@@ -12,6 +12,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = [
     ("Biology", "igcse-biology-notes"),
+    ("Biology", "igcse-biology-paper-6"),
     ("Chemistry", "igcse-chemistry-notes"),
     ("Chemistry", "igcse-chemistry-past-papers"),
     ("Chemistry", "igcse-chemistry-paper-6"),
