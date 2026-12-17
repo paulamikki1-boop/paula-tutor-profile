@@ -24,6 +24,8 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Topical past papers (168 real 0620 Paper 4 questions by topic; each unit links back to its notes)
 │   ├── igcse-chemistry-paper-6/
 │   │   └── index.html                          — Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by question type
+│   ├── igcse-biology-paper-6/
+│   │   └── index.html                          — Biology Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by skill
 │   ├── igcse-accounting-notes/
 │   │   └── index.html                          — Full resource page (7 topics + worked examples + 8 illustrated examples with diagrams + 40 past-paper examples by topic)
 │   ├── igcse-business-notes/
