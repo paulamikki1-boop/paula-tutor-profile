@@ -947,7 +947,15 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
 
     <div class="nav-section-label">Start Here</div>
   <div class="nav-item active" data-section="b6-guide" onclick="showSection('b6-guide')">
-    <div class="nav-icon">G</div> Paper 6 Exam Guide
+    <div class="nav-icon">G</div> Paper 6 Exam Guide <button class="nav-caret" type="button" aria-label="Show sub-topics" aria-expanded="false" onclick="toggleSub(event, 'b6-guide')">&#9656;</button>
+  </div>
+  <div class="subnav" id="subnav-b6-guide" data-parent="b6-guide">
+    <a class="subnav-item" href="#st-b6-guide-1" data-target="st-b6-guide-1" onclick="return goSub('st-b6-guide-1')">The paper at a glance</a>
+    <a class="subnav-item" href="#st-b6-guide-2" data-target="st-b6-guide-2" onclick="return goSub('st-b6-guide-2')">How the paper is laid out</a>
+    <a class="subnav-item" href="#st-b6-guide-3" data-target="st-b6-guide-3" onclick="return goSub('st-b6-guide-3')">Timing: about 1&frac12; minutes per mark</a>
+    <a class="subnav-item" href="#st-b6-guide-4" data-target="st-b6-guide-4" onclick="return goSub('st-b6-guide-4')">The skills Paper 6 tests</a>
+    <a class="subnav-item" href="#st-b6-guide-5" data-target="st-b6-guide-5" onclick="return goSub('st-b6-guide-5')">Command words you will meet</a>
+    <a class="subnav-item" href="#st-b6-guide-6" data-target="st-b6-guide-6" onclick="return goSub('st-b6-guide-6')">What examiners keep saying</a>
   </div>
   <div class="nav-section-label">Revision Notes</div>
   <div class="nav-item" data-section="b6-apparatus" onclick="showSection('b6-apparatus')">
@@ -973,7 +981,12 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
   </div>
   <div class="nav-section-label">Practice Paper</div>
   <div class="nav-item" data-section="b6-paper" onclick="showSection('b6-paper')">
-    <div class="nav-icon">P</div> Full Practice Paper (June 2026)
+    <div class="nav-icon">P</div> Full Practice Paper (June 2026) <button class="nav-caret" type="button" aria-label="Show sub-topics" aria-expanded="false" onclick="toggleSub(event, 'b6-paper')">&#9656;</button>
+  </div>
+  <div class="subnav" id="subnav-b6-paper" data-parent="b6-paper">
+    <a class="subnav-item" href="#pp-b6-paper-1" data-target="pp-b6-paper-1" onclick="return goSub('pp-b6-paper-1')">Question 1: Beetroot pigment and surface area</a>
+    <a class="subnav-item" href="#pp-b6-paper-2" data-target="pp-b6-paper-2" onclick="return goSub('pp-b6-paper-2')">Question 2: Planning: temperature and respiration in yeast</a>
+    <a class="subnav-item" href="#pp-b6-paper-3" data-target="pp-b6-paper-3" onclick="return goSub('pp-b6-paper-3')">Question 3: Food tests and fertiliser on potato yield</a>
   </div>
   <div class="nav-section-label">Practice by Skill</div>
   <div class="nav-item" data-section="b6-p-inv" onclick="showSection('b6-p-inv')">
@@ -986,14 +999,142 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <div class="nav-icon">C</div> Graphs, Calculations &amp; Tests
   </div>
   <div class="nav-item" data-section="b6-p-plan" onclick="showSection('b6-p-plan')">
-    <div class="nav-icon">D</div> Planning Questions
+    <div class="nav-icon">D</div> Planning Questions <button class="nav-caret" type="button" aria-label="Show sub-topics" aria-expanded="false" onclick="toggleSub(event, 'b6-p-plan')">&#9656;</button>
+  </div>
+  <div class="subnav" id="subnav-b6-p-plan" data-parent="b6-p-plan">
+    <a class="subnav-item" href="#pp-b6-p-plan-1" data-target="pp-b6-p-plan-1" onclick="return goSub('pp-b6-p-plan-1')">Enzymes and food content</a>
+    <a class="subnav-item" href="#pp-b6-p-plan-2" data-target="pp-b6-p-plan-2" onclick="return goSub('pp-b6-p-plan-2')">Respiration and exercise</a>
+    <a class="subnav-item" href="#pp-b6-p-plan-3" data-target="pp-b6-p-plan-3" onclick="return goSub('pp-b6-p-plan-3')">Water and plants</a>
+    <a class="subnav-item" href="#pp-b6-p-plan-4" data-target="pp-b6-p-plan-4" onclick="return goSub('pp-b6-p-plan-4')">Light and temperature in plants</a>
   </div>
 </nav>
 
 <main class="main">
 
 <div class="section active" id="sec-b6-guide">
-  <div class="section-header"><span class="form-badge">Paper 6</span><h2>Paper 6 Exam Guide</h2><p class="purpose">Coming soon.</p></div>
+  <div class="section-header">
+    <span class="form-badge">Paper 6 &middot; Start Here</span>
+    <h2>Paper 6 Exam Guide: Alternative to Practical</h2>
+    <p class="purpose">What Biology Paper 6 looks like, how its questions are built, how to spend the hour, which skills and command words it tests, and the advice examiners repeat every session. Read this first: the revision notes and practice questions on this page follow the same plan.</p>
+  </div>
+
+  <h3 id="st-b6-guide-1">The paper at a glance</h3>
+  <div class="tip-box"><div class="tip-label">Exams 2026 to 2029</div>These notes follow the 0610 syllabus for 2026&ndash;2028 (version 3). Cambridge&rsquo;s 2029 syllabus (published September 2026) says there are no significant changes, and its practical section is the same, so everything here also applies to exams in 2029.</div>
+  <p>Paper 6 is the written alternative to the lab-based Paper 5. You do no experiments yourself. Instead you read a student&rsquo;s method, take readings from drawings of apparatus, record and process results, draw a specimen from a photograph and judge how good the method was. It tests only one assessment objective: <span class="key-term">AO3</span>, experimental skills and investigations. No marks are given for recalling theory for its own sake, but you need enough biology to explain a result.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Feature</th><th>Paper 6 (2026&ndash;2029 syllabuses)</th></tr></thead>
+    <tbody>
+      <tr><td>Time</td><td>1 hour</td></tr>
+      <tr><td>Marks</td><td>40</td></tr>
+      <tr><td>Weighting</td><td>20% of the IGCSE (the same as Paper 5, which you take instead of it)</td></tr>
+      <tr><td>What it tests</td><td>AO3 only: 100% of the marks</td></tr>
+      <tr><td>Questions</td><td>All compulsory; you answer on the question paper</td></tr>
+      <tr><td>Who sits it</td><td>Core and Extended candidates sit the same paper; grades A* to G are available</td></tr>
+      <tr><td>What to bring</td><td>Calculator, sharp HB pencil, eraser, 30 cm ruler marked in mm (you will measure lines on figures, draw tables, plot graphs and make drawings)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="st-b6-guide-2">How the paper is laid out</h3>
+  <p>Every Paper 6 from 2020 to 2026 has been built from the same few jobs. Only the packaging has changed. Older papers usually had <strong>two long questions of about 20 marks each</strong>, with the planning task as one part of them. Since late 2022 a growing number of papers have <strong>three questions</strong>, and the 6-mark plan often stands alone as its own question (for example March 2026, 0610/61 June 2026 and 0610/62 November 2025). Other recent papers, such as 0610/62 June 2026, still have two questions with the plan inside one. So do not rely on question numbers: recognise the jobs.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Job</th><th>How often</th><th>Typical marks</th><th>What it asks</th></tr></thead>
+    <tbody>
+      <tr><td><strong>An investigation</strong> (the long question)</td><td>Every paper</td><td>11&ndash;28</td><td>Read a method in numbered steps; take readings from diagrams (thermometers, stop-clocks, syringes, rulers, colours); <em>prepare a table</em>; write a conclusion; name the independent, dependent and controlled variables; spot errors; suggest improvements and safety precautions; plot a graph or chart; calculate a mean, rate or percentage change.</td></tr>
+      <tr><td><strong>A specimen drawing</strong></td><td>Every paper</td><td>6&ndash;10</td><td>Draw a large diagram of a leaf, fruit, seed, flower, bone, animal or cell from a photograph; measure a line on the figure; calculate the magnification or the actual size; compare two specimens.</td></tr>
+      <tr><td><strong>Plan an investigation</strong></td><td>Every paper</td><td>6</td><td>Write a method for an experiment you have not seen, e.g. the effect of temperature on yeast respiration, of pH on amylase, of exercise intensity on heart rate.</td></tr>
+      <tr><td><strong>Data and tests</strong></td><td>Graphs every paper; food tests in about half</td><td>Spread through the questions</td><td>Food tests (method and colours), hydrogencarbonate indicator, a bar chart or line graph from a table, reading values from a graph, percentage change to a stated number of significant figures or decimal places.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Two things appear in <strong>every one</strong> of the 46 Paper 6 papers from 2020 to 2026 used on this page: a &ldquo;Prepare a table&rdquo; task and a large drawing of a specimen. Those marks are the most predictable on the paper, so practise them until they are automatic: see <a href="#b6-data" onclick="showSection('b6-data');return false;">Tables, Graphs &amp; Calculations</a> and <a href="#b6-drawing" onclick="showSection('b6-drawing');return false;">Drawing Specimens</a>.</p>
+
+  <h3 id="st-b6-guide-3">Timing: about 1&frac12; minutes per mark</h3>
+  <p>60 minutes &divide; 40 marks = 1.5 minutes per mark. Most candidates do finish, so the danger is not the clock but rushing: misreading a scale, skipping a part with no answer lines, or writing a conclusion that does not answer the aim. Multiply each question&rsquo;s marks by 1.5 to set yourself a time.</p>
+  <figure class="diagram"><svg viewBox="0 0 430 200" role="img" aria-label="Two timing plans at 1.5 minutes per mark. A three-question paper of 19, 6 and 15 marks: Question 1 about 28 minutes, the plan about 9 minutes, Question 3 about 23 minutes. A two-question paper of 23 and 17 marks: Question 1 about 35 minutes, Question 2 about 25 minutes.">
+    <g font-family="DM Sans, sans-serif" font-size="12" fill="currentColor">
+      <text x="15" y="18" font-size="13" font-weight="700">Three questions: 19 + 6 + 15 = 40 marks</text>
+      <rect x="15" y="28" width="190" height="38" rx="4" fill="#4a90d9" fill-opacity="0.35" stroke="currentColor"/>
+      <rect x="205" y="28" width="60" height="38" fill="#e8f0fe" stroke="currentColor"/>
+      <rect x="265" y="28" width="150" height="38" rx="4" fill="#4a90d9" fill-opacity="0.2" stroke="currentColor"/>
+      <text x="110" y="44" text-anchor="middle" font-weight="700">Q1 investigation</text><text x="110" y="59" text-anchor="middle">19 marks &#183; ~28 min</text>
+      <text x="235" y="44" text-anchor="middle" font-weight="700">Q2 plan</text><text x="235" y="59" text-anchor="middle">6 &#183; ~9 min</text>
+      <text x="340" y="44" text-anchor="middle" font-weight="700">Q3 data + tests</text><text x="340" y="59" text-anchor="middle">15 marks &#183; ~23 min</text>
+      <text x="15" y="110" font-size="13" font-weight="700">Two questions: 23 + 17 = 40 marks</text>
+      <rect x="15" y="120" width="230" height="38" rx="4" fill="#4a90d9" fill-opacity="0.35" stroke="currentColor"/>
+      <rect x="245" y="120" width="170" height="38" rx="4" fill="#e8f0fe" stroke="currentColor"/>
+      <text x="130" y="136" text-anchor="middle" font-weight="700">Q1 investigation</text><text x="130" y="151" text-anchor="middle">23 marks &#183; ~35 min</text>
+      <text x="330" y="136" text-anchor="middle" font-weight="700">Q2 drawing + plan</text><text x="330" y="151" text-anchor="middle">17 marks &#183; ~25 min</text>
+      <line x1="15" y1="176" x2="415" y2="176" stroke="currentColor"/>
+      <g stroke="currentColor"><line x1="15" y1="172" x2="15" y2="180"/><line x1="115" y1="172" x2="115" y2="180"/><line x1="215" y1="172" x2="215" y2="180"/><line x1="315" y1="172" x2="315" y2="180"/><line x1="415" y1="172" x2="415" y2="180"/></g>
+      <text x="15" y="194" text-anchor="start">0</text><text x="115" y="194" text-anchor="middle">15</text><text x="215" y="194" text-anchor="middle">30</text><text x="315" y="194" text-anchor="middle">45</text><text x="415" y="194" text-anchor="end">60 min</text>
+    </g>
+  </svg><figcaption>Both layouts at 1.5 minutes per mark. Whatever the layout, the long investigation is about half the paper and deserves about half the hour.</figcaption></figure>
+  <ul>
+    <li><strong>Read the whole method before answering anything.</strong> Many marks hang on one detail: the temperature of the water-bath, a volume that changes, how long the student waited.</li>
+    <li><strong>Find the parts with no answer lines.</strong> &ldquo;Prepare a table&rdquo;, &ldquo;plot a graph on the grid&rdquo;, &ldquo;make a large drawing&rdquo; and &ldquo;show on your graph how you found&hellip;&rdquo; are the parts most easily missed.</li>
+    <li><strong>Answer everything.</strong> A sensible attempt can pick up a mark; a blank cannot.</li>
+    <li><strong>Keep three minutes at the end</strong> to recheck readings, units in table headings and the rounding asked for (significant figures or decimal places).</li>
+  </ul>
+
+  <h3 id="st-b6-guide-4">The skills Paper 6 tests</h3>
+  <p>The syllabus groups the practical skills under five headings. Here they are in plain words, with where to revise each.</p>
+  <div class="conventions">
+    <div class="convention-item"><div class="conv-label">Use apparatus and techniques safely</div><div class="conv-value">Name apparatus from a diagram, choose the right piece and say why, describe food tests and how to test pH, explain hazards and precautions, and explain what makes an observation accurate. <a href="#b6-apparatus" onclick="showSection('b6-apparatus');return false;">Apparatus</a>, <a href="#b6-tests" onclick="showSection('b6-tests');return false;">Tests</a></div></div>
+    <div class="convention-item"><div class="conv-label">Plan</div><div class="conv-value">Say what you change and what you measure, which variables you keep the same and how, choose a sensible range of values, describe a control where one is needed, and say how you would record and use the results. <a href="#b6-planning" onclick="showSection('b6-planning');return false;">Planning</a></div></div>
+    <div class="convention-item"><div class="conv-label">Observe, measure and record</div><div class="conv-value">Read scales to the right precision, measure lengths on figures in mm, record colours from food tests, and put results in a table with units only in the headings. <a href="#b6-apparatus" onclick="showSection('b6-apparatus');return false;">Reading scales</a>, <a href="#b6-drawing" onclick="showSection('b6-drawing');return false;">Drawing</a></div></div>
+    <div class="convention-item"><div class="conv-label">Interpret and evaluate data</div><div class="conv-value">Calculate means, rates and percentage changes; plot graphs and bar charts; read values off a graph and show how; write a conclusion that answers the aim; spot anomalous results. <a href="#b6-data" onclick="showSection('b6-data');return false;">Data</a></div></div>
+    <div class="convention-item"><div class="conv-label">Evaluate methods</div><div class="conv-value">Judge the method and the control, find sources of error, and suggest specific improvements to apparatus or technique. <a href="#b6-evaluation" onclick="showSection('b6-evaluation');return false;">Errors &amp; improvements</a></div></div>
+  </div>
+  <p>The investigations come from the syllabus list of practical contexts: measuring volumes, masses, temperatures, times and lengths; diffusion; osmosis; food tests; enzyme rates (including judging end-points by colour); pH and hydrogencarbonate indicator; photosynthesis; transpiration; heart and breathing rate; respiration; tropisms; seeds and flowers; germination; variation; and sampling. Expect at least one set-up you have never seen: the method is always given, so read it step by step. The common ones are in <a href="#b6-experiments" onclick="showSection('b6-experiments');return false;">Core Experiments</a>.</p>
+
+  <h3 id="st-b6-guide-5">Command words you will meet</h3>
+  <p>These are the words that start most Paper 6 questions in the 2020&ndash;2026 papers, roughly from most to least common. The full list of syllabus command words is in the <a href="../igcse-biology-notes/#exam-guide">Biology Exam Guide</a>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Word</th><th>What a full-mark answer does in Paper 6</th><th>Example of the kind of question</th></tr></thead>
+    <tbody>
+      <tr><td><strong>State / Give</strong></td><td>One short, specific fact: a variable, a colour, a value with its unit. No reason needed.</td><td>State one variable that was kept constant.</td></tr>
+      <tr><td><strong>Measure</strong></td><td>Use your ruler on the printed figure, in mm, to the nearest mm. Write the unit.</td><td>Measure the length of line PQ on Fig. 2.1.</td></tr>
+      <tr><td><strong>Calculate</strong></td><td>Working, answer, unit, and the rounding asked for.</td><td>Calculate the actual length of the leaf. Give your answer to two significant figures.</td></tr>
+      <tr><td><strong>Describe</strong></td><td>What you would do or see, in order. For a test: reagent, what you do, colour for a positive result.</td><td>Describe how the student could test the solution for reducing sugars.</td></tr>
+      <tr><td><strong>Suggest</strong></td><td>Apply what you know to this set-up. A specific, sensible answer scores; a stock phrase does not.</td><td>Suggest one improvement to the method.</td></tr>
+      <tr><td><strong>Identify</strong></td><td>Pick out the variable, the error or the anomalous result from the information given.</td><td>Identify the dependent variable.</td></tr>
+      <tr><td><strong>Prepare a table / Record</strong></td><td>Ruled table, a header row, column headings with quantity / unit, every value at the same precision, no units in the cells.</td><td>Prepare a table and record the student&rsquo;s results.</td></tr>
+      <tr><td><strong>Explain</strong></td><td>The reason, linked to the effect: &ldquo;&hellip; so the enzyme and substrate are at the test temperature before they are mixed.&rdquo;</td><td>Explain why the tubes were left in the water-bath for 5 minutes before mixing.</td></tr>
+      <tr><td><strong>Draw a large diagram / Make a large drawing</strong></td><td>Sharp pencil, clear unbroken lines, no shading, most of the space, correct proportions.</td><td>Draw a large diagram of the fruit shown in Fig. 2.1.</td></tr>
+      <tr><td><strong>Plot / Draw a graph or chart</strong></td><td>Axes labelled quantity / unit, sensible linear scale using over half the grid, points as small crosses, the line or bars the question asks for.</td><td>Plot a line graph of the data in Table 1.2.</td></tr>
+      <tr><td><strong>Label</strong></td><td>A ruled label line that touches the feature, and the correct name.</td><td>Label the midrib on your drawing.</td></tr>
+      <tr><td><strong>Estimate / Predict</strong></td><td>Use the data (often a colour scale or your graph) to give a value or outcome, and show where it came from.</td><td>Estimate the concentration of glucose in solution U.</td></tr>
+      <tr><td><strong>Plan</strong></td><td>A method in numbered steps: what you change and how, what you measure and how, what you keep the same, repeats, a relevant safety point.</td><td>Plan an investigation to determine the effect of pH on the activity of amylase.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="mistake-box"><div class="mistake-label">Common Mistake</div>Describing the trend when a <em>conclusion</em> was asked for, or the other way round. &ldquo;The time fell from 516 s to 83 s&rdquo; is a description of the data. &ldquo;The higher the temperature, the faster the rate of diffusion&rdquo; is a conclusion: it links the independent variable to the dependent variable in the words of the aim.</div>
+
+  <h3 id="st-b6-guide-6">What examiners keep saying</h3>
+  <p>The Paper 6 examiner reports from 2020 to 2026 repeat the same advice session after session. In our own words:</p>
+  <ol>
+    <li><strong>Read the whole question and the whole method first.</strong> Marks are lost by answering a different question: giving a precaution when a hazard was asked for, drawing every cell when one was asked for, improving a step that was already fine.</li>
+    <li><strong>Know your variables cold.</strong> Independent = what the student changed; dependent = what they measured; controlled = what they kept the same. Never give the same variable as both changed and controlled.</li>
+    <li><strong>A controlled variable is not a control experiment.</strong> Keeping the temperature the same is a controlled variable. A control is an extra set-up without the factor being tested (boiled enzyme, no yeast, water instead of solution) to show that the factor causes the result.</li>
+    <li><strong>Never write &ldquo;amount&rdquo;.</strong> Say volume, mass or concentration, and give the value if you know it (&ldquo;5 cm<sup>3</sup> of 1% starch solution&rdquo;). Volume and concentration are different variables.</li>
+    <li><strong>Tables: units in the headings only.</strong> Headings like &ldquo;time / s&rdquo;, not &ldquo;results&rdquo; or &ldquo;test-tube&rdquo;; no &ldquo;s&rdquo; or &ldquo;&deg;C&rdquo; in the cells. Convert stop-clock times to seconds if asked.</li>
+    <li><strong>Conclusions answer the aim.</strong> Re-read the aim, then link the independent variable to the dependent variable. If the aim mentions diffusion, your conclusion mentions diffusion.</li>
+    <li><strong>Show your working, and round as told.</strong> Marks are given for correct steps even when the final answer is wrong. Know the difference between significant figures and decimal places.</li>
+    <li><strong>Drawings: sharp pencil, unbroken outlines, no shading, no ruler.</strong> Use most of the space but stay out of the printed text. Draw what you see in the photograph, with the right proportions.</li>
+    <li><strong>Measure in mm and keep the units consistent.</strong> A ruler reading of 9 cm written as &ldquo;9 mm&rdquo; makes the actual size ten times too small.</li>
+    <li><strong>Graphs: linear scales in steps of 1, 2 or 5; avoid awkward steps of 3.</strong> Points as small crosses; the independent variable on the x-axis; do not extend lines beyond your first and last points; show on the graph how you read a value.</li>
+    <li><strong>Safety must fit the hazard.</strong> Name the hazard and the precaution (&ldquo;scalpel: cut away from the fingers onto a tile&rdquo;). Lab coats, &ldquo;be careful&rdquo;, standing up and adult supervision do not score; nor do goggles for table salt.</li>
+    <li><strong>Plans are methods, not lists.</strong> Do not just list variables and apparatus, and do not predict results or explain theory. Say how temperature is kept constant (a thermostatically controlled water-bath), give real values, and repeat each condition at least three times so anomalous results can be spotted.</li>
+    <li><strong>Learn the food tests and indicator colours exactly.</strong> Benedict&rsquo;s needs heating in a hot water-bath; ethanol goes on the food first, then water; biuret is not a burette; hydrogencarbonate indicator colours were among the least known facts in recent sessions.</li>
+    <li><strong>Specific beats generic.</strong> &ldquo;To make it more reliable&rdquo; or &ldquo;to avoid bias&rdquo; rarely scores on its own. Say what is repeated and why: &ldquo;to identify anomalous results and calculate a mean&rdquo;.</li>
+  </ol>
+
+  <div class="checklist"><h4>Quick Checklist</h4><ul>
+    <li>I know Paper 6 is 1 hour, 40 marks, 20% of the IGCSE, and tests AO3 only.</li>
+    <li>I can name the four jobs every paper contains: an investigation, a specimen drawing, a 6-mark plan, and data or tests.</li>
+    <li>I will spend about 1&frac12; minutes per mark and leave three minutes to check readings, units and rounding.</li>
+    <li>I can say what State, Describe, Explain, Suggest, Measure, Calculate and Plan each want in this paper.</li>
+    <li>I can tell a controlled variable from a control experiment, and I never write &ldquo;amount&rdquo;.</li>
+    <li>My conclusions link the independent variable to the dependent variable, in the words of the aim.</li>
+  </ul></div>
 </div>
 
 <div class="section" id="sec-b6-apparatus">
@@ -1025,7 +1166,368 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
 </div>
 
 <div class="section" id="sec-b6-paper">
-  <div class="section-header"><span class="form-badge">Paper 6</span><h2>Full Practice Paper (June 2026)</h2><p class="purpose">Coming soon.</p></div>
+  <div class="section-header">
+    <span class="form-badge">Paper 6 &middot; Practice Paper</span>
+    <h2>Full Practice Paper: May/June 2026 (0610/61)</h2>
+    <p class="purpose">A complete real Paper 6 from June 2026: all three questions and every part, 40 marks, in exam order, with original full-mark answers checked against the published mark scheme. One sitting of a whole paper is the best practice for the timing.</p>
+  </div>
+
+  <div class="tip-box"><div class="tip-label">How to use this paper</div>Sit it as a mock: set a timer for <strong>1 hour</strong> and do not open any answers until the time is up. Write your answers on paper, do the leaf drawing in pencil on plain paper and the graph for Question 3 on graph paper, then press <strong>Show answer</strong> part by part and mark yourself with the box at the end. The real paper prints the figures at full size; where you need to measure one, the caption tells you the printed length. <strong>0610/61/M/J/26 Q1</strong> means syllabus 0610, paper 61, May/June 2026, Question 1.</div>
+
+  <h3 id="pp-b6-paper-1">Question 1: Beetroot pigment and surface area</h3>
+  <p>The long investigation: a thermometer reading, a results table from stop-clocks, conclusion, variables, sources of error, safety, then a specimen drawing and an actual-size calculation.</p>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/61/M/J/26 Q1</span> &middot; May/June 2026 &middot; [19 marks]</div>
+  <div class="pp-stimulus">
+    <p>Cells from the root of a beet plant contain a red pigment.</p>
+    <p>A student investigated the effect of surface area on the diffusion of pigment out of cylinders of beetroot tissue.</p>
+    <p>The student was provided with four identical cylinders of beetroot tissue that had been cut to 4 cm in length, and a beaker of hot water at 60 &deg;C.</p>
+    <p>The student used this method:</p>
+    <ul>
+      <li>step 1 Label four test-tubes 1, 2, 4 and 8.</li>
+      <li>step 2 Put one of the beetroot cylinders into test-tube 1.</li>
+      <li>step 3 Put 10 cm<sup>3</sup> of hot water into test-tube 1 and put a bung in the top of the test-tube.</li>
+      <li>step 4 Start the stop-clock. Shake the test-tube for two minutes.</li>
+      <li>step 5 After two minutes, stop the stop-clock.</li>
+      <li>step 6 Remove and discard the beetroot cylinder from test-tube 1 so that only the liquid remains in the test-tube.</li>
+      <li>step 7 Use the scalpel and ruler to cut a second beetroot cylinder into two pieces of equal length, as shown in Figure 1.1. Put both of the pieces of beetroot into test-tube 2.</li>
+    </ul>
+    <figure class="diagram"><svg viewBox="0 0 330 170" role="img" aria-label="A beetroot cylinder lying on its side with a dashed line half-way along showing where to cut it into two pieces of equal length." font-family="DM Sans, sans-serif">
+  <defs><marker id="pa-arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+  <path d="M60,80 L240,80 M60,150 L240,150" stroke="currentColor" stroke-width="1.6" fill="none"/>
+  <path d="M60,80 A18,35 0 0 0 60,150" stroke="currentColor" stroke-width="1.6" fill="#e8f0fe"/>
+  <rect x="60" y="80" width="180" height="70" fill="#e8f0fe"/>
+  <path d="M60,80 L240,80 M60,150 L240,150 M60,80 A18,35 0 0 0 60,150" stroke="currentColor" stroke-width="1.6" fill="none"/>
+  <ellipse cx="240" cy="115" rx="18" ry="35" fill="#ffffff" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M150,80 A18,35 0 0 0 150,150" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+  <line x1="138" y1="38" x2="138" y2="80" stroke="currentColor" stroke-width="1.2" marker-end="url(#pa-arr1)"/>
+  <text x="40" y="18" font-size="13" fill="currentColor">cut here to make two pieces</text>
+  <text x="40" y="33" font-size="13" fill="currentColor">of equal length</text>
+</svg><figcaption>Redrawn from Figure 1.1: where to cut the second cylinder.</figcaption></figure>
+    <ul>
+      <li>step 8 Put 10 cm<sup>3</sup> of hot water into test-tube 2 and put a bung in the top of the test-tube.</li>
+      <li>step 9 Start the stop-clock. Shake test-tube 2 until the colour of the liquid in test-tube 2 is the same colour as the liquid in test-tube 1. Stop the stop-clock and record the time.</li>
+      <li>step 10 Cut the third beetroot cylinder into four pieces of equal length. Put the four pieces of beetroot into test-tube 4.</li>
+      <li>step 11 Repeat steps 8 and 9 with test-tube 4.</li>
+      <li>step 12 Cut the fourth beetroot cylinder into eight pieces of equal length. Put the eight pieces of beetroot into test-tube 8.</li>
+      <li>step 13 Repeat steps 8 and 9 with test-tube 8.</li>
+      <li>step 14 Measure the final temperature of the hot water in the beaker and record this measurement.</li>
+    </ul>
+    <figure class="diagram"><svg viewBox="0 0 220 300" role="img" aria-label="Part of a thermometer scale from 20 to 50 degrees Celsius with one-degree divisions; the liquid column ends at the sixth division above 40." font-family="DM Sans, sans-serif">
+  <line x1="50" y1="10" x2="50" y2="298" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="170" y1="10" x2="170" y2="298" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="90" y="10" width="14" height="288" fill="#ffffff" stroke="currentColor" stroke-width="1.4"/>
+  <rect x="90" y="62" width="14" height="236" fill="#4a90d9" fill-opacity="0.75" stroke="currentColor" stroke-width="1.4"/>
+  <line x1="104" y1="270" x2="120" y2="270" stroke="currentColor" stroke-width="1.3"/>
+<text x="125" y="274.5" font-size="13" fill="currentColor">20</text>
+<line x1="104" y1="262" x2="111" y2="262" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="254" x2="111" y2="254" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="246" x2="111" y2="246" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="238" x2="111" y2="238" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="230" x2="115" y2="230" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="222" x2="111" y2="222" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="214" x2="111" y2="214" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="206" x2="111" y2="206" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="198" x2="111" y2="198" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="190" x2="120" y2="190" stroke="currentColor" stroke-width="1.3"/>
+<text x="125" y="194.5" font-size="13" fill="currentColor">30</text>
+<line x1="104" y1="182" x2="111" y2="182" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="174" x2="111" y2="174" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="166" x2="111" y2="166" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="158" x2="111" y2="158" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="150" x2="115" y2="150" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="142" x2="111" y2="142" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="134" x2="111" y2="134" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="126" x2="111" y2="126" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="118" x2="111" y2="118" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="110" x2="120" y2="110" stroke="currentColor" stroke-width="1.3"/>
+<text x="125" y="114.5" font-size="13" fill="currentColor">40</text>
+<line x1="104" y1="102" x2="111" y2="102" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="94" x2="111" y2="94" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="86" x2="111" y2="86" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="78" x2="111" y2="78" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="70" x2="115" y2="70" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="62" x2="111" y2="62" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="54" x2="111" y2="54" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="46" x2="111" y2="46" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="38" x2="111" y2="38" stroke="currentColor" stroke-width="0.9"/>
+<line x1="104" y1="30" x2="120" y2="30" stroke="currentColor" stroke-width="1.3"/>
+<text x="125" y="34.5" font-size="13" fill="currentColor">50</text>
+</svg><figcaption>Redrawn from Figure 1.2: part of the thermometer from step 14 (1 &deg;C divisions).</figcaption></figure>
+  </div>
+  <p><strong>(a)(i) Figure 1.2 shows part of the thermometer from step 14. Record the temperature shown on the thermometer in the space provided.</strong> [1]</p>
+  <p>46 &deg;C</p>
+  <div class="pp-stimulus"><p>Figure 1.3 shows the time taken for the liquid in each test-tube to become the same colour as the liquid in test-tube 1.</p>
+    <figure class="diagram"><svg viewBox="0 0 420 160" role="img" aria-label="Three digital stop-clocks reading in minutes and seconds: test-tube 2 shows 01:13, test-tube 4 shows 01:05, test-tube 8 shows 00:27." font-family="DM Sans, sans-serif">
+  <g>
+    <rect x="58" y="12" width="24" height="10" rx="3" fill="#ffffff" stroke="currentColor" stroke-width="1.3"/>
+    <rect x="12" y="20" width="116" height="104" rx="34" fill="#e8f0fe" stroke="currentColor" stroke-width="1.6"/>
+    <text x="70" y="50" font-size="11" text-anchor="middle" fill="currentColor">minutes:seconds</text>
+    <rect x="28" y="57" width="84" height="38" rx="6" fill="#ffffff" stroke="currentColor" stroke-width="1.4"/>
+    <text x="70" y="85" font-size="24" font-family="DM Mono, monospace" text-anchor="middle" fill="currentColor">01:13</text>
+    <text x="70" y="148" font-size="13" text-anchor="middle" fill="currentColor">test-tube <tspan font-weight="700">2</tspan></text>
+  </g>
+  <g>
+    <rect x="198" y="12" width="24" height="10" rx="3" fill="#ffffff" stroke="currentColor" stroke-width="1.3"/>
+    <rect x="152" y="20" width="116" height="104" rx="34" fill="#e8f0fe" stroke="currentColor" stroke-width="1.6"/>
+    <text x="210" y="50" font-size="11" text-anchor="middle" fill="currentColor">minutes:seconds</text>
+    <rect x="168" y="57" width="84" height="38" rx="6" fill="#ffffff" stroke="currentColor" stroke-width="1.4"/>
+    <text x="210" y="85" font-size="24" font-family="DM Mono, monospace" text-anchor="middle" fill="currentColor">01:05</text>
+    <text x="210" y="148" font-size="13" text-anchor="middle" fill="currentColor">test-tube <tspan font-weight="700">4</tspan></text>
+  </g>
+  <g>
+    <rect x="338" y="12" width="24" height="10" rx="3" fill="#ffffff" stroke="currentColor" stroke-width="1.3"/>
+    <rect x="292" y="20" width="116" height="104" rx="34" fill="#e8f0fe" stroke="currentColor" stroke-width="1.6"/>
+    <text x="350" y="50" font-size="11" text-anchor="middle" fill="currentColor">minutes:seconds</text>
+    <rect x="308" y="57" width="84" height="38" rx="6" fill="#ffffff" stroke="currentColor" stroke-width="1.4"/>
+    <text x="350" y="85" font-size="24" font-family="DM Mono, monospace" text-anchor="middle" fill="currentColor">00:27</text>
+    <text x="350" y="148" font-size="13" text-anchor="middle" fill="currentColor">test-tube <tspan font-weight="700">8</tspan></text>
+  </g>
+</svg><figcaption>Redrawn from Figure 1.3: the stop-clock readings for test-tubes 2, 4 and 8.</figcaption></figure>
+  </div>
+  <p><strong>(a)(ii) Prepare a table and record the results shown in Figure 1.3. Convert the times on the stop-clocks to seconds.</strong> [4]</p>
+  <div class="table-wrap"><table>
+    <tr><th>number of pieces of beetroot</th><th>time / s</th></tr>
+    <tr><td>2</td><td>73</td></tr>
+    <tr><td>4</td><td>65</td></tr>
+    <tr><td>8</td><td>27</td></tr>
+  </table></div>
+  <p><em>Working:</em> 01:13 = 60 + 13 = 73 s; 01:05 = 60 + 5 = 65 s; 00:27 = 27 s. The table is ruled, has a header row, the unit (s) only in the heading and plain numbers in the body.</p>
+  <p><strong>(a)(iii) State a conclusion for the results.</strong> [1]</p>
+  <p>The larger the surface area of the beetroot, the faster the pigment diffuses out (the less time it takes for the liquid to reach the same colour).</p>
+  <p><strong>(a)(iv) State the independent and dependent variables in this investigation.</strong> [2]</p>
+  <p>Independent variable: the surface area of the beetroot (the number of pieces it is cut into).<br>Dependent variable: the time taken for the liquid to become the same colour as the liquid in test-tube 1.</p>
+  <p><strong>(a)(v) The temperature of the hot water decreased during the investigation. Suggest one way of improving the method to reduce this source of error.</strong> [1]</p>
+  <p>Keep the hot water in a thermostatically controlled water-bath set at 60 &deg;C.</p>
+  <p><strong>(a)(vi) State two possible sources of error for the method used in step 9.</strong> [2]</p>
+  <p>1 The test-tube may not be shaken with the same strength (or speed) each time.<br>2 Deciding when two liquids are the same colour is difficult and subjective, so the moment to stop the clock is a judgement.</p>
+  <p><strong>(a)(vii) Using a scalpel to cut the beetroot cylinders was a safety hazard. State one safety precaution that would reduce the risk of an injury.</strong> [1]</p>
+  <p>Cut downwards onto a white tile, with the blade moving away from your fingers.</p>
+  <div class="pp-stimulus"><p>Figure 1.4 is a photograph of a leaf from a beet plant, <em>Beta vulgaris</em>.</p>
+    <figure class="diagram"><svg viewBox="0 0 430 302" role="img" aria-label="Line illustration of a beet leaf: a long curved leaf stalk at the upper left, a broad blade with a wavy margin, a small step in the margin near the base, a V-shaped notch on the upper margin, a midrib running to the tip and side veins that branch alternately. Line PQ beside the leaf marks its maximum width." font-family="DM Sans, sans-serif">
+  <path d="M6,31.6 L10.1,31.9 L14.2,32.3 L18.3,32.7 L22.3,33.1 L26.3,33.6 L30.3,34.1 L34.2,34.7 L38.1,35.3 L42,36 L45.8,36.7 L49.6,37.5 L53.4,38.3 L57.1,39.2 L60.8,40.1 L64.5,41 L68.1,42.1 L71.7,43.1 L75.3,44.2 L78.9,45.3 L82.4,46.5 L85.9,47.8 L89.3,49.1 L92.7,50.4 L96.1,51.8 L99.5,53.2 L102.8,54.7 L106.1,56.2 L109.3,57.8 L112.6,59.4 L115.8,61" stroke="currentColor" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M115.8,61 L118,59 L119.6,58.2 L121.1,57.6 L122.5,57.2 L123.9,56.8 L125.2,56.5 L126.5,56.2 L127.7,56 L128.9,55.8 L130.1,55.7 L131.3,55.7 L132.4,55.7 L133.5,55.7 L134.6,55.9 L135.6,56.1 L136.6,56.3 L137.5,56.6 L138.5,56.9 L139.4,57.3 L140.3,57.7 L141.2,58.1 L142.1,58.5 L143,58.9 L143.9,59.3 L144.9,59.6 L145.9,59.8 L146.9,60 L148,60.1 L149.1,60.2 L150.2,60.2 L151.3,60.2 L152.5,60.1 L153.7,60 L154.8,60 L179,18.1 L180.5,17.5 L182,16.9 L183.4,16.3 L184.9,15.8 L186.3,15.3 L187.6,14.9 L189,14.6 L190.3,14.3 L191.5,14.1 L192.7,14 L193.8,14 L194.9,14 L196,14.2 L197,14.3 L198,14.6 L199,14.9 L199.9,15.2 L200.9,15.5 L201.8,15.9 L202.7,16.2 L203.7,16.6 L204.6,16.9 L205.6,17.2 L206.5,17.5 L207.6,17.7 L208.6,17.8 L209.6,18 L210.7,18 L211.8,18.1 L213,18.1 L214.2,18 L215.3,17.9 L216.5,17.8 L217.7,17.7 L218.9,17.6 L220.1,17.5 L221.3,17.4 L222.5,17.3 L223.6,17.3 L224.7,17.4 L225.8,17.5 L226.8,17.6 L227.8,17.9 L228.8,18.2 L229.7,18.5 L230.6,19 L231.4,19.5 L232.2,20.1 L233,20.7 L233.7,21.4 L234.4,22.1 L235.1,22.8 L235.8,23.5 L236.5,24.3 L237.2,25 L238,25.8 L238.7,26.5 L239.4,27.1 L240.2,27.7 L241,28.3 L241.9,28.8 L242.7,29.3 L243.6,29.7 L244.5,30.1 L245.5,30.4 L246.4,30.7 L247.4,30.9 L248.4,31.2 L249.4,31.4 L250.4,31.6 L251.4,31.8 L252.4,32.1 L253.4,32.4 L254.3,32.7 L255.2,33.1 L256.1,33.6 L256.9,34.1 L257.7,34.7 L258.5,35.3 L259.2,36 L259.9,36.8 L260.5,37.7 L261.1,38.6 L261.7,39.5 L262.2,40.5 L262.8,41.6 L263.3,42.6 L263.8,43.7 L264.4,44.7 L264.9,45.7 L265.4,46.8 L266,47.7 L266.6,48.7 L267.2,49.6 L267.9,50.4 L268.5,51.2 L269.3,51.9 L270,52.6 L270.8,53.2 L271.6,53.8 L272.4,54.4 L273.2,54.9 L274,55.4 L274.9,55.9 L275.7,56.4 L276.5,57 L277.3,57.5 L278.1,58.1 L278.9,58.7 L278.6,61.3 L278.2,63.8 L277.8,66.5 L277.4,69.2 L276.9,72 L276.4,74.8 L275.9,77.7 L277.4,77 L278.9,76.4 L280.3,75.9 L281.8,75.3 L283.2,74.8 L284.6,74.3 L286,73.8 L286.4,75.1 L286.8,76.4 L287.2,77.7 L287.6,78.9 L288,80.1 L288.5,81.3 L289,82.4 L289.6,83.4 L290.1,84.4 L290.7,85.3 L291.3,86.2 L292,87 L292.6,87.9 L293.3,88.6 L294,89.4 L294.7,90.2 L295.3,91 L296,91.8 L296.6,92.7 L297.3,93.6 L297.9,94.5 L298.4,95.5 L298.9,96.6 L299.4,97.7 L299.8,98.9 L300.2,100.2 L300.6,101.5 L300.9,102.9 L301.2,104.4 L301.5,105.9 L301.7,107.5 L301.9,109 L302.1,110.6 L302.3,112.3 L302.5,113.9 L302.7,115.5 L302.9,117.1 L303.2,118.6 L303.4,120.2 L303.7,121.6 L304,123.1 L304.3,124.4 L304.7,125.8 L305.1,127 L305.5,128.3 L306,129.4 L306.4,130.6 L306.9,131.7 L307.4,132.9 L307.9,134 L308.3,135.2 L308.8,136.4 L309.2,137.6 L309.5,139 L309.9,140.4 L310.1,141.8 L310.4,143.4 L310.6,144.9 L310.8,146.6 L310.9,148.3 L311,150.1 L311.1,151.8 L311.2,153.7 L311.3,155.5 L311.3,157.4 L311.4,159.3 L311.4,161.2 L311.4,163.1 L311.5,165 L311.4,167 L311.4,169 L311.3,171.2 L311,173.7 L311,173.7 L309.1,175 L307.4,176 L305.8,176.8 L304.3,177.5 L302.7,178.2 L301.2,178.8 L299.7,179.5 L298.2,180.1 L296.7,180.8 L295.2,181.4 L293.7,182.1 L292.2,182.8 L290.6,183.5 L289.1,184.1 L287.6,184.8 L286,185.5 L284.5,186.2 L283,186.9 L281.5,187.5 L280.1,188 L278.6,188.5 L277.3,189 L275.9,189.4 L274.6,189.7 L273.3,189.9 L272.1,190 L271,190 L269.8,190 L268.7,190 L267.6,190 L266.5,189.9 L265.4,189.9 L264.3,189.9 L263.2,189.9 L262,189.9 L260.8,190 L259.6,190.1 L258.4,190.3 L257.1,190.5 L255.9,190.8 L254.5,191.1 L253.2,191.5 L251.8,191.9 L250.4,192.3 L249,192.8 L247.6,193.3 L246.2,193.8 L244.8,194.2 L243.4,194.7 L242,195.1 L240.7,195.5 L239.3,195.9 L238,196.2 L236.8,196.4 L235.5,196.6 L234.3,196.7 L233.2,196.7 L232.1,196.7 L231,196.6 L230,196.4 L229,196.2 L228,195.9 L227,195.6 L226.1,195.3 L225.1,195 L224.2,194.7 L223.2,194.4 L222.3,194.1 L221.3,193.8 L220.3,193.6 L219.2,193.4 L218.2,193.3 L217.1,193.2 L216,193.2 L214.8,193.3 L213.6,193.3 L212.4,193.5 L211.2,193.7 L209.9,193.9 L208.7,194.1 L207.4,194.3 L206.1,194.6 L204.9,194.8 L203.6,195 L202.4,195.2 L201.2,195.3 L200,195.4 L198.9,195.4 L197.8,195.3 L196.7,195.2 L195.7,195.1 L194.7,194.8 L193.7,194.5 L192.8,194.1 L191.9,193.7 L191.1,193.2 L190.2,192.7 L189.4,192.2 L188.6,191.6 L187.8,191 L187,190.5 L186.2,189.9 L185.3,189.4 L184.5,188.9 L183.6,188.5 L182.7,188.1 L181.8,187.8 L180.8,187.5 L179.8,187.2 L178.8,187.1 L177.7,186.9 L176.7,186.8 L175.6,186.8 L174.4,186.8 L173.3,186.7 L172.2,186.7 L171.1,186.7 L169.9,186.7 L168.8,186.6 L167.8,186.5 L166.7,186.4 L165.7,186.2 L164.7,186 L163.8,185.6 L162.9,185.3 L162,184.8 L161.2,184.3 L160.4,183.7 L159.6,183 L158.9,182.3 L158.2,181.6 L157.5,180.8 L156.8,180 L156.2,179.2 L155.5,178.4 L154.9,177.5 L154.2,176.8 L153.5,176 L152.8,175.3 L152,174.6 L151.3,173.9 L150.5,173.4 L149.7,172.8 L148.8,172.4 L147.9,171.9 L147,171.5 L146.1,171.2 L145.1,170.9 L144.2,170.6 L143.2,170.3 L142.2,170 L141.3,169.7 L140.3,169.4 L139.4,169 L138.5,168.7 L137.6,168.2 L136.8,167.7 L136,167.1 L135.2,166.5 L134.5,165.8 L133.8,165 L133.2,164.1 L132.6,163.2 L132,162.2 L131.5,161.2 L131,160.1 L130.5,159 L130,157.9 L129.5,156.7 L129.1,155.6 L128.6,154.5 L128.1,153.4 L127.6,152.3 L127,151.2 L126.5,150.2 L125.9,149.3 L125.3,148.4 L124.7,147.5 L124,146.7 L123.3,145.9 L122.6,145.2 L121.9,144.5 L121.1,143.8 L120.4,143.2 L119.6,142.5 L118.9,141.8 L118.2,141.1 L117.5,140.4 L116.8,139.6 L116.1,138.8 L115.5,137.9 L115,136.9 L114.4,135.9 L113.9,134.7 L113.5,133.5 L113.1,132.3 L112.8,130.9 L112.4,129.5 L112.2,128 L111.9,126.4 L111.7,124.8 L111.5,123.2 L111.4,121.5 L111.2,119.8 L111.1,118.1 L110.9,116.5 L110.7,114.8 L110.5,113.2 L110.3,111.7 L110,110.1 L109.8,108.6 L109.5,107.1 L109.3,105.6 L109,104 L108.8,102.5 L108.6,100.9 L108.4,99.3 L108.2,97.6 L108.1,95.8 L108.1,93.9 L108.1,91.9 L108.2,89.8 L108.3,87.6 L108.6,85.2 L109,82.6 L109.5,79.8 L110.1,76.7 L111,73.1 L112.4,68.9 L115.8,61 Z" fill="#e8f0fe" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M115.8,61 L117.5,62 L119.1,63 L120.8,64 L122.5,64.9 L124.2,65.9 L125.9,66.9 L127.6,67.9 L129.3,68.9 L131,69.8 L132.7,70.8 L134.4,71.8 L136.1,72.8 L137.8,73.8 L139.5,74.7 L141.2,75.7 L142.9,76.7 L144.6,77.7 L146.3,78.7 L148,79.6 L149.7,80.6 L151.4,81.6 L153.1,82.6 L154.8,83.6 L156.5,84.5 L158.2,85.5 L159.9,86.5 L161.6,87.5 L163.3,88.5 L165,89.4 L166.7,90.4 L168.4,91.4 L170.1,92.4 L171.8,93.4 L173.5,94.3 L175.2,95.3 L176.9,96.3 L178.6,97.3 L180.3,98.3 L182,99.2 L183.7,100.2 L185.3,101.2 L187,102.2 L188.7,103.2 L190.4,104.1 L192.1,105.1 L193.8,106.1 L195.5,107.1 L197.2,108.1 L198.9,109 L200.6,110 L202.3,111 L204,112 L205.7,113 L207.4,113.9 L209.1,114.9 L210.8,115.9 L212.5,116.9 L214.2,117.9 L215.9,118.8 L217.6,119.8 L219.3,120.8 L221,121.8 L222.7,122.8 L224.4,123.7 L226.1,124.7 L227.8,125.7 L229.5,126.7 L231.2,127.7 L232.9,128.6 L234.6,129.6 L236.3,130.6 L238,131.6 L239.7,132.6 L241.4,133.5 L243.1,134.5 L244.8,135.5 L246.5,136.5 L248.2,137.5 L249.9,138.4 L251.5,139.4 L253.2,140.4 L254.9,141.4 L256.6,142.4 L258.3,143.3 L260,144.3 L261.7,145.3 L263.4,146.3 L265.1,147.3 L266.8,148.2 L268.5,149.2 L270.2,150.2 L271.9,151.2 L273.6,152.2 L275.3,153.1 L277,154.1 L278.7,155.1 L280.4,156.1 L282.1,157.1 L283.8,158 L285.5,159 L287.2,160 L288.9,161 L290.6,162 L292.3,162.9 L294,163.9 L295.7,164.9 L297.4,165.9 L299.1,166.9 L300.8,167.8 L302.5,168.8 L304.2,169.8" stroke="currentColor" stroke-width="2.2" fill="none"/>
+  <path d="M149.7,80.6 Q180,71.3 235.5,53.5" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M168.4,91.4 Q177.4,118.9 193.4,169.5" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M193.8,106.1 Q221.4,101.5 271.9,92.5" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M213.4,117.4 Q225,140.4 245.8,182.6" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M236.3,130.6 Q259.4,133.7 301.5,139.1" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M253.2,140.4 Q268.1,157.7 281.5,181.7" stroke="currentColor" stroke-width="1.1" fill="none"/>
+  <line x1="296" y1="262.4" x2="385.2" y2="107.9" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="290.9" y1="259.5" x2="301.1" y2="265.3" stroke="currentColor" stroke-width="1.8"/><line x1="380.1" y1="105" x2="390.2" y2="110.9" stroke="currentColor" stroke-width="1.8"/>
+  <text x="280" y="276.4" font-size="13" font-weight="700" fill="currentColor">P</text>
+  <text x="393.2" y="109.9" font-size="13" font-weight="700" fill="currentColor">Q</text>
+  <text x="420" y="292" font-size="12.5" text-anchor="end" fill="currentColor">magnification &#215;0.82</text>
+</svg><figcaption>Redrawn as a line illustration from Figure 1.4 (a photograph). On the printed paper, line PQ is 61 mm long.</figcaption></figure>
+  </div>
+  <p><strong>(b)(i) Draw a large diagram of the beet leaf shown in Figure 1.4.</strong> [4]</p>
+  <figure class="diagram"><svg viewBox="0 0 433 265" role="img" aria-label="Model drawing of the beet leaf: one clean continuous outline with the wavy margin, the step near the base and the V-shaped notch; the midrib drawn as a double line that runs on into the leaf stalk; six side veins branching alternately from the midrib; no shading." font-family="DM Sans, sans-serif">
+  <path d="M158.1,72.3 L161.2,69.6 L163.4,68.5 L165.4,67.7 L167.3,67.1 L169.1,66.5 L170.9,66.1 L172.7,65.7 L174.4,65.4 L176.1,65.2 L177.7,65 L179.3,65 L180.9,65 L182.4,65.1 L183.8,65.2 L185.2,65.5 L186.6,65.8 L187.9,66.3 L189.2,66.7 L190.4,67.2 L191.6,67.8 L192.9,68.3 L194.1,68.9 L195.3,69.4 L196.6,69.9 L197.9,70.4 L199.2,70.7 L200.7,70.9 L202.1,71.1 L203.6,71.1 L205.2,71.2 L206.7,71.1 L208.3,71 L209.9,70.9 L211.5,70.8 L244.6,13.6 L246.6,12.8 L248.6,11.9 L250.6,11.2 L252.6,10.4 L254.5,9.8 L256.4,9.2 L258.2,8.8 L259.9,8.4 L261.6,8.2 L263.3,8 L264.8,8 L266.3,8.1 L267.8,8.2 L269.2,8.5 L270.6,8.8 L271.9,9.2 L273.2,9.6 L274.5,10.1 L275.7,10.6 L277,11 L278.3,11.5 L279.6,12 L280.9,12.4 L282.2,12.7 L283.6,13 L285,13.3 L286.5,13.4 L287.9,13.5 L289.5,13.6 L291,13.5 L292.6,13.5 L294.2,13.4 L295.9,13.2 L297.5,13.1 L299.1,12.9 L300.8,12.7 L302.4,12.6 L304,12.6 L305.5,12.5 L307,12.6 L308.5,12.7 L309.9,12.9 L311.3,13.3 L312.6,13.7 L313.9,14.2 L315.1,14.8 L316.2,15.5 L317.3,16.3 L318.3,17.1 L319.4,18.1 L320.4,19 L321.3,20 L322.3,21.1 L323.2,22.1 L324.2,23.1 L325.2,24.1 L326.2,25 L327.2,25.9 L328.3,26.8 L329.4,27.6 L330.5,28.3 L331.7,28.9 L332.9,29.5 L334.2,30 L335.5,30.4 L336.8,30.8 L338.1,31.1 L339.5,31.5 L340.9,31.8 L342.2,32.1 L343.6,32.4 L344.9,32.7 L346.2,33.1 L347.5,33.6 L348.8,34.1 L350,34.8 L351.1,35.5 L352.2,36.3 L353.2,37.2 L354.2,38.1 L355.1,39.2 L356,40.4 L356.8,41.6 L357.6,42.9 L358.4,44.3 L359.1,45.7 L359.8,47.1 L360.6,48.6 L361.3,50 L362,51.4 L362.8,52.8 L363.5,54.1 L364.3,55.4 L365.2,56.6 L366.1,57.8 L367,58.8 L368,59.8 L369,60.8 L370,61.6 L371.1,62.4 L372.2,63.2 L373.3,63.9 L374.5,64.6 L375.6,65.3 L376.8,66 L377.9,66.7 L379,67.5 L380.1,68.3 L381.1,69.2 L380.7,72.6 L380.2,76.1 L379.7,79.7 L379.1,83.4 L378.4,87.2 L377.7,91.1 L377,95.1 L379.1,94.2 L381.1,93.4 L383.1,92.6 L385.1,91.9 L387,91.2 L389,90.5 L390.9,89.8 L391.4,91.6 L391.9,93.4 L392.5,95.1 L393,96.8 L393.7,98.4 L394.3,100 L395,101.5 L395.7,102.9 L396.5,104.2 L397.3,105.5 L398.2,106.7 L399,107.9 L399.9,109 L400.9,110.1 L401.8,111.1 L402.7,112.2 L403.6,113.3 L404.5,114.4 L405.4,115.6 L406.3,116.8 L407.1,118.1 L407.8,119.4 L408.5,120.9 L409.2,122.4 L409.8,124.1 L410.3,125.8 L410.8,127.7 L411.3,129.6 L411.6,131.6 L412,133.7 L412.3,135.8 L412.6,138 L412.9,140.2 L413.2,142.4 L413.4,144.6 L413.7,146.8 L414,148.9 L414.3,151.1 L414.7,153.1 L415.1,155.2 L415.5,157.1 L415.9,159 L416.4,160.8 L417,162.5 L417.6,164.2 L418.2,165.9 L418.8,167.4 L419.4,169 L420.1,170.5 L420.8,172.1 L421.4,173.7 L422,175.3 L422.5,177 L423,178.9 L423.5,180.8 L423.9,182.8 L424.2,184.9 L424.5,187 L424.7,189.3 L424.9,191.6 L425.1,194 L425.2,196.5 L425.3,199 L425.4,201.5 L425.5,204.1 L425.6,206.6 L425.6,209.2 L425.6,211.9 L425.7,214.5 L425.6,217.2 L425.6,220 L425.4,222.9 L425,226.4 L425,226.4 L422.4,228.2 L420.1,229.5 L417.9,230.6 L415.8,231.6 L413.7,232.5 L411.7,233.4 L409.6,234.3 L407.6,235.1 L405.5,236 L403.4,236.9 L401.4,237.8 L399.3,238.8 L397.2,239.7 L395.1,240.7 L393,241.6 L390.9,242.5 L388.8,243.5 L386.8,244.3 L384.7,245.2 L382.7,246 L380.8,246.6 L378.9,247.3 L377.1,247.8 L375.3,248.2 L373.5,248.5 L371.9,248.6 L370.3,248.7 L368.8,248.7 L367.2,248.7 L365.7,248.6 L364.2,248.6 L362.7,248.5 L361.2,248.5 L359.6,248.5 L358.1,248.5 L356.5,248.6 L354.8,248.8 L353.1,249 L351.4,249.3 L349.6,249.7 L347.8,250.1 L346,250.6 L344.1,251.2 L342.2,251.8 L340.3,252.5 L338.4,253.1 L336.4,253.8 L334.5,254.5 L332.6,255.1 L330.7,255.7 L328.9,256.2 L327,256.7 L325.3,257.1 L323.5,257.4 L321.8,257.6 L320.2,257.8 L318.7,257.8 L317.1,257.8 L315.7,257.6 L314.3,257.4 L312.9,257.1 L311.5,256.8 L310.2,256.4 L308.9,255.9 L307.6,255.5 L306.3,255.1 L305,254.6 L303.7,254.2 L302.4,253.9 L301,253.6 L299.6,253.3 L298.1,253.2 L296.6,253.1 L295.1,253.1 L293.5,253.1 L291.9,253.2 L290.2,253.4 L288.6,253.6 L286.9,253.9 L285.1,254.2 L283.4,254.6 L281.7,254.9 L279.9,255.2 L278.2,255.5 L276.5,255.7 L274.9,255.9 L273.3,256 L271.7,256 L270.2,256 L268.7,255.8 L267.3,255.6 L266,255.2 L264.7,254.8 L263.4,254.3 L262.2,253.7 L261.1,253.1 L259.9,252.4 L258.8,251.6 L257.7,250.9 L256.6,250.1 L255.5,249.3 L254.4,248.6 L253.2,247.9 L252.1,247.2 L250.9,246.6 L249.6,246.1 L248.3,245.6 L247,245.2 L245.7,244.9 L244.3,244.6 L242.8,244.4 L241.3,244.3 L239.8,244.2 L238.3,244.2 L236.8,244.2 L235.2,244.2 L233.7,244.2 L232.2,244.1 L230.7,244.1 L229.2,243.9 L227.7,243.7 L226.4,243.5 L225,243.1 L223.7,242.7 L222.5,242.2 L221.3,241.5 L220.2,240.8 L219.1,240 L218,239.1 L217,238.2 L216.1,237.1 L215.2,236.1 L214.2,235 L213.3,233.9 L212.4,232.7 L211.5,231.6 L210.6,230.5 L209.7,229.5 L208.7,228.5 L207.7,227.6 L206.6,226.7 L205.6,225.9 L204.4,225.2 L203.3,224.5 L202,223.9 L200.8,223.4 L199.5,222.9 L198.2,222.5 L196.9,222.1 L195.6,221.7 L194.3,221.3 L193,220.9 L191.7,220.5 L190.4,220 L189.2,219.5 L188,218.8 L186.8,218.2 L185.7,217.4 L184.7,216.5 L183.7,215.5 L182.8,214.4 L181.9,213.3 L181.1,212 L180.3,210.7 L179.6,209.3 L178.9,207.8 L178.2,206.3 L177.5,204.7 L176.9,203.2 L176.3,201.6 L175.6,200.1 L174.9,198.6 L174.2,197.1 L173.5,195.6 L172.8,194.3 L172,193 L171.1,191.7 L170.3,190.6 L169.4,189.4 L168.4,188.4 L167.4,187.4 L166.4,186.4 L165.4,185.5 L164.4,184.6 L163.4,183.7 L162.4,182.8 L161.4,181.8 L160.4,180.8 L159.5,179.7 L158.6,178.6 L157.8,177.4 L157,176 L156.2,174.6 L155.6,173.1 L155,171.5 L154.4,169.7 L154,167.9 L153.5,165.9 L153.2,163.9 L152.9,161.7 L152.6,159.6 L152.3,157.3 L152.1,155 L151.9,152.7 L151.7,150.4 L151.4,148.1 L151.2,145.9 L150.9,143.7 L150.6,141.5 L150.3,139.4 L149.9,137.3 L149.6,135.3 L149.2,133.2 L148.9,131.1 L148.5,129 L148.3,126.8 L148,124.6 L147.8,122.3 L147.7,119.8 L147.6,117.3 L147.6,114.6 L147.7,111.7 L147.9,108.6 L148.3,105.3 L148.8,101.8 L149.5,97.9 L150.4,93.7 L151.6,88.9 L153.4,83 L158.1,72.3 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M7.7,36.1 L13.3,36.5 L18.9,37 L24.4,37.5 L29.8,38.1 L35.2,38.8 L40.6,39.5 L45.9,40.3 L51.2,41.1 L56.4,42 L61.6,43 L66.8,44.1 L71.9,45.2 L76.9,46.3 L82,47.6 L86.9,48.9 L91.9,50.2 L96.7,51.6 L101.6,53.1 L106.4,54.7 L111.1,56.3 L115.8,58 L120.5,59.7 L125.1,61.5 L129.7,63.4 L134.2,65.3 L138.7,67.3 L143.1,69.3 L147.5,71.4 L151.9,73.6 L156.2,75.9" stroke="currentColor" stroke-width="1.4" fill="none"/>
+  <path d="M8.3,28.1 L14,28.5 L19.6,29 L25.2,29.5 L30.8,30.1 L36.3,30.8 L41.7,31.5 L47.2,32.3 L52.5,33.2 L57.9,34.1 L63.2,35.1 L68.4,36.2 L73.6,37.3 L78.8,38.5 L83.9,39.8 L89,41.1 L94,42.5 L99,43.9 L104,45.5 L108.9,47 L113.8,48.7 L118.6,50.4 L123.3,52.2 L128.1,54 L132.8,55.9 L137.4,57.9 L142,59.9 L146.6,62.1 L151.1,64.2 L155.5,66.5 L159.9,68.7" stroke="currentColor" stroke-width="1.4" fill="none"/>
+  <path d="M159.1,70.4 L161.5,71.8 L163.8,73.1 L166.1,74.5 L168.4,75.8 L170.7,77.1 L173.1,78.5 L175.4,79.8 L177.7,81.2 L180,82.5 L182.4,83.8 L184.7,85.2 L187,86.5 L189.3,87.9 L191.6,89.2 L194,90.5 L196.3,91.9 L198.6,93.2 L200.9,94.6 L203.2,95.9 L205.6,97.2 L207.9,98.6 L210.2,99.9 L212.5,101.3 L214.8,102.6 L217.2,103.9 L219.5,105.3 L221.8,106.6 L224.1,108 L226.5,109.3 L228.8,110.6 L231.1,112 L233.4,113.3 L235.7,114.7 L238.1,116 L240.4,117.3 L242.7,118.7 L245,120 L247.3,121.4 L249.7,122.7 L252,124 L254.3,125.4 L256.6,126.7 L258.9,128.1 L261.3,129.4 L263.6,130.7 L265.9,132.1 L268.2,133.4 L270.6,134.8 L272.9,136.1 L275.2,137.4 L277.5,138.8 L279.8,140.1 L282.2,141.5 L284.5,142.8 L286.8,144.1 L289.1,145.5 L291.4,146.8 L293.8,148.2 L296.1,149.5 L298.4,150.8 L300.7,152.2 L303,153.5 L305.4,154.9 L307.7,156.2 L310,157.5 L312.3,158.9 L314.6,160.2 L317,161.6 L319.3,162.9 L321.6,164.2 L323.9,165.6 L326.3,166.9 L328.6,168.3 L330.9,169.6 L333.2,170.9 L335.5,172.3 L337.9,173.6 L340.2,175 L342.5,176.3 L344.8,177.6 L347.1,179 L349.5,180.3 L351.8,181.7 L354.1,183 L356.4,184.3 L358.7,185.7 L361.1,187 L363.4,188.4 L365.7,189.7 L368,191 L370.4,192.4 L372.7,193.7 L375,195.1 L377.3,196.4 L379.6,197.7 L382,199.1 L384.3,200.4 L386.6,201.8 L388.9,203.1 L391.2,204.4 L393.6,205.8 L395.9,207.1 L398.2,208.5 L400.5,209.8 L402.8,211.1 L405.2,212.5 L407.5,213.8 L409.8,215.2 L412.1,216.5 L414.4,217.8" stroke="currentColor" stroke-width="1.2" fill="none"/>
+  <path d="M157,74.2 L159.3,75.5 L161.6,76.8 L164,78.2 L166.3,79.5 L168.6,80.9 L170.9,82.2 L173.2,83.5 L175.6,84.9 L177.9,86.2 L180.2,87.6 L182.5,88.9 L184.9,90.2 L187.2,91.6 L189.5,92.9 L191.8,94.3 L194.1,95.6 L196.5,96.9 L198.8,98.3 L201.1,99.6 L203.4,101 L205.7,102.3 L208.1,103.6 L210.4,105 L212.7,106.3 L215,107.7 L217.3,109 L219.7,110.3 L222,111.7 L224.3,113 L226.6,114.4 L229,115.7 L231.3,117 L233.6,118.4 L235.9,119.7 L238.2,121.1 L240.6,122.4 L242.9,123.7 L245.2,125.1 L247.5,126.4 L249.8,127.8 L252.2,129.1 L254.5,130.4 L256.8,131.8 L259.1,133.1 L261.4,134.5 L263.8,135.8 L266.1,137.1 L268.4,138.5 L270.7,139.8 L273,141.2 L275.4,142.5 L277.7,143.8 L280,145.2 L282.3,146.5 L284.7,147.9 L287,149.2 L289.3,150.5 L291.6,151.9 L293.9,153.2 L296.3,154.6 L298.6,155.9 L300.9,157.2 L303.2,158.6 L305.5,159.9 L307.9,161.3 L310.2,162.6 L312.5,163.9 L314.8,165.3 L317.1,166.6 L319.5,168 L321.8,169.3 L324.1,170.6 L326.4,172 L328.8,173.3 L331.1,174.7 L333.4,176 L335.7,177.3 L338,178.7 L340.4,180 L342.7,181.4 L345,182.7 L347.3,184 L349.6,185.4 L352,186.7 L354.3,188.1 L356.6,189.4 L358.9,190.7 L361.2,192.1 L363.6,193.4 L365.9,194.8 L368.2,196.1 L370.5,197.4 L372.8,198.8 L375.2,200.1 L377.5,201.5 L379.8,202.8 L382.1,204.1 L384.5,205.5 L386.8,206.8 L389.1,208.2 L391.4,209.5 L393.7,210.8 L396.1,212.2 L398.4,213.5 L400.7,214.9 L403,216.2 L405.3,217.5 L407.7,218.9 L410,220.2 L412.3,221.6" stroke="currentColor" stroke-width="1.2" fill="none"/>
+  <path d="M204.5,99.1 Q245.9,86.3 321.8,62" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M230,113.8 Q242.4,151.4 264.3,220.7" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M264.8,133.9 Q302.5,127.6 371.5,115.3" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M291.5,149.4 Q307.4,180.8 336,238.6" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M322.9,167.4 Q354.4,171.7 412.1,179.1" stroke="currentColor" stroke-width="1.1" fill="none"/><path d="M346.1,180.8 Q366.4,204.6 384.7,237.3" stroke="currentColor" stroke-width="1.1" fill="none"/>
+</svg><figcaption>Model drawing. On paper it should be at least 110 mm long and fill most of the space.</figcaption></figure>
+  <p>A full-mark drawing has: one clear, continuous pencil outline with no shading and no gaps; a large size (at least 110 mm long); the outline details that make it this leaf (the wavy margin, the V-shaped notch and the &ldquo;step&rdquo; in the margin where the wide part of the blade begins); the midrib as a double line running on into the leaf stalk; and at least two pairs of side veins that join the midrib and are offset (alternate), not opposite. See <a href="#b6-drawing" onclick="showSection('b6-drawing');return false;">Drawing Specimens &amp; Magnification</a>.</p>
+  <div class="pp-stimulus"><p>Line PQ on Figure 1.4 represents the maximum width of the beet leaf.</p>
+    <div class="ex-note">magnification = length of line PQ in Figure 1.4 &divide; actual width of the beet leaf</div>
+  </div>
+  <p><strong>(b)(ii) Measure the length of line PQ on Figure 1.4. Calculate the actual width of the beet leaf using the formula and your measurement. Give your answer to one decimal place.</strong> [3]</p>
+  <p>Length of line PQ = 61 mm</p>
+  <p>actual width = length of PQ &divide; magnification = 61 &divide; 0.82 = 74.39&hellip; = <strong>74.4 mm</strong></p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>In (a)(ii) the four marks are for a ruled table with a header line, headings with the unit only in the heading (&ldquo;time / s&rdquo;, and &ldquo;number of pieces&rdquo;, not just &ldquo;test-tube&rdquo;), all three times recorded, and every one converted correctly to seconds. &ldquo;sec&rdquo; is not accepted for seconds. In (a)(iii) a conclusion is the relationship, not a list of the times. In (a)(vi) a third creditworthy error is that test-tubes 2, 4 and 8 still hold beetroot while test-tube 1 does not. In (b)(ii) the answer must be in mm and rounded to one decimal place; a measurement of 60 mm or 62 mm still earns the calculation marks (73.2 mm or 75.6 mm). Do not write the &times; sign in front of an actual size.</div>
+
+  <h3 id="pp-b6-paper-2">Question 2: Planning: temperature and respiration in yeast</h3>
+  <p>The stand-alone six-mark plan. Every mark is for a separate idea: two variables, the method, what you keep the same, repeats and safety.</p>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/61/M/J/26 Q2</span> &middot; May/June 2026 &middot; [6 marks]</div>
+  <p><strong>Plan an investigation to determine the effect of temperature on the rate of respiration in yeast.</strong> [6]</p>
+  <ol>
+    <li>Set up five thermostatically controlled water-baths at 20, 30, 40, 50 and 60 &deg;C (the independent variable).</li>
+    <li>Put 10 cm<sup>3</sup> of 5% glucose solution into a boiling tube and add 1 g of dried yeast; stir to make a suspension. Use the same type of yeast, the same mass of yeast and the same volume and concentration of glucose in every tube.</li>
+    <li>Stand the tube in the first water-bath for 5 minutes so the mixture reaches the bath temperature.</li>
+    <li>Fit a bung and delivery tube connected to a gas syringe, then measure the volume of carbon dioxide collected in 5 minutes (the dependent variable). Rate = volume &divide; time.</li>
+    <li>Repeat at each of the other temperatures, keeping the time and the pH (add the same buffer) the same.</li>
+    <li>Do three trials at each temperature and calculate the mean volume.</li>
+    <li>Safety: wear eye protection and take care with the hot water at 50&ndash;60 &deg;C.</li>
+  </ol>
+  <figure class="diagram"><svg viewBox="0 0 420 250" role="img" aria-label="Apparatus for the plan: a boiling tube of yeast in glucose solution stands in a thermostatically controlled water-bath; a delivery tube from its bung leads to a gas syringe that collects the carbon dioxide." font-family="DM Sans, sans-serif">
+  <defs><marker id="pa-arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+  <rect x="30" y="110" width="170" height="110" fill="#ffffff" stroke="currentColor" stroke-width="1.6"/>
+  <rect x="31" y="128" width="168" height="91" fill="#e8f0fe"/>
+  <line x1="30" y1="128" x2="200" y2="128" stroke="#4a90d9" stroke-width="1.4"/>
+  <path d="M100,70 L100,190 A14,14 0 0 0 128,190 L128,70" fill="#ffffff" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M101,150 L101,190 A13,13 0 0 0 127,190 L127,150 Z" fill="#4a90d9" fill-opacity="0.35"/>
+  <line x1="101" y1="150" x2="127" y2="150" stroke="currentColor" stroke-width="1"/>
+  <rect x="96" y="58" width="36" height="14" fill="#1e3a5f"/>
+  <path d="M114,58 L114,36 L262,36 L262,58" stroke="currentColor" stroke-width="1.6" fill="none"/>
+  <rect x="240" y="58" width="150" height="34" fill="#ffffff" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="262" y1="58" x2="262" y2="92" stroke="currentColor" stroke-width="1.2"/>
+  <line x1="300" y1="58" x2="300" y2="92" stroke="currentColor" stroke-width="2.4"/>
+  <line x1="300" y1="75" x2="410" y2="75" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="270" y1="58" x2="270" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="282" y1="58" x2="282" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="294" y1="58" x2="294" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="306" y1="58" x2="306" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="318" y1="58" x2="318" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="330" y1="58" x2="330" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="342" y1="58" x2="342" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="354" y1="58" x2="354" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="366" y1="58" x2="366" y2="66" stroke="currentColor" stroke-width="0.9"/><line x1="378" y1="58" x2="378" y2="66" stroke="currentColor" stroke-width="0.9"/>
+  <line x1="60" y1="62" x2="60" y2="200" stroke="currentColor" stroke-width="1.3"/>
+  <circle cx="60" cy="203" r="4" fill="#4a90d9" stroke="currentColor" stroke-width="1"/>
+  <text x="250" y="114" font-size="12.5" fill="currentColor">gas syringe</text>
+  <text x="250" y="150" font-size="12.5" fill="currentColor">yeast + glucose solution</text>
+  <line x1="248" y1="146" x2="130" y2="170" stroke="currentColor" stroke-width="1"/>
+  <text x="250" y="190" font-size="12.5" fill="currentColor">water-bath at</text>
+  <text x="250" y="205" font-size="12.5" fill="currentColor">set temperature</text>
+  <line x1="248" y1="186" x2="200" y2="190" stroke="currentColor" stroke-width="1"/>
+  <text x="22" y="54" font-size="12.5" fill="currentColor">thermometer</text>
+  <text x="30" y="242" font-size="12" fill="currentColor">CO&#8322; pushes the plunger out; read the volume on the scale</text>
+</svg><figcaption>A labelled diagram is accepted as part of a plan. This one shows one tube at one temperature.</figcaption></figure>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>The mark scheme lists more ideas than there are marks, in groups: at least two temperatures, a measured dependent variable (volume of gas, bubbles counted, or another sign of respiration such as the time for methylene blue to decolourise), method detail (gas syringe or collecting gas over water, a thermostatically controlled water-bath, time to reach the temperature), up to three variables kept constant (type and amount of yeast, amount and concentration of sugar, the time period, pH), three trials, and a safety point. Saying only &ldquo;keep everything else the same&rdquo; earns nothing: name each variable. See <a href="#b6-planning" onclick="showSection('b6-planning');return false;">Planning an Investigation</a>.</div>
+
+  <h3 id="pp-b6-paper-3">Question 3: Food tests and fertiliser on potato yield</h3>
+  <p>Food-test recall, variables in a field trial, a line graph with an estimate read from it, and a percentage change.</p>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/61/M/J/26 Q3</span> &middot; May/June 2026 &middot; [15 marks]</div>
+  <div class="pp-stimulus"><p>(a) Potatoes are good sources of starch and vitamin C.</p></div>
+  <p><strong>(a)(i) State the name of the solution you would use to test a food sample for vitamin C.</strong> [1]</p>
+  <p>DCPIP</p>
+  <p><strong>(a)(ii) A sample of potato can be tested to show that it contains starch by adding iodine solution. State the expected result of a positive test.</strong> [1]</p>
+  <p>Blue-black</p>
+  <div class="pp-stimulus">
+    <p>(b) Scientists investigated the effect of the mass of fertiliser used on potato crop yield.</p>
+    <p>The scientists planted seed potatoes in six different fields.</p>
+    <p>They planted the same variety of seed potato in each field, and the same number of seed potatoes were planted per m<sup>2</sup>.</p>
+    <p>At the end of the growing period, the yields of the potato crop harvested in each field were measured.</p>
+  </div>
+  <p><strong>(b)(i) State two variables the scientists kept constant in this investigation.</strong> [2]</p>
+  <p>1 The variety of seed potato.<br>2 The number of seed potatoes planted per m<sup>2</sup> (also accepted: the length of the growing period).</p>
+  <div class="pp-stimulus"><p>The results of the investigation are shown in Table 3.1.</p>
+    <p>Table 3.1</p>
+    <div class="table-wrap"><table>
+      <tr><th>mass of fertiliser used /kg per hectare</th><th>potato crop yield /tonnes per hectare</th></tr>
+      <tr><td>60</td><td>32.5</td></tr>
+      <tr><td>115</td><td>40.0</td></tr>
+      <tr><td>170</td><td>43.5</td></tr>
+      <tr><td>230</td><td>45.0</td></tr>
+      <tr><td>285</td><td>44.5</td></tr>
+      <tr><td>340</td><td>44.0</td></tr>
+    </table></div>
+  </div>
+  <p><strong>(b)(ii) Plot a line graph on the grid of the data in Table 3.1.</strong> [4]</p>
+  <figure class="diagram"><svg viewBox="0 0 430 340" role="img" aria-label="Model line graph: potato crop yield in tonnes per hectare (30 to 46) against mass of fertiliser used in kg per hectare (0 to 350). Six plotted crosses joined by ruled straight lines rise from 32.5 at 60 kg to 45.0 at 230 kg, then fall slightly to 44.0 at 340 kg. Dashed lines from 90 kg up to the line and across to the y-axis give about 36.6 tonnes per hectare." font-family="DM Sans, sans-serif">
+  <line x1="70.0" y1="50.0" x2="70.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="80.0" y1="50.0" x2="80.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="90.0" y1="50.0" x2="90.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="100.0" y1="50.0" x2="100.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="110.0" y1="50.0" x2="110.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="120.0" y1="50.0" x2="120.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="130.0" y1="50.0" x2="130.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="140.0" y1="50.0" x2="140.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="150.0" y1="50.0" x2="150.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="160.0" y1="50.0" x2="160.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="170.0" y1="50.0" x2="170.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="180.0" y1="50.0" x2="180.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="190.0" y1="50.0" x2="190.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="200.0" y1="50.0" x2="200.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="210.0" y1="50.0" x2="210.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="220.0" y1="50.0" x2="220.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="230.0" y1="50.0" x2="230.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="240.0" y1="50.0" x2="240.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="250.0" y1="50.0" x2="250.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="260.0" y1="50.0" x2="260.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="270.0" y1="50.0" x2="270.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="280.0" y1="50.0" x2="280.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="290.0" y1="50.0" x2="290.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="300.0" y1="50.0" x2="300.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="310.0" y1="50.0" x2="310.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="320.0" y1="50.0" x2="320.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="330.0" y1="50.0" x2="330.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="340.0" y1="50.0" x2="340.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="350.0" y1="50.0" x2="350.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="360.0" y1="50.0" x2="360.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="370.0" y1="50.0" x2="370.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="380.0" y1="50.0" x2="380.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="390.0" y1="50.0" x2="390.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="400.0" y1="50.0" x2="400.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="410.0" y1="50.0" x2="410.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="420.0" y1="50.0" x2="420.0" y2="290.0" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="290" x2="420.0" y2="290" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="282.5" x2="420.0" y2="282.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="275" x2="420.0" y2="275" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="267.5" x2="420.0" y2="267.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="260" x2="420.0" y2="260" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="252.5" x2="420.0" y2="252.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="245" x2="420.0" y2="245" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="237.5" x2="420.0" y2="237.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="230" x2="420.0" y2="230" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="222.5" x2="420.0" y2="222.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="215" x2="420.0" y2="215" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="207.5" x2="420.0" y2="207.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="200" x2="420.0" y2="200" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="192.5" x2="420.0" y2="192.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="185" x2="420.0" y2="185" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="177.5" x2="420.0" y2="177.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="170" x2="420.0" y2="170" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="162.5" x2="420.0" y2="162.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="155" x2="420.0" y2="155" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="147.5" x2="420.0" y2="147.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="140" x2="420.0" y2="140" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="132.5" x2="420.0" y2="132.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="125" x2="420.0" y2="125" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="117.5" x2="420.0" y2="117.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="110" x2="420.0" y2="110" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="102.5" x2="420.0" y2="102.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="95" x2="420.0" y2="95" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="87.5" x2="420.0" y2="87.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="80" x2="420.0" y2="80" stroke="#c9d6ea" stroke-width="0.9"/>
+<line x1="70.0" y1="72.5" x2="420.0" y2="72.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="65" x2="420.0" y2="65" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="57.5" x2="420.0" y2="57.5" stroke="#c9d6ea" stroke-width="0.45"/>
+<line x1="70.0" y1="50" x2="420.0" y2="50" stroke="#c9d6ea" stroke-width="0.9"/>
+<text x="70.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">0</text>
+<text x="120.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">50</text>
+<text x="170.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">100</text>
+<text x="220.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">150</text>
+<text x="270.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">200</text>
+<text x="320.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">250</text>
+<text x="370.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">300</text>
+<text x="420.0" y="306.0" font-size="12" text-anchor="middle" fill="currentColor">350</text>
+<text x="64.0" y="294" font-size="12" text-anchor="end" fill="currentColor">30</text>
+<text x="64.0" y="264" font-size="12" text-anchor="end" fill="currentColor">32</text>
+<text x="64.0" y="234" font-size="12" text-anchor="end" fill="currentColor">34</text>
+<text x="64.0" y="204" font-size="12" text-anchor="end" fill="currentColor">36</text>
+<text x="64.0" y="174" font-size="12" text-anchor="end" fill="currentColor">38</text>
+<text x="64.0" y="144" font-size="12" text-anchor="end" fill="currentColor">40</text>
+<text x="64.0" y="114" font-size="12" text-anchor="end" fill="currentColor">42</text>
+<text x="64.0" y="84" font-size="12" text-anchor="end" fill="currentColor">44</text>
+<text x="64.0" y="54" font-size="12" text-anchor="end" fill="currentColor">46</text>
+  <line x1="70.0" y1="290.0" x2="420.0" y2="290.0" stroke="currentColor" stroke-width="1.4"/>
+  <line x1="70.0" y1="290.0" x2="70.0" y2="50.0" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M130,252.5 L185,140 L240,87.5 L300,65 L355,72.5 L410,80" stroke="#1e3a5f" stroke-width="1.5" fill="none"/>
+  <path d="M126.0,248.5 L134.0,256.5 M126.0,256.5 L134.0,248.5" stroke="currentColor" stroke-width="1.6"/><path d="M181.0,136 L189.0,144 M181.0,144 L189.0,136" stroke="currentColor" stroke-width="1.6"/><path d="M236.0,83.5 L244.0,91.5 M236.0,91.5 L244.0,83.5" stroke="currentColor" stroke-width="1.6"/><path d="M296.0,61 L304.0,69 M296.0,69 L304.0,61" stroke="currentColor" stroke-width="1.6"/><path d="M351.0,68.5 L359.0,76.5 M351.0,76.5 L359.0,68.5" stroke="currentColor" stroke-width="1.6"/><path d="M406.0,76 L414.0,84 M406.0,84 L414.0,76" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M160.0,290.0 L160.0,191.1 L70.0,191.1" stroke="#4a90d9" stroke-width="1.5" stroke-dasharray="5 3" fill="none"/>
+  <text x="74.0" y="186.1" font-size="11.5" fill="#1e3a5f">36.6</text>
+  <text x="245.0" y="324.0" font-size="12.5" text-anchor="middle" fill="currentColor">mass of fertiliser used / kg per hectare</text>
+  <text transform="translate(18,170.0) rotate(-90)" font-size="12.5" text-anchor="middle" fill="currentColor">potato crop yield / tonnes per hectare</text>
+</svg><figcaption>Model graph, drawn to scale: x-axis 50 kg per hectare per large square, y-axis 2 tonnes per hectare per large square starting at 30. The dashed line is the working for (b)(iv).</figcaption></figure>
+  <p>Mass of fertiliser on the x-axis and yield on the y-axis, both labelled with their units; even scales that make the points cover more than half the grid in each direction (the y-axis does not need to start at 0); six small crosses each within half a small square; the points joined with ruled straight lines from the first point to the last, with no extension beyond them. A smooth best-fit curve through all the points is also accepted.</p>
+  <p><strong>(b)(iii) Describe the effect on the potato crop yield of increasing the mass of fertiliser used.</strong> [1]</p>
+  <p>As the mass of fertiliser increases, the yield increases (up to 230 kg per hectare) and then decreases slightly.</p>
+  <p><strong>(b)(iv) Use your graph to estimate the potato crop yield when 90kg of fertiliser per hectare was used. Show on the graph how you obtained your estimate.</strong> [2]</p>
+  <p>About 36.6 tonnes per hectare: a line drawn up from 90 kg on the x-axis to the graph line, then across to the y-axis (dashed line above). Your value must match your own graph to within half a small square.</p>
+  <p><strong>(b)(v) Using the data in Table 3.1, calculate the percentage change in the potato crop yield when the mass of fertiliser used was increased from 60kg per hectare to 285kg per hectare. Give your answer to three significant figures.</strong> [3]</p>
+  <p>change = 44.5 &minus; 32.5 = 12.0 tonnes per hectare<br>percentage change = 12.0 &divide; 32.5 &times; 100 = 36.923&hellip; = <strong>36.9%</strong></p>
+  <div class="pp-stimulus"><p>(c) Fertilisers contain nitrates which are used by plants to make proteins.</p></div>
+  <p><strong>(c) State the name of the solution used to test for protein.</strong> [1]</p>
+  <p>Biuret solution</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Name solutions exactly: DCPIP for vitamin C and biuret for protein; for starch the result is a colour, &ldquo;blue-black&rdquo;, not just &ldquo;positive&rdquo;. In (b)(i) the constants are in the stem, so read it again before answering. The graph loses marks for blobs bigger than half a small square, thick or &ldquo;feathered&rdquo; lines, or a line extended past the first or last point. In (b)(iv) the estimate only scores if you show the line on the graph. In (b)(v) divide by the <em>original</em> value (32.5), then round to three significant figures at the end. See <a href="#b6-data" onclick="showSection('b6-data');return false;">Tables, Graphs &amp; Calculations</a> and <a href="#b6-tests" onclick="showSection('b6-tests');return false;">Food Tests &amp; Other Tests</a>.</div>
+
+  <div class="tip-box"><div class="tip-label">Mark yourself</div>
+    <ul>
+      <li>Question 1: Beetroot pigment, surface area and the beet leaf &mdash; ___ / 19</li>
+      <li>Question 2: Planning a yeast respiration investigation &mdash; ___ / 6</li>
+      <li>Question 3: Food tests and fertiliser graph &mdash; ___ / 15</li>
+      <li><strong>Total &mdash; ___ / 40</strong></li>
+    </ul>
+    Give a mark only where your answer makes the same point as the model answer. For the plan, count one mark per different idea, up to 6. For the graph, check each point to within half a small square.
+  </div>
+
+  <p class="pp-credit">Questions &copy; UCLES / Cambridge University Press &amp; Assessment, Cambridge IGCSE Biology 0610 Paper 6 (Alternative to Practical), reproduced for revision purposes with references. The model answers and commentary are original and are not official Cambridge mark schemes.</p>
 </div>
 
 <div class="section" id="sec-b6-p-inv">
@@ -1041,7 +1543,270 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
 </div>
 
 <div class="section" id="sec-b6-p-plan">
-  <div class="section-header"><span class="form-badge">Paper 6</span><h2>Planning Questions</h2><p class="purpose">Coming soon.</p></div>
+  <div class="section-header">
+    <span class="form-badge">Paper 6 &middot; Practice</span>
+    <h2>Practice D: Planning Investigations</h2>
+    <p class="purpose">Ten real 6-mark planning questions from 0610 Paper 6 (2020&ndash;2026), grouped by topic: enzymes and food content, respiration and exercise, water and plants, and light and temperature in plants. Each has a full-mark plan written the way a strong student would write it in about 8&ndash;10 minutes.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">How to use this section</div>Cover the answer, set a timer for 9 minutes (about 1.5 minutes per mark: Paper 6 is 40 marks in 1 hour) and write your own numbered plan. Then press <strong>Show answer</strong> and tick off each marking point you hit: what you change (at least five values), what you measure and how, what you keep the same, repeats, a control where it makes sense, how the results answer the question, and a safety point that fits the method. The reference <strong>0610/62/F/M/25 Q1(b)</strong> means syllabus 0610 / paper 62 / February&ndash;March session / 2025, Question 1 part (b) (M/J = May/June, O/N = October/November). For the general method behind every plan, see <a href="#b6-planning">Planning an Investigation</a>.</div>
+
+  <h3 id="pp-b6-p-plan-1">Enzymes and food content</h3>
+  <p>These plans need a way of turning &ldquo;enzyme activity&rdquo; or &ldquo;vitamin C concentration&rdquo; into a number: a time for a change, a pH after a set time, or a volume added until a colour change. Recap: <a href="../igcse-biology-notes/#enzymes">Topic 5 notes: Enzymes</a> and <a href="../igcse-biology-notes/#biological-molecules">Topic 4 notes: Biological molecules</a>.</p>
+  <div class="mistake-box"><div class="mistake-label">What examiners keep seeing</div>A list of independent, dependent and controlled variables on its own is not a plan: you must say what you actually do. Words such as &ldquo;about 5 cm<sup>3</sup>&rdquo; or &ldquo;a known volume&rdquo; are too vague, because they suggest the quantity is not really fixed. In the vitamin C question many students timed the DCPIP colour change instead of measuring the volume added. Predictions of the results are not asked for, and safety points such as lab coats or tongs for a tube at 37 &deg;C are not credited because they do not match a real risk.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/62/F/M/25 Q1(b)</span> &middot; February/March 2025 &middot; [6 marks]</div>
+    <div class="pp-stimulus"><p>Eggs contain a protein called albumen. Albumen will turn from cloudy to clear when it is digested by pepsin, a protease enzyme.</p></div>
+    <p><strong>(b) Plan an investigation to determine the effect of pH on the digestion of albumen by protease.</strong> [6]</p>
+    <ol>
+      <li>Make a cloudy albumen suspension by boiling egg white, chopping it finely and shaking it with distilled water. Use the same suspension for every tube.</li>
+      <li>Set up five test-tubes. Into each, use a syringe to put 5 cm<sup>3</sup> of albumen suspension and 2 cm<sup>3</sup> of a buffer solution: pH 2, 4, 6, 8 and 10.</li>
+      <li>Stand the tubes, and a tube of 1% pepsin solution, in a thermostatically controlled water-bath at 37 &deg;C for 5 minutes so they reach the same temperature.</li>
+      <li>Add 2 cm<sup>3</sup> of the pepsin solution to the first tube, shake once and start the stop-clock at the same moment.</li>
+      <li>Hold the tube in front of a card marked with a black cross. Record the time taken for the cross to become clearly visible through the mixture (stop at 20 minutes if it never clears).</li>
+      <li>Control: repeat at each pH with 2 cm<sup>3</sup> of boiled (denatured) pepsin, to show that the enzyme causes the change.</li>
+      <li>Keep constant: the egg and its suspension, the volumes of albumen, buffer and pepsin, the pepsin concentration and the temperature.</li>
+      <li>Do the whole investigation three times and calculate a mean time for each pH.</li>
+      <li>Wear eye protection, because pH 2 and pH 10 buffers are irritants.</li>
+    </ol>
+    <p>Conclusion: the rate of digestion is 1 &divide; mean time; the pH with the shortest mean time (highest rate) is the best of those tested for pepsin.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Marks go to several pH values (made with buffer solutions), a measured end point (time for the mixture to clear), method detail (buffers, the cross behind the tube, starting the clock as the enzyme goes in), two fixed variables (here volumes and concentration of albumen and pepsin, temperature), repeats and a relevant safety point. The examiner report says many strong candidates still lost marks by writing only a list of variables and by giving safety points, such as a lab coat, that had nothing to do with their method.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/63/M/J/26 Q2(b)(i)</span> &middot; May/June 2026 &middot; [6 marks]</div>
+    <div class="pp-stimulus"><p>Milk is a liquid food that contains fat.</p>
+      <p>The enzyme lipase catalyses the breakdown of the fat in milk into fatty acids and glycerol.</p>
+      <p>As the concentration of fatty acids increases, the pH of the milk decreases.</p></div>
+    <p><strong>(b)(i) Plan an investigation to determine how temperature affects the activity of lipase.</strong> [6]</p>
+    <ol>
+      <li>Use a measuring cylinder to put 20 cm<sup>3</sup> of the same full-fat milk into each of five boiling tubes.</li>
+      <li>Stand one tube in each of five thermostatically controlled water-baths at 20, 30, 40, 50 and 60 &deg;C, with a separate tube of lipase solution in each bath. Leave them for 10 minutes and check each temperature with a thermometer.</li>
+      <li>Measure the starting pH of the milk with a pH meter.</li>
+      <li>Add 5 cm<sup>3</sup> of lipase solution (same concentration each time) with a syringe, stir and start the stop-clock.</li>
+      <li>After exactly 10 minutes measure the pH again and work out the fall in pH.</li>
+      <li>Control: repeat at each temperature using boiled lipase.</li>
+      <li>Keep constant: type and volume of milk, volume and concentration of lipase, and the 10-minute time.</li>
+      <li>Repeat the whole set twice more and find the mean fall in pH at each temperature.</li>
+      <li>Wear eye protection; do not taste the milk.</li>
+    </ol>
+    <p>Conclusion: the larger the fall in pH in 10 minutes, the more active the lipase; the temperature with the largest mean fall is the best of those tested.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>The stem tells you what to measure: the pH falls as fatty acids are made, so the dependent variable is the pH after a set time (or the time to reach a set pH), measured with a pH meter, pH paper or an indicator. Further marks go to how the water-bath temperature is kept, leaving the tubes to reach temperature first, up to three fixed variables (milk type, milk volume, lipase volume and concentration), repeats and goggles.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/62/F/M/23 Q2(b)</span> &middot; February/March 2023 &middot; [6 marks]</div>
+    <div class="pp-stimulus"><p>Fruit juice contains vitamin C.</p></div>
+    <p><strong>(b) Plan an investigation to determine the effect of temperature on vitamin C concentration in fruit juice.</strong> [6]</p>
+    <ol>
+      <li>Put 20 cm<sup>3</sup> of the same fruit juice into each of five boiling tubes.</li>
+      <li>Heat each tube in a water-bath at a different temperature (20, 40, 60, 80 and 100 &deg;C) for 10 minutes, checking the temperature with a thermometer. Then cool all the tubes to room temperature.</li>
+      <li>Use a 1 cm<sup>3</sup> syringe to put 1 cm<sup>3</sup> of DCPIP solution (same concentration each time) into a clean test-tube.</li>
+      <li>Fill a graduated pipette with juice from the first tube. Add the juice to the DCPIP one drop at a time, shaking after each drop.</li>
+      <li>Stop when the blue colour just disappears (decolourised) and stays gone after shaking. Record the volume of juice used.</li>
+      <li>Repeat for each temperature, keeping the type of juice, heating time and the volume and concentration of DCPIP the same.</li>
+      <li>Do three trials for each temperature and calculate the mean volume.</li>
+      <li>Wear eye protection and handle the hot tubes with a test-tube holder.</li>
+    </ol>
+    <p>Conclusion: the more juice needed to decolourise the DCPIP, the less vitamin C it contains, so compare the mean volumes to see how the temperature changed the vitamin C concentration.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>The dependent variable mark needs the <em>volume</em> (or number of drops) of juice added to a fixed volume of DCPIP until it decolourises, or DCPIP added to fixed juice. Method marks go to reaching the temperature first, a named way of measuring the volume, shaking after each drop and a clear end point. The examiner report says many candidates timed the colour change instead, which led them to fix both volumes and lose method marks; it also says some listed temperature as both the independent variable and a controlled variable, which contradicts the plan.</div>
+
+  <h3 id="pp-b6-p-plan-2">Respiration and exercise</h3>
+  <p>Respiration plans measure a product (carbon dioxide gas) in a set time; exercise plans measure a body response (pulse) before and after a fixed amount of activity. Recap: <a href="../igcse-biology-notes/#respiration">Topic 12 notes: Respiration</a> and <a href="../igcse-biology-notes/#transport-animals">Topic 9 notes: Transport in animals</a>.</p>
+  <div class="mistake-box"><div class="mistake-label">What examiners keep seeing</div>In the yeast question many candidates planned with bread dough, although the question said to use a yeast suspension: read the question for the material you must use. &ldquo;Use a water-bath&rdquo; on its own does not show how temperature is controlled; say that it is thermostatically controlled, or that you add hot or cold water and check it with a thermometer.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/62/O/N/20 Q1(d)(ii)</span> &middot; October/November 2020 &middot; [6 marks]</div>
+    <div class="pp-stimulus"><p>(d) The dough mixture in step 1 contained 50 g of flour, 3 g of sugar and 2 g of yeast. Carbon dioxide gas is produced when yeast respires. The gas causes the dough to rise.</p></div>
+    <p><strong>(d)(ii) Plan an investigation to determine the effect of the mass of sugar on the volume of carbon dioxide produced by a yeast suspension.</strong> [6]</p>
+    <ol>
+      <li>Make one yeast suspension by stirring 10 g of dried yeast into 250 cm<sup>3</sup> of warm water.</li>
+      <li>Measure 40 cm<sup>3</sup> of the suspension into each of six conical flasks with a measuring cylinder.</li>
+      <li>Weigh 0, 1, 2, 3, 4 and 5 g of glucose on a balance and add one mass to each flask. The flask with 0 g is the control.</li>
+      <li>Stand the flasks in a thermostatically controlled water-bath at 35 &deg;C and leave them for 5 minutes to reach that temperature.</li>
+      <li>Fit a bung and delivery tube connected to a gas syringe on each flask and start a stop-clock.</li>
+      <li>Record the volume of carbon dioxide in the gas syringe after 20 minutes.</li>
+      <li>Keep constant: the yeast (same suspension), its volume, the type of sugar, the temperature and the time.</li>
+      <li>Repeat the whole investigation twice more and calculate the mean volume for each mass of sugar.</li>
+      <li>Wear eye protection when handling the yeast suspension and glassware.</li>
+    </ol>
+    <p>Conclusion: compare the mean volume of carbon dioxide made in 20 minutes for each mass of sugar; a larger volume means a faster rate of respiration.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Credit goes to several masses of sugar, a way of keeping the temperature steady, using the yeast suspension, a named way of collecting or detecting the gas (gas syringe, counting bubbles, water displacement or an indicator), measuring gas volume in a set time, two fixed variables, repeats, goggles and a control. The examiner report singles out plans that used dough instead of a yeast suspension and water-baths with no description of how their temperature was kept.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/62/O/N/25 Q2</span> &middot; October/November 2025 &middot; [6 marks]</div>
+    <p><strong>Plan an investigation to determine the effect of exercise intensity on heart rate in humans.</strong> [6]</p>
+    <ol>
+      <li>Use five volunteers of the same age, sex and similar fitness, who have no heart or breathing problems.</li>
+      <li>Each volunteer sits still for 5 minutes. Measure their resting heart rate with a heart rate monitor (or count the pulse at the wrist for 60 seconds).</li>
+      <li>The volunteer does step-ups on to a 30 cm step for 2 minutes at 10 steps per minute, kept in time with a metronome.</li>
+      <li>Immediately afterwards, measure the heart rate in beats per minute.</li>
+      <li>Let the volunteer rest until the heart rate is back to the resting value, then repeat at 15, 20, 25 and 30 steps per minute.</li>
+      <li>Keep constant: the step height, the 2-minute exercise time, the room temperature and the time of day.</li>
+      <li>Repeat each intensity three times for each volunteer and calculate the mean heart rate.</li>
+      <li>Safety: wear trainers, use a stable step and stop at once if the volunteer feels dizzy or unwell.</li>
+    </ol>
+    <p>Conclusion: compare the mean heart rate after each exercise intensity with the resting value to see how heart rate changes as the intensity increases.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Marks go to different intensities of exercise, measuring heart rate after (or during) the exercise, method detail (a named exercise at set intensities, waiting for the heart rate to return to resting, a heart rate monitor), up to three fixed variables (same duration of exercise, age, sex, fitness, time of day, temperature), repeats and a safety precaution. In human investigations the safety point is about the volunteer, not goggles or gloves.</div>
+
+  <h3 id="pp-b6-p-plan-3">Water and plants</h3>
+  <p>All three plans are about water: water moving into or out of potato tissue, water lost from leaves and water given to seeds. The marks hinge on measuring something before <em>and</em> after, or at regular times. Recap: <a href="../igcse-biology-notes/#movement-in-out-cells">Topic 3 notes: Movement into and out of cells</a> and <a href="../igcse-biology-notes/#transport-plants">Topic 8 notes: Transport in plants</a>.</p>
+  <div class="mistake-box"><div class="mistake-label">What examiners keep seeing</div>&ldquo;Observe the osmosis&rdquo; or &ldquo;measure the transpiration&rdquo; earns nothing: say what you measure (mass or length of potato before and after; distance a bubble moves in a potometer). Some measured only at the end and never at the start. Others said &ldquo;repeat&rdquo; without saying how many times, or meant only &ldquo;repeat at other wind speeds&rdquo;; the repeat mark needs at least three trials at each value. Expected results and theory are not part of a plan, and goggles, gloves and a lab coat are not relevant to a fan and a leafy shoot.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/61/M/J/25 Q1(b)</span> &middot; May/June 2025 &middot; [6 marks]</div>
+    <p><strong>(b) Plan an investigation to determine the effect of temperature on osmosis in potato plant tissue.</strong> [6]</p>
+    <ol>
+      <li>Peel a potato and use a cork borer to cut 15 cylinders of the same diameter. Cut each to 30 mm long with a scalpel on a white tile.</li>
+      <li>Blot each cylinder dry with a paper towel and weigh it on a balance.</li>
+      <li>Put 20 cm<sup>3</sup> of distilled water into each of five boiling tubes and stand them in thermostatically controlled water-baths at 10, 20, 30, 40 and 50 &deg;C for 10 minutes to reach that temperature.</li>
+      <li>Put three potato cylinders into each tube, making sure they are completely covered.</li>
+      <li>After 30 minutes remove the cylinders, blot them dry in the same way and weigh them again.</li>
+      <li>Calculate the percentage change in mass of each cylinder and a mean for each temperature.</li>
+      <li>Keep constant: the same potato, starting size of the cylinders, volume of distilled water and the 30-minute time.</li>
+      <li>Cut away from your fingers when using the cork borer and scalpel.</li>
+    </ol>
+    <p>Conclusion: compare the mean percentage gain in mass at each temperature; a larger gain means more water entered the tissue by osmosis in the same time.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>The dependent variable mark needs mass (or length or volume) of the potato measured before and after. Method marks go to blotting before weighing, a cork borer, peeling, keeping the tissue submerged, letting the solution reach temperature first and a way of keeping the temperature. Three cylinders per temperature give the &ldquo;at least three trials&rdquo; mark. The examiner report says weaker answers described expected results or theory, or reused the paper&rsquo;s earlier dye method with potato cubes instead of measuring a change in mass or length.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/62/F/M/26 Q3</span> &middot; February/March 2026 &middot; [6 marks]</div>
+    <p><strong>Plan an investigation to determine the effect of wind speed on the rate of transpiration.</strong> [6]</p>
+    <ol>
+      <li>Cut a leafy shoot under water and fit it into a potometer under water, sealing the joint with petroleum jelly so no air gets in.</li>
+      <li>Let one air bubble into the capillary tube. Leave the shoot for 5 minutes to settle.</li>
+      <li>Place an electric fan at 100 cm from the shoot and switch it on. Record the distance the bubble moves along the scale in 5 minutes.</li>
+      <li>Push the bubble back to the start with water from the reservoir.</li>
+      <li>Repeat with the fan at 80, 60, 40 and 20 cm (closer = faster wind), and once with the fan off.</li>
+      <li>Keep constant: the same shoot, the room temperature, humidity and light intensity (same room and lamp), and the 5-minute time.</li>
+      <li>Take three readings at each fan distance and calculate the mean distance moved.</li>
+      <li>Take care with the scalpel and keep fingers away from the fan blades.</li>
+    </ol>
+    <p>Conclusion: rate of water uptake = mean distance moved &divide; 5 minutes; compare the rates at each wind speed (a potometer measures water uptake, which is close to the rate of transpiration).</p>
+    <figure class="diagram"><svg viewBox="0 0 420 205" role="img" aria-label="Potometer: a leafy shoot sealed with a bung into a water-filled tube that leads to a horizontal capillary tube with a scale and an air bubble, the end dipping into a beaker of water; a side arm with a tap leads to a reservoir; a fan on the left blows air towards the leaves" font-family="DM Sans, sans-serif" font-size="12">
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="40" cy="55" r="24"/>
+        <line x1="40" y1="79" x2="40" y2="120"/><line x1="20" y1="120" x2="60" y2="120"/>
+      </g>
+      <g fill="#e8f0fe" stroke="currentColor"><ellipse cx="40" cy="42" rx="5" ry="11"/><ellipse cx="51" cy="62" rx="5" ry="11" transform="rotate(120 51 62)"/><ellipse cx="29" cy="62" rx="5" ry="11" transform="rotate(240 29 62)"/></g>
+      <circle cx="40" cy="55" r="3" fill="currentColor"/>
+      <defs><marker id="pp-arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="currentColor"/></marker></defs>
+      <g stroke="#4a90d9" stroke-width="1.6" marker-end="url(#pp-arr)"><line x1="70" y1="38" x2="98" y2="38"/><line x1="70" y1="55" x2="98" y2="55"/><line x1="70" y1="72" x2="98" y2="72"/></g>
+      <text x="40" y="138" text-anchor="middle" fill="currentColor">fan</text>
+      <line x1="123" y1="80" x2="123" y2="14" stroke="currentColor" stroke-width="2"/>
+      <g fill="#ffffff" stroke="currentColor"><ellipse cx="112" cy="30" rx="12" ry="5" transform="rotate(-25 112 30)"/><ellipse cx="135" cy="24" rx="12" ry="5" transform="rotate(25 135 24)"/><ellipse cx="111" cy="52" rx="12" ry="5" transform="rotate(-20 111 52)"/><ellipse cx="136" cy="46" rx="12" ry="5" transform="rotate(20 136 46)"/></g>
+      <rect x="110" y="80" width="26" height="12" rx="2" fill="#4a90d9" fill-opacity="0.45" stroke="currentColor"/>
+      <rect x="119" y="92" width="8" height="64" fill="#e8f0fe"/>
+      <rect x="127" y="107" width="48" height="6" fill="#e8f0fe"/>
+      <rect x="119" y="150" width="251" height="6" fill="#e8f0fe"/>
+      <rect x="364" y="150" width="6" height="40" fill="#e8f0fe"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.4">
+        <path d="M118 92 L118 157 L363 157 L363 190"/>
+        <path d="M128 92 L128 106 L175 106 L175 60 M128 114 L128 149 L371 149 L371 190"/>
+        <path d="M175 114 L190 114 L190 60"/>
+      </g>
+      <path d="M175 70 L190 70 L190 114 L175 114 Z" fill="#e8f0fe"/>
+      <path d="M175 114 L190 114 L190 60 M175 60 L175 106" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <circle cx="152" cy="110" r="6" fill="#ffffff" stroke="currentColor"/><line x1="146" y1="104" x2="158" y2="116" stroke="currentColor" stroke-width="2"/>
+      <rect x="250" y="150" width="12" height="6" fill="#ffffff" stroke="currentColor"/>
+      <rect x="150" y="128" width="190" height="14" fill="#ffffff" stroke="currentColor"/>
+      <g stroke="currentColor"><line x1="160" y1="128" x2="160" y2="138"/><line x1="170" y1="128" x2="170" y2="133"/><line x1="180" y1="128" x2="180" y2="133"/><line x1="190" y1="128" x2="190" y2="133"/><line x1="200" y1="128" x2="200" y2="133"/><line x1="210" y1="128" x2="210" y2="138"/><line x1="220" y1="128" x2="220" y2="133"/><line x1="230" y1="128" x2="230" y2="133"/><line x1="240" y1="128" x2="240" y2="133"/><line x1="250" y1="128" x2="250" y2="133"/><line x1="260" y1="128" x2="260" y2="138"/><line x1="270" y1="128" x2="270" y2="133"/><line x1="280" y1="128" x2="280" y2="133"/><line x1="290" y1="128" x2="290" y2="133"/><line x1="300" y1="128" x2="300" y2="133"/><line x1="310" y1="128" x2="310" y2="138"/><line x1="320" y1="128" x2="320" y2="133"/><line x1="330" y1="128" x2="330" y2="133"/></g>
+      <path d="M340 168 L340 198 L405 198 L405 168" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <rect x="341" y="176" width="63" height="21" fill="#e8f0fe"/>
+      <path d="M363 176 L363 190 M371 176 L371 190" stroke="currentColor" stroke-width="1.4"/>
+      <text x="150" y="20" fill="currentColor">leafy shoot</text>
+      <line x1="148" y1="16" x2="138" y2="22" stroke="currentColor"/>
+      <text x="200" y="68" fill="currentColor">reservoir</text>
+      <line x1="198" y1="64" x2="186" y2="76" stroke="currentColor"/>
+      <text x="141" y="100" fill="currentColor">tap</text>
+      <text x="58" y="88" fill="currentColor">bung</text>
+      <line x1="84" y1="85" x2="108" y2="86" stroke="currentColor"/>
+      <text x="345" y="124" fill="currentColor">scale</text>
+      <text x="150" y="182" fill="currentColor">capillary tube</text>
+      <line x1="190" y1="172" x2="200" y2="158" stroke="currentColor"/>
+      <text x="245" y="182" fill="currentColor">air bubble</text>
+      <line x1="262" y1="172" x2="257" y2="158" stroke="currentColor"/>
+      <text x="300" y="203" fill="currentColor">water</text>
+      <line x1="334" y1="199" x2="346" y2="190" stroke="currentColor"/>
+    </svg><figcaption>Original sketch of the set-up: the bubble moves towards the shoot as water is taken up. Moving the fan closer increases the wind speed over the leaves.</figcaption></figure>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Credit goes to two or more wind speeds, a measurement taken before and after a set time (bubble distance, mass of the plant, or cobalt chloride paper), waiting a fixed time, a way of producing set wind speeds (fan settings or fan distances, both accepted), a description of the potometer, two fixed variables, three trials at each wind speed and a relevant safety point. The examiner report says many candidates stated &ldquo;measure the rate of transpiration&rdquo; without saying how, measured only at the end, or repeated without saying how many times at each wind speed.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/63/O/N/22 Q2</span> &middot; October/November 2022 &middot; [6 marks]</div>
+    <p><strong>Plan an investigation to find out how the volume of water added to germinating seeds affects the rate of germination.</strong> [6]</p>
+    <ol>
+      <li>Line 15 Petri dishes with two layers of filter paper and put 20 mung bean seeds of the same age on each.</li>
+      <li>Use a syringe to add 0, 2, 4, 6 and 8 cm<sup>3</sup> of distilled water, three dishes for each volume. Put the lids on.</li>
+      <li>Keep all the dishes in an incubator at 25 &deg;C in the dark.</li>
+      <li>Add the same volume of water to each dish again every 24 hours.</li>
+      <li>Every day at the same time for 7 days, count the seeds that have germinated (a radicle is visible).</li>
+      <li>Keep constant: type and age of seed, number of seeds, the filter paper, temperature and light.</li>
+      <li>Calculate the mean percentage of seeds germinated for each volume on each day; rate = percentage germinated &divide; number of days.</li>
+      <li>Wash your hands after handling the seeds, as they may be treated with fungicide.</li>
+    </ol>
+    <p>Conclusion: the volume of water that gives the highest mean percentage germination in the shortest time gives the fastest rate of germination.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Marks go to several volumes of water, counting germinated seeds (or the time to germinate), method detail (keeping the temperature steady, watering at regular intervals, seeds in dishes or soil, checking at set times, how the rate is calculated), two fixed variables and three trials. This question was answered well; the examiner report&rsquo;s advice was to state clearly that the procedure is repeated to give at least three sets of results.</div>
+
+  <h3 id="pp-b6-p-plan-4">Light and temperature in plants</h3>
+  <p>Light and temperature are easy to change but hard to change <em>one at a time</em>: a lamp moved closer also warms the plant, so a good plan uses a heat shield or LED and keeps the temperature fixed with a water-bath. Recap: <a href="../igcse-biology-notes/#plant-nutrition">Topic 6 notes: Plant nutrition</a> and <a href="../igcse-biology-notes/#coordination-response">Topic 14 notes: Coordination and response</a>.</p>
+  <div class="mistake-box"><div class="mistake-label">What examiners keep seeing</div>Most candidates in the photosynthesis question chose sensible temperatures and listed light intensity, carbon dioxide and plant species as fixed, but very few said how each temperature would be kept steady, for example with a thermostatically controlled water-bath. Name both the independent and the dependent variable clearly.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/61/O/N/22 Q3</span> &middot; October/November 2022 &middot; [6 marks]</div>
+    <p><strong>Plan an investigation to determine the effect of temperature on the rate of photosynthesis in an aquatic plant.</strong> [6]</p>
+    <ol>
+      <li>Cut an 8 cm piece of pondweed and put it, cut end up, in a boiling tube of water containing 1% sodium hydrogencarbonate (to supply carbon dioxide).</li>
+      <li>Stand the boiling tube in a beaker of water used as a water-bath at 10 &deg;C. Keep the temperature steady by adding hot or cold water and checking it with a thermometer.</li>
+      <li>Place an LED lamp 10 cm from the tube and leave the plant for 5 minutes to adjust.</li>
+      <li>Count the bubbles of oxygen given off from the cut end in 2 minutes (or collect the gas in an upturned measuring cylinder filled with water).</li>
+      <li>Repeat at 20, 30, 40 and 50 &deg;C, using the same piece of pondweed.</li>
+      <li>Keep constant: lamp and distance (light intensity), sodium hydrogencarbonate concentration, volume of water, plant species and length, and the 2-minute count.</li>
+      <li>Take three counts at each temperature and find the mean.</li>
+      <li>Keep water away from the lamp and its plug.</li>
+    </ol>
+    <p>Conclusion: the mean number of bubbles per minute is the rate of photosynthesis; compare it at each temperature to see the effect.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>Marks go to several temperatures, counting bubbles or measuring the gas volume, up to three fixed variables (time period, species, size of plant, carbon dioxide concentration, light intensity, volume of water), up to two method details (gas collection, how temperature is controlled, fixed lamp distance, heat shield, equilibration time) and repeats. There is no separate safety mark in this mark scheme, so the fixed variables and method details carry the plan.</div>
+
+  <div class="example-block"><div class="ex-label"><span class="pp-ref">0610/62/M/J/24 Q2(c)</span> &middot; May/June 2024 &middot; [6 marks]</div>
+    <div class="pp-stimulus"><p>(c) When light shines from one side, seedlings grow towards the light.</p>
+      <p>Fig. 2.3 shows a diagram of a seedling growing towards a light source. The angle of growth is shown on the diagram.</p>
+      <figure class="diagram"><svg viewBox="0 0 400 230" role="img" aria-label="A seedling growing out of soil and bending towards a light source on the right; a dashed line continues the line of the upper stem down to the soil surface on the left, and the angle between this dashed line and the soil surface is marked" font-family="DM Sans, sans-serif" font-size="12">
+        <defs><marker id="pp-arr2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="currentColor"/></marker></defs>
+        <line x1="60" y1="130" x2="300" y2="130" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M80 130 L80 222 L290 222 L290 130" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <g stroke="currentColor" stroke-width="0.9"><line x1="95" y1="145" x2="130" y2="145"/><line x1="215" y1="145" x2="260" y2="145"/><line x1="105" y1="160" x2="150" y2="160"/><line x1="230" y1="162" x2="275" y2="162"/><line x1="90" y1="178" x2="120" y2="178"/><line x1="200" y1="180" x2="245" y2="180"/><line x1="230" y1="198" x2="270" y2="198"/><line x1="95" y1="205" x2="125" y2="205"/><line x1="160" y1="212" x2="200" y2="212"/></g>
+        <path d="M190 130 C189 155 186 175 172 192 C162 204 150 210 138 214" fill="none" stroke="currentColor" stroke-width="5"/>
+        <path d="M190 130 C189 155 186 175 172 192 C162 204 150 210 138 214" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+        <path d="M190 132 C190 105 192 86 200 72 L232 45" fill="none" stroke="currentColor" stroke-width="5"/>
+        <path d="M190 132 C190 105 192 86 200 72 L232 45" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+        <ellipse cx="226" cy="28" rx="8" ry="16" transform="rotate(-15 226 28)" fill="#ffffff" stroke="currentColor"/>
+        <ellipse cx="252" cy="56" rx="8" ry="16" transform="rotate(-50 252 56)" fill="#ffffff" stroke="currentColor"/>
+        <line x1="131" y1="130" x2="200" y2="72" stroke="currentColor" stroke-dasharray="5 4"/>
+        <path d="M161 130 A30 30 0 0 0 154 111" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <text x="98" y="104" fill="currentColor">angle of</text>
+        <text x="98" y="118" fill="currentColor">growth</text>
+        <line x1="136" y1="117" x2="152" y2="122" stroke="currentColor"/>
+        <circle cx="362" cy="48" r="13" fill="#e8f0fe" stroke="currentColor" stroke-width="1.4"/>
+        <g stroke="currentColor" stroke-width="1.2"><line x1="362" y1="26" x2="362" y2="20"/><line x1="362" y1="70" x2="362" y2="76"/><line x1="384" y1="48" x2="390" y2="48"/><line x1="378" y1="32" x2="383" y2="27"/><line x1="378" y1="64" x2="383" y2="69"/></g>
+        <line x1="340" y1="48" x2="270" y2="48" stroke="currentColor" stroke-width="1.4" marker-end="url(#pp-arr2)"/>
+        <text x="330" y="96" text-anchor="middle" fill="currentColor">light source</text>
+        <text x="300" y="145" fill="currentColor">soil</text>
+      </svg><figcaption>Redrawn as an original diagram showing the same information as Fig. 2.3.</figcaption></figure>
+    </div>
+    <p><strong>(c) Plan an investigation to find out how light intensity affects the angle at which the seedling grows.</strong> [6]</p>
+    <ol>
+      <li>Grow 15 bean seedlings of the same species and age, each 5 cm tall at the start, in identical pots of the same compost.</li>
+      <li>Put each pot in a box that is dark except for a slit on one side, with a lamp shining through the slit.</li>
+      <li>Change the light intensity by placing the lamp 10, 20, 30, 40 or 50 cm from the slit (three pots at each distance), using identical bulbs of the same colour.</li>
+      <li>Put a glass tank of water between each lamp and box as a heat shield, so the temperature stays the same.</li>
+      <li>Give every pot 20 cm<sup>3</sup> of water each day and keep them in the same room for 3 days.</li>
+      <li>Photograph each seedling from the side and measure the angle of growth with a protractor, as shown in Fig. 2.3.</li>
+      <li>Calculate the mean angle for each lamp distance (the three pots are the repeats).</li>
+      <li>Do not touch the hot bulbs and keep the water away from the lamps.</li>
+    </ol>
+    <p>Conclusion: compare the mean angle of growth at each light intensity to see how the bending towards the light changes as the lamp gets closer.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Why this scores</div>This mark scheme has no separate dependent-variable mark, so the marks come from: several light intensities, up to three fixed variables (species, age, starting size, temperature, soil, volume of water, time), two method details (how light intensity is changed, how the angle is measured, a heat shield), repeating the investigation and a relevant safety point. Saying <em>how</em> you change light intensity (lamp distance or a dimmer) and <em>how</em> you measure the angle (protractor on a photograph) turns two vague ideas into two marks.</div>
+
+  <p class="pp-credit">Questions &copy; UCLES / Cambridge University Press &amp; Assessment, Cambridge IGCSE Biology 0610 Paper 6 (Alternative to Practical), reproduced for revision purposes with references. The model answers and commentary are original and are not official Cambridge mark schemes.</p>
 </div>
 
 </main>
