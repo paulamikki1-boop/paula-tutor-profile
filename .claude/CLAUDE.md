@@ -76,9 +76,19 @@ it sets how to plan, split the work into steps, check the result in a browser an
     0620/61/M/J/26 as a timed paper; `#p6-q1`…`#p6-q4` = 26 more real P6 questions by question type (6 / 4 / 6 / 10), h3 ids
     `pp-p6-<sec>-<n>`; all quotes verbatim + cited, figures redrawn as original SVGs, answers checked against mark schemes
     (no examiner reports exist for s20, s24, w23–w25, s26). **Burettes on Paper 6 are recorded to 1 d.p.** (mark schemes
-    2020–26), not 2 d.p. Page CSS = notes CSS + `th { text-transform: none }` so units in headings keep their case.
+    2020–26), not 2 d.p. Labelled "2026–2029 Syllabus" (2029 syllabus: no significant changes); Paper 6 prints the
+    qualitative-analysis notes but **no Periodic Table**. Page CSS = notes CSS + `th { text-transform: none }` so units in headings keep their case.
     Built from fragments with scripts kept outside the repo; edit the page HTML directly now. Linked from the notes sidebar,
     exam guide and Topic 12, the past-papers sidebar and the hub.
+  - `resources/igcse-biology-paper-6/` — **Biology Paper 6** page (Dec 2026, same layout as Chemistry's; labelled 2026–2029).
+    Notes (original): `#b6-guide` (1 h, 40 marks, 20%, AO3; papers have moved from two ~20-mark questions to three since
+    late 2022, so it teaches the jobs not question numbers; all 46 papers 2020–26 have a results table and a large drawing),
+    `#b6-apparatus`, `#b6-tests` (food tests + hydrogencarbonate indicator), `#b6-experiments`, `#b6-drawing` (magnification,
+    no unit on a magnification), `#b6-data`, `#b6-evaluation`, `#b6-planning` (6 original plans; plan mark schemes list ~9
+    points, max 6, IV needs ≥2 values in 2024–26). Practice: `#b6-paper` = all of 0610/61/M/J/26; `#b6-p-inv` / `-p-draw` /
+    `-p-data` / `-p-plan` = 31 more real questions by skill (6 / 7 / 8 / 10), h3 ids `pp-b6-<sec>-<n>`. Photos in the papers
+    are redrawn as line illustrations with the printed line length in the caption. Linked from the Biology notes sidebar
+    and exam guide, and the hub. Built from fragments outside the repo; edit the page HTML directly now.
   - `resources/igcse-economics-notes/` (0455 NEW syllabus 2027–2029, official syllabus PDF from cambridgeinternational.org
     `/Images/718148-2027-2029-syllabus.pdf`; 2027 specimen Paper 2 + mark scheme `/Images/718809-…`, `/Images/718805-…`).
     Exam Technique (P1 40 MCQ 1h 30%; P2 2h 80 marks 70%: Section A Q1 (a)–(f) 20 marks, Section B three from four, 2/4/6/8;
