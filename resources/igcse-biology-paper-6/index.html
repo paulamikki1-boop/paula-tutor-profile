@@ -980,7 +980,15 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <a class="subnav-item" href="#st-b6-tests-6" data-target="st-b6-tests-6" onclick="return goSub('st-b6-tests-6')">Observations, conclusions and common traps</a>
   </div>
   <div class="nav-item" data-section="b6-experiments" onclick="showSection('b6-experiments')">
-    <div class="nav-icon">3</div> Core Experiments
+    <div class="nav-icon">3</div> Core Experiments <button class="nav-caret" type="button" aria-label="Show sub-topics" aria-expanded="false" onclick="toggleSub(event, 'b6-experiments')">&#9656;</button>
+  </div>
+  <div class="subnav" id="subnav-b6-experiments" data-parent="b6-experiments">
+    <a class="subnav-item" href="#st-b6-experiments-1" data-target="st-b6-experiments-1" onclick="return goSub('st-b6-experiments-1')">Enzymes: temperature and pH</a>
+    <a class="subnav-item" href="#st-b6-experiments-2" data-target="st-b6-experiments-2" onclick="return goSub('st-b6-experiments-2')">Diffusion and osmosis</a>
+    <a class="subnav-item" href="#st-b6-experiments-3" data-target="st-b6-experiments-3" onclick="return goSub('st-b6-experiments-3')">Photosynthesis and transpiration</a>
+    <a class="subnav-item" href="#st-b6-experiments-4" data-target="st-b6-experiments-4" onclick="return goSub('st-b6-experiments-4')">Respiration</a>
+    <a class="subnav-item" href="#st-b6-experiments-5" data-target="st-b6-experiments-5" onclick="return goSub('st-b6-experiments-5')">Heart rate, breathing rate, germination and tropisms</a>
+    <a class="subnav-item" href="#st-b6-experiments-6" data-target="st-b6-experiments-6" onclick="return goSub('st-b6-experiments-6')">Seeds, flowers, variation and sampling</a>
   </div>
   <div class="nav-item" data-section="b6-drawing" onclick="showSection('b6-drawing')">
     <div class="nav-icon">4</div> Drawing Specimens &amp; Magnification <button class="nav-caret" type="button" aria-label="Show sub-topics" aria-expanded="false" onclick="toggleSub(event, 'b6-drawing')">&#9656;</button>
@@ -1015,7 +1023,14 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <a class="subnav-item" href="#st-b6-evaluation-6" data-target="st-b6-evaluation-6" onclick="return goSub('st-b6-evaluation-6')">Sampling and its limits</a>
   </div>
   <div class="nav-item" data-section="b6-planning" onclick="showSection('b6-planning')">
-    <div class="nav-icon">7</div> Planning an Investigation
+    <div class="nav-icon">7</div> Planning an Investigation <button class="nav-caret" type="button" aria-label="Show sub-topics" aria-expanded="false" onclick="toggleSub(event, 'b6-planning')">&#9656;</button>
+  </div>
+  <div class="subnav" id="subnav-b6-planning" data-parent="b6-planning">
+    <a class="subnav-item" href="#st-b6-planning-1" data-target="st-b6-planning-1" onclick="return goSub('st-b6-planning-1')">How the 6 marks are given</a>
+    <a class="subnav-item" href="#st-b6-planning-2" data-target="st-b6-planning-2" onclick="return goSub('st-b6-planning-2')">A planning template</a>
+    <a class="subnav-item" href="#st-b6-planning-3" data-target="st-b6-planning-3" onclick="return goSub('st-b6-planning-3')">Choosing values, ranges and a control</a>
+    <a class="subnav-item" href="#st-b6-planning-4" data-target="st-b6-planning-4" onclick="return goSub('st-b6-planning-4')">Model plans 1&ndash;3</a>
+    <a class="subnav-item" href="#st-b6-planning-5" data-target="st-b6-planning-5" onclick="return goSub('st-b6-planning-5')">Model plans 4&ndash;6</a>
   </div>
   <div class="nav-section-label">Practice Paper</div>
   <div class="nav-item" data-section="b6-paper" onclick="showSection('b6-paper')">
@@ -1681,7 +1696,199 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
 </div>
 
 <div class="section" id="sec-b6-experiments">
-  <div class="section-header"><span class="form-badge">Paper 6</span><h2>Core Experiments</h2><p class="purpose">Coming soon.</p></div>
+  <div class="section-header">
+    <span class="form-badge">Paper 6 &middot; Revision Note 3</span>
+    <h2>Core Experiments</h2>
+    <p class="purpose">The practical contexts in the syllabus, each as a short method with what is changed, what is measured, what is kept the same, the control and the questions Paper 6 usually asks. Knowing these set-ups lets you read an unfamiliar method quickly and gives you ready-made plans.</p>
+  </div>
+  <p>Every investigation on Paper 6 can be read with the same five questions. Ask them as you read the method, and most of the later parts answer themselves.</p>
+  <div class="structure-card">
+    <div class="step"><div class="step-num">1</div><div class="step-content"><strong>What did the student change?</strong><span>The independent variable, and the values used (e.g. 20, 30, 40, 50, 60 &deg;C).</span></div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-content"><strong>What did they measure, and how?</strong><span>The dependent variable with its unit (time / s, change in mass / g, number of bubbles per minute).</span></div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-content"><strong>What did they keep the same?</strong><span>Controlled variables: volumes, concentrations, temperature, time, size of tissue, the organism.</span></div></div>
+    <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Is there a control?</strong><span>A set-up without the factor being tested (boiled enzyme, no plant, glass beads instead of seeds) to show the factor causes the result.</span></div></div>
+    <div class="step"><div class="step-num">5</div><div class="step-content"><strong>What could go wrong?</strong><span>Temperature drifting, end-points judged by eye, tissue pieces of different sizes, too few repeats, waiting different times.</span></div></div>
+  </div>
+
+  <h3 id="st-b6-experiments-1">Enzymes: temperature and pH</h3>
+  <p>One of the most frequent contexts on Paper 6. The enzyme and substrate are put in <strong>separate</strong> tubes in a water-bath at the test temperature for a few minutes (so both start at that temperature), then mixed and timed. For pH, a buffer solution of each pH is added and the temperature is kept constant. Theory: <a href="../igcse-biology-notes/#enzymes">Topic 5 notes: Enzymes</a>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Set-up</th><th>What is measured</th><th>Notes for Paper 6</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Amylase + starch</strong>, sampled onto iodine on a spotting tile</td><td>Time until a drop no longer turns blue-black (stays orange-brown): the end-point</td><td>Rate = 1 &divide; time. The sampling interval limits precision: testing every 30 s instead of every minute gives a more precise end-point. Benedict&rsquo;s can test for the sugar made.</td></tr>
+      <tr><td><strong>Catalase + hydrogen peroxide</strong> (potato, liver, celery or yeast)</td><td>Height of foam in a tube (mm), volume of oxygen in a gas syringe or upturned measuring cylinder, or time for a catalase-soaked paper disc to rise</td><td>Same mass and surface area of tissue each time (cut cylinders or discs, or grind it). Eye protection: hydrogen peroxide is an irritant.</td></tr>
+      <tr><td><strong>Protease</strong> on cloudy egg-white (albumen) or milk</td><td>Time for the mixture to turn clear</td><td>Judge &ldquo;clear&rdquo; against a cross drawn on paper behind the tube.</td></tr>
+      <tr><td><strong>Lipase</strong> on milk with an indicator</td><td>Time for the indicator to change colour as fatty acids lower the pH</td><td>The pH falls as fats are broken down, so the colour change is the end-point.</td></tr>
+    </tbody>
+  </table></div>
+  <figure class="diagram"><svg viewBox="0 0 430 165" role="img" aria-label="A spotting tile with one well of iodine for each minute from 0 to 7. Drops of the starch and amylase mixture turn the iodine blue-black at 0, 1, 2, 3 and 4 minutes and leave it orange-brown from 5 minutes. The end-point is 5 minutes.">
+    <defs><marker id="n1-arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+    <g font-family="DM Sans, sans-serif" font-size="12" fill="currentColor">
+      <rect x="15" y="20" width="400" height="62" rx="6" fill="#ffffff" stroke="currentColor" stroke-width="1.5"/>
+      <g stroke="currentColor" stroke-width="1">
+        <circle cx="40" cy="51" r="16" fill="#1e3a5f"/><circle cx="90" cy="51" r="16" fill="#1e3a5f"/><circle cx="140" cy="51" r="16" fill="#1e3a5f"/><circle cx="190" cy="51" r="16" fill="#1e3a5f"/>
+        <circle cx="240" cy="51" r="16" fill="#4b4a6e"/><circle cx="290" cy="51" r="16" fill="#c98a3a"/><circle cx="340" cy="51" r="16" fill="#c98a3a"/><circle cx="390" cy="51" r="16" fill="#c98a3a"/>
+      </g>
+      <text x="40" y="102" text-anchor="middle">0</text><text x="90" y="102" text-anchor="middle">1</text><text x="140" y="102" text-anchor="middle">2</text><text x="190" y="102" text-anchor="middle">3</text><text x="240" y="102" text-anchor="middle">4</text><text x="290" y="102" text-anchor="middle">5</text><text x="340" y="102" text-anchor="middle">6</text><text x="390" y="102" text-anchor="middle">7</text>
+      <text x="415" y="14" text-anchor="end" font-size="11">time of sample / min</text>
+      <text x="115" y="128" text-anchor="middle">blue-black: starch still present</text>
+      <line x1="290" y1="128" x2="290" y2="110" stroke="currentColor" marker-end="url(#n1-arr4)"/>
+      <text x="415" y="144" text-anchor="end" font-weight="700">end-point = 5 min</text>
+      <text x="415" y="160" text-anchor="end" font-size="11">first well that stays orange-brown</text>
+    </g>
+  </svg><figcaption>Sampling every minute: the starch had all gone some time between 4 and 5 minutes, so the recorded time is 5 min. Sampling more often would make the end-point more precise.</figcaption></figure>
+  <div class="tip-box"><div class="tip-label">Usual Paper 6 questions</div>Why the tubes were left in the water-bath before mixing (to reach the test temperature); why a new well is used for each sample; the control (boiled, denatured enzyme: no change); why the rate is highest at one temperature; how to find the optimum more precisely (more temperatures at smaller intervals around the peak, e.g. every 2 &deg;C between 30 and 40 &deg;C).</div>
+
+  <h3 id="st-b6-experiments-2">Diffusion and osmosis</h3>
+  <p>Theory: <a href="../igcse-biology-notes/#movement-in-out-cells">Topic 3 notes: Movement into and out of cells</a>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Set-up</th><th>Change</th><th>Measure</th><th>Keep the same</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Agar cubes</strong> containing an indicator, placed in acid or alkali (or plain agar in a dye)</td><td>Size of cube (surface area : volume ratio), or temperature, or concentration</td><td>Time for the colour to change all the way through; or distance the dye moves in a set time</td><td>Volume and concentration of the acid, temperature, the agar itself; blot and handle cubes with forceps</td></tr>
+      <tr><td><strong>Visking tubing</strong> &ldquo;model cell&rdquo; filled with a mixture (e.g. starch + glucose) in water</td><td>Temperature, or concentration inside</td><td>Test the outside water at intervals: Benedict&rsquo;s positive (glucose got out), iodine negative (starch too big to pass)</td><td>Length of tubing, volumes, time. Rinse the outside of the tubing after filling, so any solution spilt on it is not mistaken for diffusion</td></tr>
+      <tr><td><strong>Beetroot</strong> discs in water</td><td>Temperature</td><td>Colour of the water after a set time (more red = more pigment leaked)</td><td>Number and size of discs, volume of water, time. Wash the cut discs first to remove pigment from cut cells</td></tr>
+      <tr><td><strong>Potato (or other plant) cylinders</strong> in sugar or salt solutions</td><td>Concentration of solution</td><td>Mass (or length) before and after; percentage change</td><td>Length and diameter of cylinders, volume of solution, time, temperature; blot dry before weighing</td></tr>
+    </tbody>
+  </table></div>
+  <div class="example-block"><div class="ex-label">Worked example &middot; Percentage change in mass</div>
+    <p>A potato cylinder had a mass of 2.50 g before and 2.20 g after 30 minutes in a concentrated sugar solution. Calculate the percentage change in mass.</p>
+    <p>Change = 2.20 &minus; 2.50 = &minus;0.30 g. Percentage change = (&minus;0.30 &divide; 2.50) &times; 100 = <strong>&minus;12%</strong>. The minus sign matters: the cylinder lost water by osmosis because the solution had a lower water potential than the cells. Percentage change is used (rather than change in mass) because the cylinders did not all start with the same mass.</p>
+  </div>
+  <div class="tip-box"><div class="tip-label">Usual Paper 6 questions</div>Why the cylinders are blotted (surface water adds mass that was not absorbed); why percentage change is used; how to find the concentration where there is no change (plot percentage change against concentration and read where the line crosses 0%); why cutting all cylinders from the same potato helps; safety with the cork borer or scalpel (cut away from the fingers, on a tile).</div>
+
+  <h3 id="st-b6-experiments-3">Photosynthesis and transpiration</h3>
+  <p><strong>Pondweed and light intensity.</strong> A piece of pondweed (e.g. <em>Elodea</em> or <em>Cabomba</em>) is placed upside down in a tube of water with sodium hydrogencarbonate added as a source of carbon dioxide. A lamp is set at different distances. After the plant has been left a few minutes to adjust, the bubbles of oxygen-rich gas given off in a set time are counted, or the gas is collected and its volume measured. Theory: <a href="../igcse-biology-notes/#plant-nutrition">Topic 6 notes: Plant nutrition</a>.</p>
+  <figure class="diagram"><svg viewBox="0 0 430 215" role="img" aria-label="A lamp shines on a boiling tube containing pondweed in sodium hydrogencarbonate solution. The tube stands in a beaker of water with a thermometer, which keeps the temperature constant. Bubbles of gas rise from the cut end of the stem. A metre rule measures the distance from the lamp to the plant.">
+    <g font-family="DM Sans, sans-serif" font-size="12" fill="currentColor">
+      <path d="M40 74 Q22 74 22 92 Q22 104 32 112 L32 124 L48 124 L48 112 Q58 104 58 92 Q58 74 40 74 Z" fill="#fff6cc" stroke="currentColor" stroke-width="1.4"/>
+      <rect x="30" y="124" width="20" height="10" fill="#1e3a5f"/><path d="M40 134 L40 170 M24 170 L56 170" stroke="currentColor" stroke-width="2"/>
+      <g stroke="#e0b100" stroke-width="1.2"><line x1="62" y1="84" x2="78" y2="78"/><line x1="64" y1="96" x2="82" y2="96"/><line x1="62" y1="108" x2="78" y2="114"/></g>
+      <text x="40" y="66" text-anchor="middle">lamp</text>
+      <rect x="181" y="86" width="98" height="82" fill="#e8f0fe"/>
+      <path d="M176 60 L180 64 L180 164 Q180 170 186 170 L274 170 Q280 170 280 164 L280 62" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M215 30 L215 150 A12 12 0 0 0 239 150 L239 30" fill="#ffffff" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M216 44 L238 44 L238 150 A11 11 0 0 1 216 150 Z" fill="#4a90d9" fill-opacity="0.25"/>
+      <g stroke="#2f6b2f" stroke-width="2" fill="none"><path d="M227 150 L227 70 M227 132 L219 124 M227 116 L235 108 M227 100 L219 92 M227 86 L234 80"/></g>
+      <g fill="#ffffff" stroke="currentColor" stroke-width="0.8"><circle cx="227" cy="64" r="2.2"/><circle cx="228" cy="56" r="2.4"/><circle cx="226" cy="49" r="2.6"/></g>
+      <rect x="258" y="40" width="6" height="118" rx="3" fill="#ffffff" stroke="currentColor"/><circle cx="261" cy="160" r="5" fill="#4a90d9" stroke="currentColor"/>
+      <line x1="212" y1="112" x2="300" y2="40" stroke="none"/>
+      <line x1="230" y1="52" x2="300" y2="30" stroke="currentColor" stroke-width="0.8"/><text x="304" y="34">bubbles counted</text>
+      <line x1="236" y1="100" x2="300" y2="74" stroke="currentColor" stroke-width="0.8"/><text x="304" y="70">pondweed in sodium</text><text x="304" y="84">hydrogencarbonate</text><text x="304" y="98">solution</text>
+      <line x1="264" y1="120" x2="300" y2="122" stroke="currentColor" stroke-width="0.8"/><text x="304" y="120">thermometer</text>
+      <line x1="278" y1="150" x2="300" y2="150" stroke="currentColor" stroke-width="0.8"/><text x="304" y="148">beaker of water</text><text x="304" y="162">(keeps temperature</text><text x="304" y="176">constant)</text>
+      <rect x="20" y="186" width="300" height="14" fill="#ffffff" stroke="currentColor"/>
+      <g stroke="currentColor" stroke-width="0.8"><line x1="40" y1="186" x2="40" y2="196"/><line x1="70" y1="186" x2="70" y2="192"/><line x1="100" y1="186" x2="100" y2="192"/><line x1="130" y1="186" x2="130" y2="192"/><line x1="160" y1="186" x2="160" y2="192"/><line x1="190" y1="186" x2="190" y2="192"/><line x1="227" y1="186" x2="227" y2="196"/><line x1="250" y1="186" x2="250" y2="192"/><line x1="280" y1="186" x2="280" y2="192"/><line x1="310" y1="186" x2="310" y2="192"/></g>
+      <text x="133" y="212" text-anchor="middle">distance from lamp to plant / cm</text>
+    </g>
+  </svg><figcaption>Moving the lamp closer increases the light intensity. The beaker of water absorbs heat from the lamp so that temperature does not change with distance (an LED lamp gives off less heat).</figcaption></figure>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Investigation</th><th>Change</th><th>Measure</th><th>Keep the same / notes</th></tr></thead>
+    <tbody>
+      <tr><td>Pondweed bubbles</td><td>Distance of lamp (light intensity), or temperature, or concentration of sodium hydrogencarbonate</td><td>Number of bubbles per minute, or volume of gas collected in a set time</td><td>Same piece of pondweed, temperature, concentration of hydrogencarbonate, room otherwise dark. Bubbles vary in size, so a volume is better than a count</td></tr>
+      <tr><td>Leaf discs in a syringe of hydrogencarbonate solution</td><td>Light intensity or concentration</td><td>Time for the discs (or half of them) to float</td><td>Discs cut with a cork borer from the same leaves, same number of discs; the air is removed first so they sink</td></tr>
+      <tr><td>Hydrogencarbonate indicator with a leaf or aquatic plant</td><td>Light (dark / dim / bright) or distance</td><td>Colour after a set time (see <a href="#b6-tests" onclick="showSection('b6-tests');return false;">Tests</a>)</td><td>Control: indicator with no plant, so any colour change is caused by the plant</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Transpiration.</strong> A <span class="key-term">potometer</span> measures how fast a leafy shoot takes up water, which is very close to the rate of transpiration. The shoot is cut under water and fitted to the apparatus under water so no air gets in; joints are sealed with petroleum jelly. The rate is the distance an air bubble moves along the capillary in a set time. Theory: <a href="../igcse-biology-notes/#transport-plants">Topic 8 notes: Transport in plants</a>.</p>
+  <figure class="diagram"><svg viewBox="0 0 430 215" role="img" aria-label="A simple bubble potometer. A leafy shoot is sealed into rubber tubing at the top of a water-filled tube that leads to a horizontal capillary tube beside a millimetre scale. An air bubble in the capillary moves towards the shoot as water is taken up. A reservoir syringe with a tap is used to push the bubble back to the start. The open end of the capillary dips into a beaker of water.">
+    <defs><marker id="n1-arr5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+    <g font-family="DM Sans, sans-serif" font-size="12" fill="currentColor">
+      <g stroke="#2f6b2f" stroke-width="2" fill="none"><path d="M60 92 L60 30 M60 74 L42 62 M60 58 L78 46 M60 42 L46 32"/></g>
+      <g fill="#6aa84f" stroke="#2f6b2f" stroke-width="1"><ellipse cx="38" cy="59" rx="10" ry="5" transform="rotate(35 38 59)"/><ellipse cx="82" cy="43" rx="10" ry="5" transform="rotate(-35 82 43)"/><ellipse cx="42" cy="29" rx="9" ry="4.5" transform="rotate(30 42 29)"/><ellipse cx="60" cy="24" rx="5" ry="8"/></g>
+      <rect x="53" y="88" width="14" height="16" rx="2" fill="#1e3a5f"/>
+      <path d="M56 104 L56 150 L380 150 M64 104 L64 142 L380 142" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <rect x="57" y="104" width="6" height="42" fill="#4a90d9" fill-opacity="0.3"/><rect x="63" y="143" width="317" height="6" fill="#4a90d9" fill-opacity="0.3"/>
+      <rect x="250" y="143" width="12" height="6" fill="#ffffff" stroke="currentColor" stroke-width="0.6"/>
+      <path d="M120 142 L120 110 M128 142 L128 110" stroke="currentColor" stroke-width="1.3"/>
+      <rect x="114" y="98" width="20" height="10" rx="1" fill="#ffffff" stroke="currentColor"/>
+      <path d="M112 60 L112 98 M136 60 L136 98" stroke="currentColor" stroke-width="1.4"/><rect x="112" y="72" width="24" height="26" fill="#4a90d9" fill-opacity="0.3"/>
+      <rect x="114" y="64" width="20" height="8" fill="#1e3a5f"/><path d="M124 64 L124 44 M114 44 L134 44" stroke="currentColor" stroke-width="1.5"/>
+      <rect x="140" y="156" width="240" height="16" fill="#ffffff" stroke="currentColor"/>
+      <g stroke="currentColor" stroke-width="0.6"><line x1="140" y1="156" x2="140" y2="164"/><line x1="144" y1="156" x2="144" y2="159"/><line x1="148" y1="156" x2="148" y2="159"/><line x1="152" y1="156" x2="152" y2="159"/><line x1="156" y1="156" x2="156" y2="159"/><line x1="160" y1="156" x2="160" y2="162"/><line x1="164" y1="156" x2="164" y2="159"/><line x1="168" y1="156" x2="168" y2="159"/><line x1="172" y1="156" x2="172" y2="159"/><line x1="176" y1="156" x2="176" y2="159"/><line x1="180" y1="156" x2="180" y2="164"/><line x1="184" y1="156" x2="184" y2="159"/><line x1="188" y1="156" x2="188" y2="159"/><line x1="192" y1="156" x2="192" y2="159"/><line x1="196" y1="156" x2="196" y2="159"/><line x1="200" y1="156" x2="200" y2="162"/><line x1="204" y1="156" x2="204" y2="159"/><line x1="208" y1="156" x2="208" y2="159"/><line x1="212" y1="156" x2="212" y2="159"/><line x1="216" y1="156" x2="216" y2="159"/><line x1="220" y1="156" x2="220" y2="164"/><line x1="224" y1="156" x2="224" y2="159"/><line x1="228" y1="156" x2="228" y2="159"/><line x1="232" y1="156" x2="232" y2="159"/><line x1="236" y1="156" x2="236" y2="159"/><line x1="240" y1="156" x2="240" y2="162"/><line x1="244" y1="156" x2="244" y2="159"/><line x1="248" y1="156" x2="248" y2="159"/><line x1="252" y1="156" x2="252" y2="159"/><line x1="256" y1="156" x2="256" y2="159"/><line x1="260" y1="156" x2="260" y2="164"/><line x1="264" y1="156" x2="264" y2="159"/><line x1="268" y1="156" x2="268" y2="159"/><line x1="272" y1="156" x2="272" y2="159"/><line x1="276" y1="156" x2="276" y2="159"/><line x1="280" y1="156" x2="280" y2="162"/><line x1="284" y1="156" x2="284" y2="159"/><line x1="288" y1="156" x2="288" y2="159"/><line x1="292" y1="156" x2="292" y2="159"/><line x1="296" y1="156" x2="296" y2="159"/><line x1="300" y1="156" x2="300" y2="164"/><line x1="304" y1="156" x2="304" y2="159"/><line x1="308" y1="156" x2="308" y2="159"/><line x1="312" y1="156" x2="312" y2="159"/><line x1="316" y1="156" x2="316" y2="159"/><line x1="320" y1="156" x2="320" y2="162"/><line x1="324" y1="156" x2="324" y2="159"/><line x1="328" y1="156" x2="328" y2="159"/><line x1="332" y1="156" x2="332" y2="159"/><line x1="336" y1="156" x2="336" y2="159"/><line x1="340" y1="156" x2="340" y2="164"/><line x1="344" y1="156" x2="344" y2="159"/><line x1="348" y1="156" x2="348" y2="159"/><line x1="352" y1="156" x2="352" y2="159"/><line x1="356" y1="156" x2="356" y2="159"/><line x1="360" y1="156" x2="360" y2="162"/><line x1="364" y1="156" x2="364" y2="159"/><line x1="368" y1="156" x2="368" y2="159"/><line x1="372" y1="156" x2="372" y2="159"/><line x1="376" y1="156" x2="376" y2="159"/><line x1="380" y1="156" x2="380" y2="164"/></g>
+      <path d="M380 142 L396 142 L396 186 M380 150 L388 150 L388 186" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <path d="M366 170 L370 174 L370 204 L414 204 L414 172" fill="#e8f0fe" stroke="currentColor" stroke-width="1.4"/>
+      <line x1="256" y1="132" x2="204" y2="132" stroke="currentColor" marker-end="url(#n1-arr5)"/>
+      <text x="256" y="126" text-anchor="middle" font-size="11">air bubble moves this way</text>
+      <line x1="30" y1="166" x2="52" y2="100" stroke="currentColor" stroke-width="0.8"/><text x="4" y="178" font-size="11">rubber tubing sealed</text><text x="4" y="191" font-size="11">with petroleum jelly</text>
+      <line x1="138" y1="60" x2="160" y2="60" stroke="currentColor" stroke-width="0.8"/><text x="164" y="58" font-size="11">reservoir syringe and tap</text><text x="164" y="71" font-size="11">(resets the bubble)</text>
+      <text x="260" y="186" text-anchor="middle" font-size="11">scale / mm</text>
+      <text x="392" y="200" text-anchor="middle" font-size="11">water</text>
+      <text x="100" y="20" font-size="11">leafy shoot, cut under water</text>
+    </g>
+  </svg><figcaption>Water lost from the leaves is replaced by water drawn up the stem, so the air bubble moves towards the shoot. Distance moved &divide; time = rate of water uptake.</figcaption></figure>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Investigation</th><th>Change</th><th>Measure</th><th>Keep the same / notes</th></tr></thead>
+    <tbody>
+      <tr><td>Potometer</td><td>Wind speed (fan at different distances or settings), temperature, humidity (plastic bag over the shoot), light intensity</td><td>Distance moved by the bubble in a set time (mm per minute)</td><td>Same shoot (or same species, size and number of leaves), all other factors; let the shoot adjust for a few minutes after each change; reset the bubble each time</td></tr>
+      <tr><td>Mass loss</td><td>As above</td><td>Mass of a potted plant (soil covered by a plastic bag so only the leaves lose water) or of a leafy shoot in a tube of water with a layer of oil on top, every hour</td><td>Balance to 0.1 g or better; same starting mass and leaf area</td></tr>
+      <tr><td>Dye in xylem (celery)</td><td>Temperature or time</td><td>Distance the dye has travelled up the stalk</td><td>Cut a fresh end; same length of stalk and number of leaves</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tip-box"><div class="tip-label">Usual Paper 6 questions</div>Why the shoot is cut under water (so no air enters the xylem and blocks water flow); why joints are sealed (to stop leaks or air getting in); why a potometer does not measure transpiration exactly (some water is used in photosynthesis and to keep cells turgid); how to keep temperature constant when changing light (a heat shield or LED lamp).</div>
+
+  <h3 id="st-b6-experiments-4">Respiration</h3>
+  <p>Theory: <a href="../igcse-biology-notes/#respiration">Topic 12 notes: Respiration</a>.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Set-up</th><th>Change</th><th>Measure</th><th>Keep the same / control</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Yeast + glucose solution</strong> in a tube with a delivery tube</td><td>Temperature (water-bath), glucose concentration, type of sugar</td><td>Number of bubbles of carbon dioxide in a set time; better: volume in a gas syringe or collected over water</td><td>Volume and concentration of yeast suspension and of glucose; stir the yeast suspension before taking each sample so the cells are evenly spread; leave tubes to reach temperature first. Control: boiled yeast or no yeast</td></tr>
+      <tr><td><strong>Bread dough</strong> (flour, yeast, sugar) in a measuring cylinder</td><td>Temperature, mass of sugar</td><td>Rise in the height or volume of the dough in a set time</td><td>Same mass of dough, same starting volume; read the top of the dough at eye level</td></tr>
+      <tr><td><strong>Limewater</strong> or <strong>hydrogencarbonate indicator</strong> with yeast, seeds or small animals</td><td>Temperature, type of organism</td><td>Time for limewater to turn milky, or indicator to turn yellow</td><td>Same volume of limewater or indicator; control without organisms</td></tr>
+      <tr><td><strong>Germinating seeds</strong> in a vacuum flask with a thermometer</td><td>Living vs boiled seeds</td><td>Temperature rise over several days</td><td>Boiled seeds as the control; both lots rinsed in disinfectant so microbes do not respire on them; flask inverted and plugged with cotton wool</td></tr>
+      <tr><td><strong>Respirometer</strong> (see <a href="#b6-apparatus" onclick="showSection('b6-apparatus');return false;">Apparatus</a>)</td><td>Temperature, type of organism</td><td>Distance the coloured drop moves in a set time</td><td>Soda lime absorbs CO<sub>2</sub>; control with glass beads; tube in a water-bath</td></tr>
+    </tbody>
+  </table></div>
+  <div class="mistake-box"><div class="mistake-label">Common Mistake</div>Saying a yeast suspension is stirred &ldquo;to dissolve the yeast&rdquo;. Yeast cells are living organisms and do not dissolve: stirring keeps them evenly spread so each sample contains the same number of cells.</div>
+
+  <h3 id="st-b6-experiments-5">Heart rate, breathing rate, germination and tropisms</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Investigation</th><th>Change</th><th>Measure</th><th>Keep the same / notes</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Heart rate and exercise</strong></td><td>Intensity or duration of exercise (e.g. walking, jogging, running on the spot for 2 minutes; steps per minute)</td><td>Pulse at the wrist or neck: count beats for 15 s and multiply by 4 (or 30 s &times; 2) to give beats per minute; measure at rest, straight after exercise and every minute until it returns to the resting rate</td><td>Same person (or people of similar age, sex and fitness), same duration, rest until the resting rate returns before the next test. A pulse meter or heart-rate monitor gives more precise values. Theory: <a href="../igcse-biology-notes/#transport-animals">Topic 9 notes</a></td></tr>
+      <tr><td><strong>Breathing rate</strong></td><td>Exercise intensity or duration</td><td>Breaths per minute (count each rise of the chest)</td><td>As above. Theory: <a href="../igcse-biology-notes/#gas-exchange">Topic 11 notes</a></td></tr>
+      <tr><td><strong>Germination</strong></td><td>Temperature, volume of water, light, presence of oxygen</td><td>Number (percentage) of seeds germinated after a set number of days; length of radicle or shoot</td><td>Same species and number of seeds (e.g. 20 per dish), same volume of water on the cotton wool or filter paper, same time. Use a large number of seeds because some will not germinate anyway</td></tr>
+      <tr><td><strong>Phototropism</strong></td><td>Direction of light (one side vs all round vs dark)</td><td>Angle of bending or direction of shoot growth after a few days</td><td>Seedlings in a box with a slit on one side; control in uniform light. Theory: <a href="../igcse-biology-notes/#coordination-response">Topic 14 notes</a></td></tr>
+      <tr><td><strong>Gravitropism</strong></td><td>Position of seedling (e.g. on its side), or a rotating clinostat to cancel gravity&rsquo;s effect</td><td>Direction of root and shoot growth</td><td>Seedlings in the dark so light does not affect the result; the clinostat is the control</td></tr>
+    </tbody>
+  </table></div>
+  <div class="example-block"><div class="ex-label">Worked example &middot; Pulse rate</div>
+    <p>A student counted 31 beats in 15 seconds after exercise. Calculate the pulse rate.</p>
+    <p>31 &times; 4 = <strong>124 beats per minute</strong>. Counting for longer (e.g. a full minute) is more accurate at rest, but straight after exercise the rate is falling, so a short count taken quickly is used.</p>
+  </div>
+
+  <h3 id="st-b6-experiments-6">Seeds, flowers, variation and sampling</h3>
+  <p><strong>Seeds and flowers.</strong> You may be asked to draw or label a specimen from a photograph. A soaked bean seed split open shows the testa (seed coat), two cotyledons (food store), the radicle (first root) and the plumule (first shoot). A flower cut in half shows sepals, petals, stamens (anther on a filament) and the carpel (stigma, style, ovary with ovules). Insect-pollinated flowers have large, coloured petals and sticky pollen; wind-pollinated flowers have small petals, anthers and feathery stigmas that hang outside the flower. Theory: <a href="../igcse-biology-notes/#reproduction">Topic 16 notes: Reproduction</a>. Drawing rules are in <a href="#b6-drawing" onclick="showSection('b6-drawing');return false;">Drawing Specimens</a>.</p>
+  <p><strong>Variation.</strong> Continuous variation (height, leaf length, mass) has a range of values: group the data into classes of equal width and draw a <strong>histogram</strong> with touching bars. Discontinuous variation (blood group, flower colour) falls into distinct categories: draw a <strong>bar chart</strong> with bars that do not touch. Measure a large sample (e.g. 30 or more leaves picked at random) so the pattern is clear. Theory: <a href="../igcse-biology-notes/#variation-selection">Topic 18 notes</a>.</p>
+  <p><strong>Sampling with quadrats.</strong> To compare the numbers of a plant in two areas, the quadrats must be placed <strong>randomly</strong> so the sample is representative and not biased towards where the plants look thickest. Lay two tapes at right angles along the edges of the area, use random numbers (a calculator or random number table) for the coordinates, and place a quadrat at each. Count the plants (or estimate percentage cover) in each quadrat.</p>
+  <figure class="diagram"><svg viewBox="0 0 430 220" role="img" aria-label="An area of grassland with two measuring tapes along its edges at right angles, numbered in metres. Eight square quadrats are placed at coordinates chosen from random numbers, for example 3 along and 7 up. Small plants are scattered unevenly across the area.">
+    <g font-family="DM Sans, sans-serif" font-size="12" fill="currentColor">
+      <rect x="50" y="20" width="300" height="160" fill="#e8f0fe" stroke="currentColor" stroke-width="1.3"/>
+      <line x1="50" y1="180" x2="350" y2="180" stroke="#1e3a5f" stroke-width="3"/><line x1="50" y1="20" x2="50" y2="180" stroke="#1e3a5f" stroke-width="3"/>
+      <g font-size="10" text-anchor="middle"><text x="50" y="194">0</text><text x="110" y="194">2</text><text x="170" y="194">4</text><text x="230" y="194">6</text><text x="290" y="194">8</text><text x="350" y="194">10</text></g>
+      <g font-size="10" text-anchor="end"><text x="44" y="184">0</text><text x="44" y="124">2</text><text x="44" y="64">4</text></g>
+      <text x="200" y="212" text-anchor="middle" font-size="11">tape measure / m</text>
+      <g fill="#2f6b2f"><circle cx="72" cy="40" r="2.5"/><circle cx="84" cy="52" r="2.5"/><circle cx="66" cy="60" r="2.5"/><circle cx="96" cy="44" r="2.5"/><circle cx="120" cy="150" r="2.5"/><circle cx="210" cy="70" r="2.5"/><circle cx="222" cy="80" r="2.5"/><circle cx="214" cy="92" r="2.5"/><circle cx="300" cy="140" r="2.5"/><circle cx="312" cy="156" r="2.5"/><circle cx="160" cy="110" r="2.5"/><circle cx="260" cy="40" r="2.5"/><circle cx="330" cy="60" r="2.5"/><circle cx="90" cy="120" r="2.5"/><circle cx="180" cy="160" r="2.5"/><circle cx="240" cy="120" r="2.5"/></g>
+      <g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="140" y="36" width="24" height="24"/><rect x="80" y="132" width="24" height="24"/><rect x="200" y="76" width="24" height="24"/><rect x="290" y="132" width="24" height="24"/><rect x="250" y="30" width="24" height="24"/><rect x="170" y="140" width="24" height="24"/><rect x="60" y="70" width="24" height="24"/><rect x="316" y="84" width="24" height="24"/></g>
+      <text x="358" y="40" font-size="11">quadrats at</text><text x="358" y="54" font-size="11">random</text><text x="358" y="68" font-size="11">coordinates</text>
+      <text x="358" y="120" font-size="11">patchy</text><text x="358" y="134" font-size="11">plants: use</text><text x="358" y="148" font-size="11">many</text><text x="358" y="162" font-size="11">quadrats</text>
+    </g>
+  </svg><figcaption>Random coordinates stop the person sampling from choosing &ldquo;typical-looking&rdquo; spots. Because the plants are patchy, a few quadrats could give a very misleading mean.</figcaption></figure>
+  <ul>
+    <li><strong>Sample size:</strong> use enough quadrats (often 10 or more per area) for a reliable mean; a small sample can miss patches or land only on them.</li>
+    <li><strong>Processing:</strong> mean number per quadrat = total counted &divide; number of quadrats. To estimate the population: mean number per m<sup>2</sup> &times; area in m<sup>2</sup>.</li>
+    <li><strong>Keep the same:</strong> quadrat size, how plants on the edge are counted (e.g. count those touching two sides only), time of year.</li>
+  </ul>
+
+  <div class="checklist"><h4>Quick Checklist</h4><ul>
+    <li>For any method I can name what was changed, what was measured, what was kept the same and the control.</li>
+    <li>I can describe the amylase/iodine spotting-tile method and explain why enzyme and substrate are warmed separately first.</li>
+    <li>I can calculate a percentage change in mass and explain why cylinders are blotted.</li>
+    <li>I can describe the pondweed and potometer set-ups, and how temperature is kept constant when light changes.</li>
+    <li>I can measure respiration with yeast, dough, limewater, indicator, germinating seeds or a respirometer, with a suitable control.</li>
+    <li>I can measure pulse rate in beats per minute and plan an exercise investigation fairly.</li>
+    <li>I can set up germination and tropism experiments with a control.</li>
+    <li>I can choose a histogram or bar chart for variation data, and place quadrats randomly with a sensible sample size.</li>
+  </ul></div>
 </div>
 
 <div class="section" id="sec-b6-drawing">
@@ -2503,7 +2710,241 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
 </div>
 
 <div class="section" id="sec-b6-planning">
-  <div class="section-header"><span class="form-badge">Paper 6</span><h2>Planning an Investigation</h2><p class="purpose">Coming soon.</p></div>
+  <div class="section-header">
+    <span class="form-badge">Paper 6 &middot; Revision Note 7</span>
+    <h2>Planning an Investigation</h2>
+    <p class="purpose">Every Paper 6 has a 6-mark &ldquo;Plan an investigation to determine&hellip;&rdquo; question about an experiment you have not done in the paper. It is marked against a list of points that barely changes from year to year. This section shows how those marks are given, a template that hits them, how to choose values, and six full-mark model plans on scenarios written for this page.</p>
+  </div>
+
+  <h3 id="st-b6-planning-1">How the 6 marks are given</h3>
+  <p>We read the planning mark schemes for Paper 6 from 2023 to 2026 (for example 0610/62 June 2023, 0610/62 October/November 2024, 0610/61 June 2025, 0610/62 October/November 2025, 0610/62 March 2026 and 0610/61 and 63 June 2026). Each one lists about <strong>nine</strong> creditworthy points and gives one mark per point, up to a maximum of <strong>6</strong>. The points always come from the same six groups, and some groups have a cap (for example &ldquo;max two&rdquo; method details), so you cannot reach 6 by listing ten controlled variables.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Group</th><th>Marks usually available</th><th>What earns it</th></tr></thead>
+    <tbody>
+      <tr><td>Independent variable</td><td>1</td><td>What you change, with actual values. Recent schemes accept as few as two different values (some 2023 schemes asked for at least three); use five so the results show a pattern.</td></tr>
+      <tr><td>Dependent variable</td><td>1 (occasionally 2)</td><td>What you measure <em>and how</em>: &ldquo;the volume of gas collected in 5 minutes in a measuring cylinder&rdquo;, &ldquo;mass before and after&rdquo;, &ldquo;time until the iodine stays yellow-brown&rdquo;.</td></tr>
+      <tr><td>Method details</td><td>2&ndash;3</td><td>Practical steps that make the plan work: how each value of the independent variable is set up (water-bath, buffers, lamp distance, dilutions), leaving solutions to reach temperature before mixing, the specific apparatus and technique (cork borer, potometer, gas syringe, colour standard).</td></tr>
+      <tr><td>Controlled variables</td><td>2&ndash;3</td><td>Variables kept the same that matter for this experiment: volumes, concentrations, mass or size of material, type of organism, temperature, pH, time, light.</td></tr>
+      <tr><td>Repeats</td><td>1</td><td>At least three trials of each value (or two more repeats), with a mean.</td></tr>
+      <tr><td>Safety</td><td>1</td><td>A precaution that fits the method: goggles with hydrogen peroxide, cutting away from the body onto a tile, keeping water away from the lamp.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="mistake-box"><div class="mistake-label">What examiners report</div>The reports for these papers repeatedly say the weaker plans list variables and apparatus without a method, describe the theory or the expected results instead of what to do, or say the student should &ldquo;observe osmosis&rdquo; without saying what is measured. Others measured at the end but not at the start, or copied the method from earlier in the paper when it did not fit the new question. Graphs and conclusions are not on the mark list, so keep them to one line at most.</div>
+
+  <h3 id="st-b6-planning-2">A planning template</h3>
+  <p>Write numbered steps in the order you would do them. Put the variables <em>inside</em> the steps (&ldquo;use 10 cm<sup>3</sup> of each solution&rdquo;) rather than in a separate list, and use real numbers.</p>
+  <div class="structure-card">
+    <div class="step"><div class="step-num">1</div><div class="step-content"><strong>Values of the independent variable</strong><span>&ldquo;Set up water-baths at 20, 30, 40, 50 and 60 &deg;C&rdquo; / &ldquo;make solutions of 0.0, 0.2, 0.4, 0.6, 0.8 mol per dm<sup>3</sup>&rdquo;, and say how you make or keep each one.</span></div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-content"><strong>Prepare the material with quantities</strong><span>Volumes with a syringe or measuring cylinder, sizes with a cork borer and ruler, masses on a balance, the organism and how much of it.</span></div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-content"><strong>Get the conditions right before starting</strong><span>Leave tubes in the water-bath for 5 minutes to reach the temperature; let a plant adjust to a new light level; take any &ldquo;before&rdquo; reading.</span></div></div>
+    <div class="step"><div class="step-num">4</div><div class="step-content"><strong>Start and measure</strong><span>Start the stop-clock as you mix; say exactly what you record, with what, and when (after a set time, or the time to reach an end-point).</span></div></div>
+    <div class="step"><div class="step-num">5</div><div class="step-content"><strong>Keep the rest the same</strong><span>Name two or three controlled variables and how you keep them constant. Add a control if one makes sense (boiled enzyme, no organism).</span></div></div>
+    <div class="step"><div class="step-num">6</div><div class="step-content"><strong>Repeat</strong><span>Do each value three times and calculate a mean.</span></div></div>
+    <div class="step"><div class="step-num">7</div><div class="step-content"><strong>Safety</strong><span>One precaution that fits a real hazard in your method.</span></div></div>
+  </div>
+  <div class="tip-box"><div class="tip-label">Exam Tip</div>Before writing, look back at the paper. The apparatus, reagents and techniques used in the earlier questions are clues to what is available, and any data or warnings given (for example &ldquo;the enzyme is denatured above 60 &deg;C&rdquo;) are there for you to use. But check that a borrowed method actually measures the new dependent variable.</div>
+
+  <h3 id="st-b6-planning-3">Choosing values, ranges and a control</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Independent variable</th><th>Sensible values</th><th>How to set them</th></tr></thead>
+    <tbody>
+      <tr><td>Temperature (enzymes, respiration)</td><td>20, 30, 40, 50, 60 &deg;C</td><td>Thermostatically controlled water-baths, checked with a thermometer; ice for below room temperature</td></tr>
+      <tr><td>pH</td><td>pH 3, 5, 7, 9, 11</td><td>Buffer solutions of known pH, same volume in each tube</td></tr>
+      <tr><td>Concentration</td><td>Five, including zero, e.g. 0, 1, 2, 3, 4 %</td><td>Dilute a stock solution with distilled water to the same total volume</td></tr>
+      <tr><td>Light intensity</td><td>Lamp at 10, 20, 30, 40, 50 cm</td><td>Measure distance with a metre rule; dark room; heat shield or LED</td></tr>
+      <tr><td>Two or three named things (juices, species, sites)</td><td>Each one</td><td>Test each under identical conditions; no &ldquo;range&rdquo; is needed</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Making dilutions.</strong> To make 10 cm<sup>3</sup> of each concentration from a 5 % stock, keep the total volume the same:</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>concentration / %</th><th>volume of 5 % stock / cm<sup>3</sup></th><th>volume of distilled water / cm<sup>3</sup></th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>2</td><td>8</td></tr>
+      <tr><td>2</td><td>4</td><td>6</td></tr>
+      <tr><td>3</td><td>6</td><td>4</td></tr>
+      <tr><td>4</td><td>8</td><td>2</td></tr>
+      <tr><td>5</td><td>10</td><td>0</td></tr>
+    </tbody>
+  </table></div>
+  <p>A <strong>control</strong> is rarely a marking point on its own in the plan, but it strengthens the method and is often asked for elsewhere on the paper. See <a href="#st-b6-evaluation-2">Control experiments</a> in Revision Note 6.</p>
+
+  <h3 id="st-b6-planning-4">Model plans 1&ndash;3</h3>
+  <p>The scenarios below are made up for practice and deliberately differ from recent real questions; the numbers are realistic but invented. Each plan is written as a strong student would in the exam, then the marks it secures are listed against the groups above.</p>
+  <div class="example-block"><div class="ex-label">Plan 1 &middot; Carbon dioxide concentration and photosynthesis</div>
+    <strong>Task:</strong> Plan an investigation to determine the effect of carbon dioxide concentration on the rate of photosynthesis of an aquatic plant. Sodium hydrogencarbonate releases carbon dioxide when dissolved in water. [6]
+    <ol>
+      <li>Make sodium hydrogencarbonate solutions of 0.0, 0.5, 1.0, 1.5 and 2.0 g per 100 cm<sup>3</sup> by dissolving the weighed masses in distilled water.</li>
+      <li>Cut a 6 cm piece of pondweed with a scalpel on a white tile. Place it, cut end up, under an upside-down funnel in a beaker of 200 cm<sup>3</sup> of the 0.0 solution. Put a 10 cm<sup>3</sup> measuring cylinder, full of the solution, upside down over the funnel stem.</li>
+      <li>Keep the beaker at 25 &deg;C by standing it in a water-bath, checked with a thermometer. Place a lamp 10 cm from the plant with a beaker of water between them as a heat shield. Leave for 5 minutes for the plant to adjust.</li>
+      <li>Record the volume of gas collected in the measuring cylinder in 10 minutes.</li>
+      <li>Repeat with each concentration, using the same piece of pondweed, the same lamp at the same distance, the same temperature and the same time.</li>
+      <li>Do each concentration three times and calculate the mean volume of gas per minute.</li>
+      <li>Keep water away from the lamp and plug; cut away from your fingers.</li>
+    </ol>
+    <em>Marks secured:</em> five concentrations (IV); volume of gas in 10 minutes in a measuring cylinder (DV); funnel and measuring cylinder set-up, and 5 minutes to adjust (method); light distance, temperature, same piece of pondweed, same time (controlled); three trials with a mean (repeats); lamp/water and scalpel (safety). Nine points for a maximum of 6.</div>
+  <figure class="diagram"><svg viewBox="0 0 430 290" role="img" aria-label="Apparatus for Plan 1. A lamp shines through a beaker of water used as a heat shield onto a beaker of sodium hydrogencarbonate solution. Inside, pondweed sits under an upside-down funnel, with an upturned measuring cylinder over the funnel stem collecting the gas. A thermometer is in the solution. The lamp is a fixed 10 cm from the plant.">
+  <rect x="8" y="232" width="56" height="8" rx="2" fill="#ffffff" stroke="currentColor" stroke-width="1.3"/><line x1="24" y1="232" x2="24" y2="108" stroke="currentColor" stroke-width="2"/>
+  <path d="M24,108 L44,108 M38,96 L62,84 L62,136 L38,124 Z" fill="#ffffff" stroke="currentColor" stroke-width="1.4"/>
+  <circle cx="66" cy="110" r="7" fill="#ffffff" stroke="currentColor" stroke-width="1.2"/>
+  <g stroke="#4a90d9" stroke-width="1" stroke-dasharray="4 4"><line x1="76" y1="100" x2="98" y2="94"/><line x1="76" y1="110" x2="98" y2="110"/><line x1="76" y1="120" x2="98" y2="126"/></g>
+  <path d="M100,140 L100,230 L150,230 L150,140" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="101" y="152" width="48" height="77" fill="#e8f0fe"/>
+  <path d="M170,80 L170,232 L330,232 L330,80" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="171" y="100" width="158" height="131" fill="#e8f0fe"/><line x1="171" y1="100" x2="329" y2="100" stroke="#4a90d9" stroke-width="1.2"/>
+  <path d="M205,226 L240,184 L240,150 M285,226 L250,184 L250,150" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="233" y="22" width="24" height="140" fill="#e8f0fe" stroke="currentColor" stroke-width="1.5"/><rect x="234.5" y="23.5" width="21" height="26" fill="#ffffff"/><line x1="234.5" y1="49.5" x2="255.5" y2="49.5" stroke="#4a90d9" stroke-width="1"/>
+  <g stroke="currentColor" stroke-width="0.8"><line x1="233" y1="30" x2="245" y2="30"/><line x1="233" y1="40" x2="241" y2="40"/><line x1="233" y1="50" x2="245" y2="50"/><line x1="233" y1="60" x2="241" y2="60"/><line x1="233" y1="70" x2="245" y2="70"/><line x1="233" y1="80" x2="241" y2="80"/><line x1="233" y1="90" x2="245" y2="90"/><line x1="233" y1="100" x2="241" y2="100"/><line x1="233" y1="110" x2="245" y2="110"/><line x1="233" y1="120" x2="241" y2="120"/><line x1="233" y1="130" x2="245" y2="130"/><line x1="233" y1="140" x2="241" y2="140"/><line x1="233" y1="150" x2="245" y2="150"/></g>
+  <path d="M232,224 C238,212 240,202 244,192" fill="none" stroke="currentColor" stroke-width="2"/>
+  <g fill="#ffffff" stroke="currentColor" stroke-width="1"><ellipse cx="229" cy="214" rx="7" ry="2.6" transform="rotate(-30 229 214)"/><ellipse cx="243" cy="214" rx="7" ry="2.6" transform="rotate(30 243 214)"/><ellipse cx="233" cy="203" rx="7" ry="2.6" transform="rotate(-30 233 203)"/><ellipse cx="246" cy="203" rx="7" ry="2.6" transform="rotate(30 246 203)"/><ellipse cx="238" cy="194" rx="7" ry="2.6" transform="rotate(-30 238 194)"/></g>
+  <g fill="#ffffff" stroke="currentColor" stroke-width="0.9"><circle cx="245" cy="176" r="2.4"/><circle cx="245" cy="164" r="2.4"/><circle cx="250" cy="150" r="2.4"/><circle cx="250" cy="136" r="2.4"/><circle cx="250" cy="120" r="2.4"/><circle cx="250" cy="104" r="2.4"/><circle cx="250" cy="88" r="2.4"/><circle cx="250" cy="72" r="2.4"/><circle cx="250" cy="58" r="2.4"/></g>
+  <rect x="303" y="50" width="9" height="168" rx="4.5" fill="#ffffff" stroke="currentColor" stroke-width="1.2"/><circle cx="307.5" cy="217" r="6" fill="#4a90d9" stroke="currentColor" stroke-width="1.2"/><line x1="307.5" y1="210" x2="307.5" y2="150" stroke="#4a90d9" stroke-width="2.5"/>
+  <defs><marker id="n2-ar3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="currentColor"/></marker><marker id="n2-ar3b" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8 Z" fill="currentColor"/></marker></defs>
+  <line x1="66" y1="256" x2="238" y2="256" stroke="currentColor" stroke-width="1.2" marker-start="url(#n2-ar3b)" marker-end="url(#n2-ar3)"/>
+  <line x1="66" y1="118" x2="66" y2="262" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3"/><line x1="238" y1="232" x2="238" y2="262" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="152.0" y="278.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">fixed distance (10 cm)</text>
+  <line x1="257" y1="34" x2="338" y2="34" stroke="currentColor" stroke-width="1"/><text x="342.0" y="38.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">gas collects</text>
+  <line x1="257" y1="80" x2="338" y2="80" stroke="currentColor" stroke-width="1"/><text x="342.0" y="76.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">upturned</text>
+  <text x="342.0" y="90.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">measuring</text>
+  <text x="342.0" y="104.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">cylinder</text>
+  <line x1="312" y1="130" x2="338" y2="130" stroke="currentColor" stroke-width="1"/><text x="342.0" y="134.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">thermometer</text>
+  <line x1="276" y1="216" x2="338" y2="186" stroke="currentColor" stroke-width="1"/><text x="342.0" y="190.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">funnel</text>
+  <line x1="246" y1="208" x2="338" y2="216" stroke="currentColor" stroke-width="1"/><text x="342.0" y="220.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">pondweed</text>
+  <text x="125.0" y="132.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">heat</text>
+  <text x="125.0" y="146.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">shield</text>
+  <text x="200.0" y="72.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">NaHCO&#8323;</text>
+  <text x="200.0" y="86.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">solution</text>
+  </svg><figcaption>One way to set up Plan 1. The upturned measuring cylinder collects the oxygen-rich gas; the beaker of water between lamp and plant absorbs heat so temperature stays constant as only the CO&#8322; concentration changes.</figcaption></figure>
+
+  <div class="example-block"><div class="ex-label">Plan 2 &middot; Hydrogen peroxide concentration and catalase</div>
+    <strong>Task:</strong> Potato contains the enzyme catalase, which breaks down hydrogen peroxide into water and oxygen. Plan an investigation to determine the effect of hydrogen peroxide concentration on the activity of catalase. [6]
+    <ol>
+      <li>Make 1, 2, 3, 4 and 5 % hydrogen peroxide by diluting a 5 % stock with distilled water to a total of 10 cm<sup>3</sup> each (2 + 8, 4 + 6, 6 + 4, 8 + 2, 10 + 0 cm<sup>3</sup>).</li>
+      <li>Use a cork borer to cut a potato cylinder and cut it into 10 discs each 2 mm thick, using a ruler and scalpel on a white tile.</li>
+      <li>Put 10 cm<sup>3</sup> of 1 % hydrogen peroxide into a conical flask in a water-bath at 25 &deg;C and leave for 5 minutes to reach that temperature.</li>
+      <li>Add the 10 discs, immediately put in a bung with a delivery tube leading to an upturned 25 cm<sup>3</sup> measuring cylinder full of water in a trough, and start the stop-clock.</li>
+      <li>Record the volume of oxygen collected after 2 minutes.</li>
+      <li>Repeat for each concentration with fresh discs from the same potato, the same number and size of discs, the same volume and the same temperature. As a control, use 10 boiled discs in 5 % hydrogen peroxide: no gas should be collected.</li>
+      <li>Do each concentration three times and calculate a mean.</li>
+      <li>Wear goggles and gloves, because hydrogen peroxide irritates the eyes and skin.</li>
+    </ol>
+    <em>Marks secured:</em> five concentrations made by dilution (IV and method); volume of oxygen after 2 minutes in a measuring cylinder (DV); equilibrating in the water-bath, cork borer and discs, collecting gas over water (method); number and size of discs, volume, temperature, same potato (controlled); three trials (repeats); goggles (safety).</div>
+  <figure class="diagram"><svg viewBox="0 0 430 250" role="img" aria-label="Apparatus for Plan 2. A conical flask containing potato discs in hydrogen peroxide is closed with a bung. A delivery tube runs from the bung to the bottom of an upturned measuring cylinder full of water standing in a trough of water. Oxygen collects at the top of the cylinder.">
+  <path d="M66,76 L66,120 L36,214 L126,214 L96,120 L96,76" fill="none" stroke="currentColor" stroke-width="1.7"/>
+  <path d="M49.4,172 L112.6,172 L126,213 L36,213 Z" fill="#e8f0fe"/><line x1="49.4" y1="172" x2="112.6" y2="172" stroke="#4a90d9" stroke-width="1.2"/>
+  <g fill="#ffffff" stroke="currentColor" stroke-width="1.1"><ellipse cx="56" cy="206" rx="8" ry="3"/><ellipse cx="74" cy="207" rx="8" ry="3"/><ellipse cx="92" cy="206" rx="8" ry="3"/><ellipse cx="108" cy="207" rx="8" ry="3"/><ellipse cx="66" cy="198" rx="8" ry="3"/><ellipse cx="86" cy="199" rx="8" ry="3"/><ellipse cx="100" cy="197" rx="8" ry="3"/><ellipse cx="78" cy="190" rx="8" ry="3"/></g>
+  <g fill="none" stroke="currentColor" stroke-width="0.9"><circle cx="70" cy="182" r="2.2"/><circle cx="84" cy="178" r="2.2"/><circle cx="98" cy="184" r="2.2"/><circle cx="62" cy="188" r="2.2"/></g>
+  <rect x="62" y="64" width="38" height="18" rx="2" fill="#ffffff" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M81,66 L81,30 L270,30 L270,218 L300,218 L300,196" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M81,66 L81,30 L270,30 L270,218 L300,218 L300,196" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M240,140 L240,232 L420,232 L420,140" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="241" y="156" width="178" height="75" fill="#e8f0fe"/><line x1="241" y1="156" x2="419" y2="156" stroke="#4a90d9" stroke-width="1.2"/>
+  <rect x="288" y="56" width="34" height="150" fill="#e8f0fe" stroke="currentColor" stroke-width="1.6"/><rect x="289.5" y="57.5" width="31" height="40" fill="#ffffff"/><line x1="289.5" y1="97.5" x2="320.5" y2="97.5" stroke="#4a90d9" stroke-width="1"/>
+  <g stroke="currentColor" stroke-width="0.8"><line x1="288" y1="66" x2="300" y2="66"/><line x1="288" y1="76" x2="296" y2="76"/><line x1="288" y1="86" x2="300" y2="86"/><line x1="288" y1="96" x2="296" y2="96"/><line x1="288" y1="106" x2="300" y2="106"/><line x1="288" y1="116" x2="296" y2="116"/><line x1="288" y1="126" x2="300" y2="126"/><line x1="288" y1="136" x2="296" y2="136"/><line x1="288" y1="146" x2="300" y2="146"/><line x1="288" y1="156" x2="296" y2="156"/><line x1="288" y1="166" x2="300" y2="166"/><line x1="288" y1="176" x2="296" y2="176"/><line x1="288" y1="186" x2="300" y2="186"/><line x1="288" y1="196" x2="296" y2="196"/></g>
+  <g fill="#ffffff" stroke="currentColor" stroke-width="0.9"><circle cx="303" cy="186" r="2.4"/><circle cx="303" cy="170" r="2.4"/><circle cx="303" cy="150" r="2.4"/><circle cx="303" cy="128" r="2.4"/><circle cx="303" cy="108" r="2.4"/></g>
+  <line x1="322" y1="76" x2="340" y2="76" stroke="currentColor" stroke-width="1"/><text x="344.0" y="80.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">oxygen</text>
+  <line x1="322" y1="128" x2="340" y2="128" stroke="currentColor" stroke-width="1"/><text x="344.0" y="118.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">upturned</text>
+  <text x="344.0" y="132.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">measuring</text>
+  <text x="344.0" y="146.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">cylinder</text>
+  <text x="380.0" y="220.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">water</text>
+  <line x1="100" y1="73" x2="130" y2="73" stroke="currentColor" stroke-width="1"/><text x="134.0" y="77.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">bung</text>
+  <line x1="270" y1="100" x2="250" y2="100" stroke="currentColor" stroke-width="1"/><text x="246.0" y="104.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="end">delivery tube</text>
+  <text x="81.0" y="232.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">potato discs in</text>
+  <text x="81.0" y="246.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">hydrogen peroxide</text>
+  </svg><figcaption>Collecting oxygen over water for Plan 2. Reading the cylinder before and after 2 minutes gives the volume of oxygen, which is more accurate than counting bubbles or measuring a height of foam.</figcaption></figure>
+
+  <div class="example-block"><div class="ex-label">Plan 3 &middot; Which fruit juice has more vitamin C?</div>
+    <strong>Task:</strong> Plan an investigation to find out which of two fruit juices, X and Y, contains more vitamin C, using DCPIP solution. [6]
+    <ol>
+      <li>Use a syringe to put 1 cm<sup>3</sup> of blue DCPIP solution into a test-tube.</li>
+      <li>Fill a 5 cm<sup>3</sup> syringe with juice X. Add it to the DCPIP one drop at a time, shaking the tube gently after each drop.</li>
+      <li>Stop when the blue colour has just disappeared (the DCPIP is decolourised); compare against a white tile and a tube of water so the end-point is the same each time. Record the volume of juice added from the syringe scale.</li>
+      <li>Repeat with juice Y, using a clean syringe and fresh DCPIP of the same volume and concentration.</li>
+      <li>Use fresh juices at the same (room) temperature, and the same size of drop and the same shaking for both.</li>
+      <li>Do each juice three times and calculate the mean volume. The juice that needs the smaller volume to decolourise the DCPIP contains more vitamin C.</li>
+      <li>Wear goggles; DCPIP stains skin and clothes.</li>
+    </ol>
+    <em>Marks secured:</em> the two juices tested (IV); volume of juice needed to decolourise a fixed volume of DCPIP, read from a syringe (DV); drop-by-drop with shaking, and a defined end-point (method); volume and concentration of DCPIP, temperature, freshness of juice (controlled); three trials (repeats); goggles (safety). For the food test itself, see <a href="#b6-tests">Revision Note 2</a> and <a href="../igcse-biology-notes/#biological-molecules">Topic 4 notes: Biological molecules</a>.</div>
+
+  <h3 id="st-b6-planning-5">Model plans 4&ndash;6</h3>
+  <div class="example-block"><div class="ex-label">Plan 4 &middot; Length of exercise and pulse recovery</div>
+    <strong>Task:</strong> Plan an investigation to determine the effect of the length of time spent exercising on the time taken for the pulse rate to return to its resting value. [6]
+    <ol>
+      <li>The volunteer sits still for 5 minutes. Count the pulse at the wrist for 15 s and multiply by 4 (or use a heart-rate monitor) to get the resting pulse rate in beats per minute.</li>
+      <li>The volunteer does step-ups onto a 30 cm step at 30 steps per minute, kept steady with a metronome, for 1 minute.</li>
+      <li>Straight after exercise the volunteer sits down. Measure the pulse rate every minute until it is back to the resting value, and record the time this takes.</li>
+      <li>When the pulse is back to resting, repeat with exercise lasting 2, 3, 4 and 5 minutes.</li>
+      <li>Keep the same volunteer, step height, stepping rate, method of measuring the pulse and room temperature, at the same time of day.</li>
+      <li>Repeat the whole investigation on three different days and calculate the mean recovery time for each length of exercise.</li>
+      <li>Check the volunteer is healthy enough to exercise and stop if they feel dizzy or unwell.</li>
+    </ol>
+    <em>Marks secured:</em> five exercise times (IV); time for the pulse to return to resting, measured by counting at the wrist (DV); resting first, metronome-controlled stepping, measuring every minute (method); same person, step height, rate, temperature, time of day (controlled); three repeats (repeats); health check and stopping if unwell (safety). Topic background: <a href="../igcse-biology-notes/#transport-animals">Topic 9 notes: Transport in animals</a>.</div>
+
+  <div class="example-block"><div class="ex-label">Plan 5 &middot; Number of leaves and water uptake</div>
+    <strong>Task:</strong> Plan an investigation to determine the effect of the number of leaves on a shoot on the rate of water uptake, using a potometer. [6]
+    <ol>
+      <li>Cut a leafy shoot with 10 leaves under water and fit it into the potometer under water, so no air enters the stem. Seal the joint with petroleum jelly.</li>
+      <li>Let one air bubble into the capillary tube. Leave the apparatus for 5 minutes to settle.</li>
+      <li>Measure the distance the bubble moves along the scale in 5 minutes, in mm. Reset the bubble using the reservoir tap.</li>
+      <li>Cut off two leaves at the petiole, cover the cut ends with petroleum jelly, and measure again. Repeat with 6, 4 and 2 leaves.</li>
+      <li>Keep the temperature, light intensity (lamp at a fixed distance), humidity and air movement (no fans or open windows) the same throughout.</li>
+      <li>Take three readings at each number of leaves and calculate the mean distance per minute.</li>
+      <li>Cut the shoot with a scalpel away from your fingers; handle the glass capillary carefully.</li>
+    </ol>
+    <em>Marks secured:</em> five numbers of leaves (IV); distance the bubble moves in 5 minutes on the scale (DV); cutting under water and sealing, settling time, resetting the bubble (method); temperature, light, humidity, air movement (controlled); three readings (repeats); scalpel (safety). Topic background: <a href="../igcse-biology-notes/#transport-plants">Topic 8 notes: Transport in plants</a>.</div>
+  <figure class="diagram"><svg viewBox="0 0 430 230" role="img" aria-label="A potometer. A leafy shoot is sealed into rubber tubing at the top of a water-filled glass tube that bends into a long horizontal capillary tube lying along a millimetre scale. An air bubble in the capillary moves towards the shoot as water is taken up. A reservoir with a tap is used to push the bubble back to the start.">
+  <path d="M60,112 L60,34" stroke="currentColor" stroke-width="2.2" fill="none"/>
+  <g fill="#ffffff" stroke="currentColor" stroke-width="1.2"><ellipse cx="42" cy="46" rx="18" ry="7" transform="rotate(25 42 46)"/><ellipse cx="78" cy="46" rx="18" ry="7" transform="rotate(-25 78 46)"/><ellipse cx="40" cy="70" rx="18" ry="7" transform="rotate(20 40 70)"/><ellipse cx="80" cy="72" rx="18" ry="7" transform="rotate(-20 80 72)"/><ellipse cx="42" cy="94" rx="18" ry="7" transform="rotate(15 42 94)"/><ellipse cx="78" cy="96" rx="18" ry="7" transform="rotate(-15 78 96)"/></g>
+  <rect x="53" y="108" width="14" height="22" rx="2" fill="#4a90d9" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M55,130 L55,166 L400,166 M65,130 L65,156 L400,156" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  <path d="M56,131 L56,165 L399,165 L399,157 L64,157 L64,131 Z" fill="#e8f0fe"/>
+  <path d="M126,156 L126,104 M134,156 L134,104" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="127" y="104" width="6" height="52" fill="#e8f0fe"/>
+  <path d="M112,104 L112,64 L148,64 L148,104 Z" fill="#e8f0fe" stroke="currentColor" stroke-width="1.4"/>
+  <circle cx="130" cy="126" r="6" fill="#ffffff" stroke="currentColor" stroke-width="1.3"/><line x1="120" y1="126" x2="140" y2="126" stroke="currentColor" stroke-width="2"/>
+  <rect x="290" y="157.5" width="16" height="7" rx="3.5" fill="#ffffff" stroke="currentColor" stroke-width="1"/>
+  <defs><marker id="n2-ar4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="currentColor"/></marker></defs>
+  <line x1="300" y1="144" x2="258" y2="144" stroke="currentColor" stroke-width="1.3" marker-end="url(#n2-ar4)"/>
+  <rect x="160" y="172" width="240" height="18" fill="#ffffff" stroke="currentColor" stroke-width="1.1"/>
+  <g stroke="currentColor" stroke-width="0.7"><line x1="160" y1="172" x2="160" y2="181"/><line x1="165" y1="172" x2="165" y2="177"/><line x1="170" y1="172" x2="170" y2="177"/><line x1="175" y1="172" x2="175" y2="177"/><line x1="180" y1="172" x2="180" y2="177"/><line x1="185" y1="172" x2="185" y2="177"/><line x1="190" y1="172" x2="190" y2="177"/><line x1="195" y1="172" x2="195" y2="177"/><line x1="200" y1="172" x2="200" y2="177"/><line x1="205" y1="172" x2="205" y2="177"/><line x1="210" y1="172" x2="210" y2="181"/><line x1="215" y1="172" x2="215" y2="177"/><line x1="220" y1="172" x2="220" y2="177"/><line x1="225" y1="172" x2="225" y2="177"/><line x1="230" y1="172" x2="230" y2="177"/><line x1="235" y1="172" x2="235" y2="177"/><line x1="240" y1="172" x2="240" y2="177"/><line x1="245" y1="172" x2="245" y2="177"/><line x1="250" y1="172" x2="250" y2="177"/><line x1="255" y1="172" x2="255" y2="177"/><line x1="260" y1="172" x2="260" y2="181"/><line x1="265" y1="172" x2="265" y2="177"/><line x1="270" y1="172" x2="270" y2="177"/><line x1="275" y1="172" x2="275" y2="177"/><line x1="280" y1="172" x2="280" y2="177"/><line x1="285" y1="172" x2="285" y2="177"/><line x1="290" y1="172" x2="290" y2="177"/><line x1="295" y1="172" x2="295" y2="177"/><line x1="300" y1="172" x2="300" y2="177"/><line x1="305" y1="172" x2="305" y2="177"/><line x1="310" y1="172" x2="310" y2="181"/><line x1="315" y1="172" x2="315" y2="177"/><line x1="320" y1="172" x2="320" y2="177"/><line x1="325" y1="172" x2="325" y2="177"/><line x1="330" y1="172" x2="330" y2="177"/><line x1="335" y1="172" x2="335" y2="177"/><line x1="340" y1="172" x2="340" y2="177"/><line x1="345" y1="172" x2="345" y2="177"/><line x1="350" y1="172" x2="350" y2="177"/><line x1="355" y1="172" x2="355" y2="177"/><line x1="360" y1="172" x2="360" y2="181"/><line x1="365" y1="172" x2="365" y2="177"/><line x1="370" y1="172" x2="370" y2="177"/><line x1="375" y1="172" x2="375" y2="177"/><line x1="380" y1="172" x2="380" y2="177"/><line x1="385" y1="172" x2="385" y2="177"/><line x1="390" y1="172" x2="390" y2="177"/><line x1="395" y1="172" x2="395" y2="177"/><line x1="400" y1="172" x2="400" y2="177"/></g>
+  <line x1="96" y1="50" x2="150" y2="30" stroke="currentColor" stroke-width="1"/><text x="154.0" y="34.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">leafy shoot</text>
+  <line x1="67" y1="118" x2="168" y2="92" stroke="currentColor" stroke-width="1"/><text x="172.0" y="88.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">rubber tubing,</text>
+  <text x="172.0" y="102.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">sealed with petroleum jelly</text>
+  <text x="130.0" y="56.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">reservoir</text>
+  <line x1="124" y1="126" x2="96" y2="140" stroke="currentColor" stroke-width="1"/><text x="92.0" y="144.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="end">tap</text>
+  <text x="279.0" y="138.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">bubble moves</text>
+  <line x1="330" y1="161" x2="360" y2="130" stroke="currentColor" stroke-width="1"/><text x="362.0" y="126.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="start">air bubble</text>
+  <text x="380.0" y="210.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="end">scale / mm</text>
+  <text x="200.0" y="210.0" font-family="DM Sans, sans-serif" font-size="12" fill="currentColor" text-anchor="middle">capillary tube</text>
+  </svg><figcaption>A simple potometer for Plan 5. As the leaves lose water, the shoot draws water along the capillary and the bubble moves towards the shoot; distance moved &divide; time gives the rate of water uptake. Opening the tap pushes the bubble back to the start.</figcaption></figure>
+
+  <div class="example-block"><div class="ex-label">Plan 6 &middot; Leaf length in sun and shade (a sampling plan)</div>
+    <strong>Task:</strong> A student thinks that leaves of the same species are longer when the plant grows in shade. Plan an investigation to test this. [6]
+    <ol>
+      <li>Choose one species of plant growing both in an open, sunny area and in a shaded area nearby. Confirm the difference in light intensity with a light meter.</li>
+      <li>In each area, number the plants and use a random number generator to choose 20 of them, so the sample is not biased towards the largest leaves.</li>
+      <li>From each chosen plant, take the fifth leaf from the tip of a shoot, so all leaves are of a similar age.</li>
+      <li>Measure the length of each leaf blade from the tip to where it joins the petiole, with a ruler, to the nearest mm.</li>
+      <li>Collect all the leaves on the same day, from the same height above the ground, and measure them all the same way.</li>
+      <li>Calculate the mean length for each area; repeat the sampling at a second pair of sunny and shaded sites.</li>
+      <li>Wear gloves in case the plant has sap or thorns, and wash hands afterwards.</li>
+    </ol>
+    <em>Marks secured:</em> sunny vs shaded areas, confirmed by light meter (IV); leaf length in mm measured with a ruler (DV); random selection and same leaf position (method); same species, day, height and way of measuring (controlled); 20 leaves per area and a second site (repeats); gloves (safety). Background on sampling: <a href="#st-b6-evaluation-6">Sampling and its limits</a>.</div>
+
+  <div class="mistake-box"><div class="mistake-label">Plans that drop marks</div>
+    <ul>
+      <li>&ldquo;Change the temperature&rdquo; with no values, or only one value.</li>
+      <li>A dependent variable that is not a measurement (&ldquo;see how fast it photosynthesises&rdquo;).</li>
+      <li>A list of apparatus at the top and no steps.</li>
+      <li>&ldquo;Keep everything else the same&rdquo; instead of naming the variables.</li>
+      <li>Half a page on what the results will show, or on the theory of enzymes.</li>
+      <li>A safety point that does not fit the method (&ldquo;wear a lab coat&rdquo; in a pulse experiment).</li>
+    </ul></div>
+
+  <div class="checklist"><h4>Quick Checklist</h4><ul>
+    <li>I state the independent variable with five actual values and how I set each one.</li>
+    <li>I say exactly what I measure, with what apparatus, and when.</li>
+    <li>I include two or three method details that make the experiment work (equilibrating, cork borer, gas collection, end-point).</li>
+    <li>I name two or three relevant controlled variables and how I keep them constant.</li>
+    <li>I repeat each value three times and take a mean.</li>
+    <li>I give one safety precaution that matches a real hazard in the method.</li>
+    <li>I write numbered steps with real quantities, not a list of variables or a theory paragraph.</li>
+  </ul></div>
 </div>
 
 <div class="section" id="sec-b6-paper">
