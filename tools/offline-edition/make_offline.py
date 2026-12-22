@@ -127,6 +127,14 @@ tail = re.sub(r'\s*<a [^>]*class="marking-btn"[^>]*>.*?</a>', '', tail, flags=re
 # "Get it marked" buttons point to the marking page on the website: leave them out of copies
 main = re.sub(r'\s*<a\b[^>]*href="\.\./\.\./marking/[^"]*"[^>]*>.*?</a>', '', main, flags=re.S)
 
+# Paper 6 pages are not part of a copy: drop the boxes and tip-boxes that link to them (sidebar and notes)
+def drop_paper6(s):
+    s = re.sub(r'\s*<a class="(?:pdf-promo|side-link|pp-link-box)[^"]*" href="\.\./igcse-[a-z]+-paper-6/[^"]*">.*?</a>', '', s, flags=re.S)
+    s = re.sub(r'\s*<div class="tip-box"><div class="tip-label">[^<]*</div>(?:(?!</div>).)*?href="\.\./igcse-[a-z]+-paper-6/.*?</div>', '', s, flags=re.S)
+    return s
+head = drop_paper6(head)
+main = drop_paper6(main)
+
 def absolutise(s):
     s = re.sub(r'href="\.\./\.\./([^"]*)"', lambda m: f'href="{LIVE}{m.group(1)}"', s)
     s = re.sub(r'href="\.\./([a-z0-9-]+/[^"]*)"', lambda m: f'href="{LIVE}resources/{m.group(1)}"', s)
