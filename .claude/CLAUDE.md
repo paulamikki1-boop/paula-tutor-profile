@@ -89,6 +89,18 @@ it sets how to plan, split the work into steps, check the result in a browser an
     `-p-data` / `-p-plan` = 31 more real questions by skill (6 / 7 / 8 / 10), h3 ids `pp-b6-<sec>-<n>`. Photos in the papers
     are redrawn as line illustrations with the printed line length in the caption. Linked from the Biology notes sidebar
     and exam guide, and the hub. Built from fragments outside the repo; edit the page HTML directly now.
+  - `resources/igcse-physics-paper-6/` — **Physics Paper 6** page (Dec 2026, same layout as Biology's; labelled 2026–2029: the
+    2029 syllabus says no significant changes). Notes (original): `#ph6-guide` (1 h, 40 marks, 20%, AO3; all 46 papers 2020–26
+    have four questions, Q1–Q3 normally 11 marks each and Q4 always a 7-mark plan; every paper has a graph to plot; no
+    formula list or reference notes are printed), `#ph6-instruments`, `#ph6-experiments`, `#ph6-rays`, `#ph6-data`,
+    `#ph6-conclusions` (the ±10% "limits of experimental accuracy" check), `#ph6-evaluation`, `#ph6-planning` (6 original plans
+    that match no real Q4); h3 ids `st-ph6-<name>-<n>`. Practice: `#ph6-paper` = all of 0625/61/M/J/26; `#ph6-p-mech` / `-p-thermal` /
+    `-p-elec` / `-p-light` / `-p-plan` = 40 more real questions by topic (8 / 6 / 7 / 7 / 12), h3 ids `pp-ph6-<sec>-<n>`. Rules from the mark
+    schemes: match the instrument (1.4 V not 1.40; ammeter 2 d.p.; lengths to the nearest mm, 4.0 not 4), pins ≥ 5.0 cm apart,
+    gradient triangle ≥ half the line. No examiner reports exist for M/J 2020, O/N 2024, O/N 2025 or M/J 2026. Rulers/centimetre
+    scales were added to figures students measure (captions say so). No shop promo (no Physics PDFs). Linked from the Physics notes
+    sidebar and exam guide, the past-papers sidebar and the hub. Built from fragments outside the repo; edit the page HTML
+    directly now.
   - `resources/igcse-economics-notes/` (0455 NEW syllabus 2027–2029, official syllabus PDF from cambridgeinternational.org
     `/Images/718148-2027-2029-syllabus.pdf`; 2027 specimen Paper 2 + mark scheme `/Images/718809-…`, `/Images/718805-…`).
     Exam Technique (P1 40 MCQ 1h 30%; P2 2h 80 marks 70%: Section A Q1 (a)–(f) 20 marks, Section B three from four, 2/4/6/8;
@@ -219,6 +231,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   a faint diagonal watermark, title and footer. Never write buyer copies into the repo (script refuses).
   Top bar in copies = Home (About page made from the homepage, `about_page.py`), Notes, WhatsApp; owner asked that copies
   never mention or link to the free site (no Resources/Marking/Shop, no "free notes", no marking card) — script enforces it.
+  The Paper 6 pages are not part of the copies: `drop_paper6()` removes the boxes that link to them.
 - **Order Maker** (`tools/offline-edition/build_order_maker.py --out <dir>`): one ~3 MB `Order-Maker.html` the owner keeps on her
   laptop; makes buyer copies in the browser with no tokens (identical to make_offline.py output). Rebuild and send it to her
   whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,

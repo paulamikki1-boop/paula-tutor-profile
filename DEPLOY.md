@@ -34,6 +34,8 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Full resource page (topics 2, 3, 5, 6 so far; 1 and 4 marked "Soon")
 │   ├── igcse-physics-past-papers/
 │   │   └── index.html                          — Topical Past Papers (180 questions by topic; each unit links back to its notes)
+│   ├── igcse-physics-paper-6/
+│   │   └── index.html                          — Physics Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by type
 │   ├── igcse-biology-notes/
 │   │   └── index.html                          — Full resource page (all 21 topics, sidebar-navigated)
 │   ├── igcse-english-writing-forms/
