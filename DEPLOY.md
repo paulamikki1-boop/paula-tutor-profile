@@ -26,6 +26,8 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Papers 1/2 practice: 129 original questions by topic, instant marking, 40-question timed test
 │   ├── igcse-chemistry-paper-6/
 │   │   └── index.html                          — Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by question type
+│   ├── igcse-biology-multiple-choice/
+│   │   └── index.html                          — Papers 1/2 practice: 183 original questions by topic, instant marking, 40-question timed test
 │   ├── igcse-biology-paper-6/
 │   │   └── index.html                          — Biology Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by skill
 │   ├── igcse-accounting-notes/
