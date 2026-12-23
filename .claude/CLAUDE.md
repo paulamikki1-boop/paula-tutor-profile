@@ -180,8 +180,12 @@ it sets how to plan, split the work into steps, check the result in a browser an
     least that many Core questions), print = questions then answers. No real Cambridge MCQs are quoted. Letters are balanced A–D
     and numerical options run in ascending order, as in the real papers. If the count changes, update the hub card and both Chemistry sidebar boxes.
   - `resources/igcse-biology-multiple-choice/` (Dec 2026, same build, markup and rules as the Chemistry one; its CSS and JS are copies, so change
-    both together): 183 original MCQs for 0610 Papers 1/2 (129 Core, 54 Supplement), 6–12 per topic in all 21 topics, scores in
+    all three subjects together): 183 original MCQs for 0610 Papers 1/2 (129 Core, 54 Supplement), 6–12 per topic in all 21 topics, scores in
     `pt-mcq:biology`. Past papers link in "Keep going" → notes `#pp-unit1`. Count also appears on the hub card and the Biology sidebar box.
+  - `resources/igcse-physics-multiple-choice/` (Dec 2026, same build and rules): 183 original MCQs for 0625 Papers 1/2 (123 Core, 60 Supplement) in
+    **14 grouped topics** (the notes have 28 sections; `h2 id` = the first notes section in the group, e.g. `#circuits` also covers circuit
+    components and electrical safety), 11 SVGs, g = 9.8, scores in `pt-mcq:physics`. Count also on the hub card and both Physics sidebar boxes.
+    SVGs on these pages must not use `id`/`url(#…)` (markers, gradients): the timed test copies questions and strips ids, so arrowheads vanish.
   - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,
     and the hub's "A Level" filter button is removed. Put all three back when it is written.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;
