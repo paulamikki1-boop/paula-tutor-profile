@@ -41,11 +41,11 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   ├── igcse-english-writing-forms/
 │   │   └── index.html                          — Full resource page (sidebar-navigated notes)
 │   ├── a-level-biology-key-definitions/
-│   │   └── index.html                          — Stub (coming soon)
+│   │   └── index.html                          — Hidden stub (noindex; not on the hub or in the sitemap until written)
 │   ├── igcse-physics-formula-sheet/
-│   │   └── index.html                          — Stub (coming soon)
+│   │   └── index.html                          — Formula sheet: 55 formulas, Core filter, self-test, print, practice
 │   └── igcse-economics-essay-structure-guide/
-│       └── index.html                          — Stub (coming soon)
+│       └── index.html                          — Paper 2 essay guide: frames, three-level answer, 12 plans
 ├── shop/
 │   └── index.html                              — PDF notes shop (4 Payhip product embeds)
 ├── assets/

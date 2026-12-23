@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IGCSE Physics Formula Sheet | Paula — IGCSE &amp; A Level Tutor</title>
-    <meta name="description" content="All the key formulas you need for IGCSE Physics, with units and explanations for each one.">
+    <meta name="description" content="Every Cambridge IGCSE Physics (0625) formula on one page, with units, rearranged versions, common slips, a self-test mode and practice questions.">
     <link rel="canonical" href="https://paulamikki1-boop.github.io/paula-tutor-profile/resources/igcse-physics-formula-sheet/">
     <meta property="og:title" content="IGCSE Physics Formula Sheet — Free Study Resource">
-    <meta property="og:description" content="All the key formulas you need for IGCSE Physics, with units and explanations for each one.">
+    <meta property="og:description" content="Every Cambridge IGCSE Physics (0625) formula on one page, with units, rearranged versions, common slips, a self-test mode and practice questions.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://paulamikki1-boop.github.io/paula-tutor-profile/resources/igcse-physics-formula-sheet/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,6 +27,7 @@
         }
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'DM Sans', sans-serif; color: var(--navy); background: var(--white); line-height: 1.7; }
+
         .nav { background: var(--navy); padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
         .nav a { text-decoration: none; }
         .nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; color: var(--white); }
@@ -35,22 +36,92 @@
         .nav-links a:hover { color: var(--white); }
         .whatsapp-btn { display: inline-flex; align-items: center; gap: 0.4rem; background: #25d366; color: var(--white) !important; padding: 0.5rem 1.1rem; border-radius: 6px; font-weight: 600; font-size: 0.9rem; transition: background 0.2s; }
         .whatsapp-btn:hover { background: #1da851; }
+
         .breadcrumbs { padding: 1rem 1.5rem; font-size: 0.85rem; color: var(--muted); max-width: 800px; margin: 0 auto; }
         .breadcrumbs a { color: var(--accent); text-decoration: none; }
         .breadcrumbs a:hover { text-decoration: underline; }
+
         .content { max-width: 800px; margin: 0 auto; padding: 0 1.5rem 2rem; }
         .content h1 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem; line-height: 1.25; }
         .content .intro { font-size: 1.05rem; color: var(--muted); margin-bottom: 2rem; border-left: 3px solid var(--accent); padding-left: 1rem; }
-        .coming-soon {
+
+        .content h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--blue); margin: 2.5rem 0 0.75rem; }
+        .content h3 { font-size: 1.1rem; font-weight: 600; margin: 1.75rem 0 0.5rem; color: var(--blue-mid); }
+        .content p { margin-bottom: 1rem; }
+        .content ul, .content ol { margin: 0 0 1rem 1.5rem; }
+        .content li { margin-bottom: 0.4rem; }
+
+        .content blockquote {
+            background: var(--off-white);
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+            font-style: italic;
+            color: var(--blue);
+        }
+
+        .tip-box {
+            background: #f0f7e6;
+            border: 1px solid #c3dea0;
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+        }
+        .tip-box.warning {
+            background: #fef6e6;
+            border-color: #f0d080;
+        }
+        .tip-box strong { display: block; margin-bottom: 0.35rem; }
+
+        .worked-example {
             background: var(--off-white);
             border: 1px solid #dde4ee;
             border-radius: 10px;
-            padding: 2.5rem;
-            text-align: center;
-            margin: 2rem 0;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
         }
-        .coming-soon h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--blue); margin-bottom: 0.5rem; }
-        .coming-soon p { color: var(--muted); }
+        .worked-example h3 { margin-top: 0; color: var(--blue); }
+        .worked-example .question {
+            background: var(--white);
+            border: 1px solid #dde4ee;
+            border-radius: 6px;
+            padding: 1rem;
+            margin: 0.75rem 0;
+            font-style: italic;
+        }
+        .worked-example .answer { margin-top: 1rem; }
+        .worked-example .answer p:first-child { font-weight: 600; color: var(--blue-mid); }
+
+        .content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0 1.5rem;
+        }
+        .content th, .content td {
+            padding: 0.6rem 0.75rem;
+            border: 1px solid #dde4ee;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+        .content th { background: var(--sky); font-weight: 600; color: var(--blue); }
+        .content tr:nth-child(even) td { background: var(--off-white); }
+
+        .related { margin: 3rem 0 2rem; }
+        .related h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--blue); margin-bottom: 1rem; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+        .related-card {
+            background: var(--off-white);
+            border: 1px solid #dde4ee;
+            border-radius: 8px;
+            padding: 1.25rem;
+            text-decoration: none;
+            color: inherit;
+            transition: box-shadow 0.2s;
+        }
+        .related-card:hover { box-shadow: 0 2px 10px rgba(10,22,40,0.08); }
+        .related-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--navy); margin-bottom: 0.35rem; }
+        .related-card .tag { font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.45rem; border-radius: 3px; background: var(--sky); color: var(--blue); }
+
         .cta-section {
             background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
             color: var(--white);
@@ -61,10 +132,87 @@
         .cta-section h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; margin-bottom: 0.75rem; }
         .cta-section p { color: var(--sky); margin-bottom: 1.25rem; }
         .cta-section .whatsapp-btn { font-size: 1rem; padding: 0.7rem 1.5rem; }
+
         .footer { background: var(--navy); color: var(--sky); text-align: center; padding: 1.5rem; font-size: 0.85rem; }
         .footer a { color: var(--accent); text-decoration: none; }
-        @media (max-width: 600px) { .content h1 { font-size: 1.7rem; } }
-    
+
+        @media print {
+            .nav, .breadcrumbs, .cta-section, .footer, .related, .whatsapp-btn { display: none !important; }
+            body { font-size: 11pt; line-height: 1.5; color: #000; background: #fff; }
+            .content { max-width: 100%; padding: 0; margin: 0; }
+            .content h1 { font-size: 20pt; color: #000; }
+            .content h2 { font-size: 14pt; color: #333; page-break-after: avoid; }
+            .content h3 { font-size: 12pt; color: #333; page-break-after: avoid; }
+            .worked-example, .tip-box, blockquote { border: 1px solid #ccc; page-break-inside: avoid; }
+            a { color: #000; text-decoration: none; }
+            a[href]::after { content: none; }
+        }
+
+        @media (max-width: 600px) {
+            .content h1 { font-size: 1.7rem; }
+        }
+
+        /* this page */
+        .s-tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0; padding: 2px 8px; border-radius: 999px; background: var(--sky); color: var(--blue); vertical-align: middle; white-space: nowrap; }
+        .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+        .toc a { font-size: 14px; font-weight: 500; color: #0a1628; text-decoration: none; background: #fff; border: 1px solid #e1e7f0; border-radius: 999px; padding: 7px 14px; }
+        .toc a:hover { border-color: #2563eb; }
+        .content h2[id] { scroll-margin-top: 84px; }
+        .fx-bar { position: sticky; top: 8px; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 12px; padding: 10px; background: #fff; border: 1px solid #e1e7f0; border-radius: 16px; box-shadow: 0 12px 32px -12px rgba(10,22,40,.2); }
+        .fx-bar button { font: inherit; font-size: 14.5px; font-weight: 600; min-height: 40px; padding: 6px 14px; border: 1px solid #d5deea; border-radius: 10px; background: #f5f7fb; color: #0a1628; cursor: pointer; }
+        .fx-bar button[aria-pressed="true"] { background: #0a1628; border-color: #0a1628; color: #fff; }
+        .fx-key { font-size: 14.5px; }
+        .fx { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 8px 28px; background: #fff; border: 1px solid #e1e7f0; border-radius: 16px; padding: 18px 22px; margin-bottom: 12px; }
+        .content .fx h3 { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: #46546a; }
+        .fx-f { font-size: 21px; font-weight: 600; line-height: 1.4; color: #0a1628; }
+        .fx-f span { display: block; }
+        .fx-f sub, .fx-f sup, .fx-info sub, .fx-info sup { line-height: 0; font-size: .7em; }
+        .fx-info { font-size: 15px; line-height: 1.55; }
+        .content .fx-info p { margin: 0 0 6px; }
+        .content .fx-info p:last-child { margin: 0; }
+        .fx-sym { color: #0a1628; }
+        .fx-re b { font-weight: 600; margin-right: 4px; }
+        .fx-re span { display: inline-block; background: #f0f4fa; color: #0a1628; border-radius: 8px; padding: 1px 9px; margin: 2px 4px 2px 0; }
+        .fx-link { color: #2563eb; text-decoration: none; white-space: nowrap; }
+        .fx-link:hover { text-decoration: underline; }
+        .fx-cover { font: inherit; font-size: 15px; font-weight: 600; width: 100%; min-height: 44px; border: 1.5px dashed #9fb4d0; border-radius: 10px; background: #f5f8fc; color: #1e3a5f; cursor: pointer; display: none; }
+        .testing .fx:not(.shown) .fx-f, .testing .fx:not(.shown) .fx-re, .testing .fx:not(.shown) .fx-note { display: none; }
+        .testing .fx:not(.shown) .fx-cover { display: block; }
+        .core-only .fx-s { display: none; }
+        .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; align-items: start; }
+        .qs > li { background: #fff; border: 1px solid #e1e7f0; border-radius: 16px; padding: 16px 20px; margin-bottom: 12px !important; }
+        .qs { list-style: none; counter-reset: q; margin-left: 0 !important; }
+        .qs > li > p { margin: 0 0 8px; color: #0a1628; }
+        .qs > li:not(.fx-s) > p::before, .qs > li.fx-s > p::before { counter-increment: q; content: counter(q) ". "; font-weight: 700; }
+        .qs summary { cursor: pointer; color: #2563eb; font-weight: 600; font-size: 15px; padding: 4px 0; }
+        .qs details p { margin: 6px 0 0; }
+        .q-how { font-weight: 600; color: #0a1628; }
+        @media (max-width: 720px) {
+            .fx, .two { grid-template-columns: minmax(0, 1fr); }
+            .fx { padding: 16px; }
+            .fx-f { font-size: 19px; }
+            .fx-bar { position: static; }
+            .fx-bar button { flex: 1 1 45%; padding: 6px 8px; font-size: 14px; }
+        }
+        @media print {
+            @page { size: A4; margin: 11mm; }
+            .content, .content h1, .content h2, .content h3 { font-family: 'DM Sans', Arial, sans-serif; }
+            .fx-bar, .toc, .no-print, .content .tip-box, .fx-link, .fx-cover, .content .intro { display: none !important; }
+            .content h1 { font-size: 17pt; margin: 0 0 2pt; }
+            .content h2 { font-size: 12pt; margin: 9pt 0 3pt; }
+            .fx-key { font-size: 8pt; margin: 0; }
+            .fx { border: 0; border-bottom: .5pt solid #bbb; border-radius: 0; margin: 0; padding: 3.5pt 0; gap: 0 12pt; break-inside: avoid; }
+            .content .fx h3 { font-size: 8pt; margin: 0; color: #444; }
+            .fx-f { font-size: 10.5pt; line-height: 1.3; }
+            .fx-info { font-size: 8pt; line-height: 1.35; }
+            .content .fx-info p { margin: 0; }
+            .fx-re span { padding: 0; margin: 0 8pt 0 0; background: none; }
+            .s-tag { font-size: 6.5pt; padding: 0 4pt; border: .5pt solid #888; background: none; }
+            .content th, .content td { font-size: 8pt; padding: 2pt 5pt; }
+            .testing .fx:not(.shown) .fx-f { display: block !important; }
+            .testing .fx:not(.shown) .fx-re, .testing .fx:not(.shown) .fx-note { display: block !important; }
+        }
+
 /* >>> hub-style layer (applied by .claude/skills/paula-web-design/scripts/apply_hub_layer.py; edit the skill's copy, then re-run) */
 @media screen {
 :root {
@@ -260,14 +408,337 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     </div>
 
     <article class="content">
-        <h1>IGCSE Physics Formula Sheet</h1>
-        <p class="intro">
-            All the key formulas you need for IGCSE Physics, with units and explanations for each one.
-        </p>
+<h1>IGCSE Physics Formula Sheet</h1>
+        <p class="intro">Every formula in Cambridge IGCSE Physics (0625, exams 2026&ndash;2028) on one page: what the symbols mean, the units, the rearranged versions and the slip to avoid.</p>
 
-        <div class="coming-soon">
-            <h2>Coming Soon</h2>
-            <p>This resource is currently being prepared. Check back soon, or message Paula on WhatsApp to be notified when it is ready.</p>
+        <div class="tip-box"><strong>You have to know these by heart</strong>Cambridge does not give you a formula sheet in the exam. Read through a topic, then press <em>Test yourself</em> to hide the formulas and see what you remember.</div>
+
+        <div class="fx-bar" role="group" aria-label="Formula sheet options">
+            <button type="button" id="fx-all" aria-pressed="true">Extended (all 55)</button>
+            <button type="button" id="fx-core" aria-pressed="false">Core only (23)</button>
+            <button type="button" id="fx-test" aria-pressed="false">Test yourself</button>
+            <button type="button" id="fx-print">Print or save as PDF</button>
+        </div>
+        <p class="fx-key"><span class="s-tag">Supplement</span> means Extended candidates only (Papers 2 and 4). Everything else is for everyone.</p>
+        <nav class="toc" aria-label="On this page"><a href="#motion">1 Motion, forces and energy</a><a href="#thermal">2 Thermal physics</a><a href="#waves">3 Waves</a><a href="#electricity">4 Electricity and magnetism</a><a href="#nuclear">5 Nuclear physics</a><a href="#space">6 Space physics</a><a href="#units">Units</a><a href="#rearranging">Rearranging</a><a href="#practice">Practice</a></nav>
+
+        <section class="fx-topic">
+        <h2 id="motion">1. Motion, forces and energy</h2>
+        <div class="fx">
+            <div class="fx-main"><h3>Speed</h3><div class="fx-f"><span>v = s ÷ t</span></div></div>
+            <div class="fx-info"><p class="fx-sym">v speed (m/s) · s distance (m) · t time (s)</p><p class="fx-re"><b>Rearranged</b> <span>s = vt</span><span>t = s ÷ v</span></p><p class="fx-note">For constant speed. For a whole journey use average speed. <a class="fx-link" href="../igcse-physics-notes/#motion" aria-label="Notes on speed">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Average speed</h3><div class="fx-f"><span>average speed = total distance ÷ total time</span></div></div>
+            <div class="fx-info"><p class="fx-sym">m/s, m, s (or km/h, km, h)</p><p class="fx-note">Include any time spent stopped. Do not average the separate speeds. <a class="fx-link" href="../igcse-physics-notes/#motion" aria-label="Notes on average speed">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Motion graphs</h3><div class="fx-f"><span>speed = gradient of a distance–time graph</span><span>distance = area under a speed–time graph</span></div></div>
+            <div class="fx-info"><p class="fx-sym">Read the units from the axes</p><p class="fx-note">Check which graph you have been given before you start. <a class="fx-link" href="../igcse-physics-notes/#motion" aria-label="Notes on motion graphs">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Acceleration <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>a = Δv ÷ Δt</span></div></div>
+            <div class="fx-info"><p class="fx-sym">a acceleration (m/s<sup>2</sup>) · Δv change in velocity (m/s) · Δt time taken (s)</p><p class="fx-re"><b>Rearranged</b> <span>Δv = aΔt</span><span>Δt = Δv ÷ a</span></p><p class="fx-note">Δv = final − initial. A negative answer is a deceleration. It is also the gradient of a speed–time graph. <a class="fx-link" href="../igcse-physics-notes/#motion" aria-label="Notes on acceleration">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Weight</h3><div class="fx-f"><span>W = mg</span></div></div>
+            <div class="fx-info"><p class="fx-sym">W weight (N) · m mass (kg) · g gravitational field strength (N/kg)</p><p class="fx-re"><b>Rearranged</b> <span>m = W ÷ g</span><span>g = W ÷ m</span></p><p class="fx-note">On Earth g = 9.8 N/kg. Mass must be in kg, not g. <a class="fx-link" href="../igcse-physics-notes/#mass-weight" aria-label="Notes on weight">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Density</h3><div class="fx-f"><span>ρ = m ÷ V</span></div></div>
+            <div class="fx-info"><p class="fx-sym">ρ density (kg/m<sup>3</sup> or g/cm<sup>3</sup>) · m mass (kg or g) · V volume (m<sup>3</sup> or cm<sup>3</sup>)</p><p class="fx-re"><b>Rearranged</b> <span>m = ρV</span><span>V = m ÷ ρ</span></p><p class="fx-note">Keep to one set: kg with m<sup>3</sup>, or g with cm<sup>3</sup>. <a class="fx-link" href="../igcse-physics-notes/#density" aria-label="Notes on density">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Spring constant <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>k = F ÷ x</span></div></div>
+            <div class="fx-info"><p class="fx-sym">k spring constant (N/m) · F force (N) · x extension (m)</p><p class="fx-re"><b>Rearranged</b> <span>F = kx</span><span>x = F ÷ k</span></p><p class="fx-note">x is the extension, not the length of the spring. Works only up to the limit of proportionality. <a class="fx-link" href="../igcse-physics-notes/#forces" aria-label="Notes on spring constant">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Resultant force <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>F = ma</span></div></div>
+            <div class="fx-info"><p class="fx-sym">F resultant force (N) · m mass (kg) · a acceleration (m/s<sup>2</sup>)</p><p class="fx-re"><b>Rearranged</b> <span>m = F ÷ a</span><span>a = F ÷ m</span></p><p class="fx-note">F is the resultant: subtract friction and drag first. <a class="fx-link" href="../igcse-physics-notes/#forces" aria-label="Notes on resultant force">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Resultant at right angles <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>R = √(F<sub>1</sub><sup>2</sup> + F<sub>2</sub><sup>2</sup>)</span></div></div>
+            <div class="fx-info"><p class="fx-sym">R resultant (N) · F<sub>1</sub>, F<sub>2</sub> two forces at 90° (N)</p><p class="fx-re"><b>Rearranged</b> <span>tan θ = F<sub>2</sub> ÷ F<sub>1</sub></span></p><p class="fx-note">Also works for two velocities. Give a direction as well as a size. You can use a scale drawing instead. <a class="fx-link" href="../igcse-physics-notes/#physical-quantities" aria-label="Notes on resultant at right angles">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Moment</h3><div class="fx-f"><span>moment = force × perpendicular distance from the pivot</span></div></div>
+            <div class="fx-info"><p class="fx-sym">moment (N m) · force (N) · distance (m)</p><p class="fx-re"><b>Rearranged</b> <span>force = moment ÷ distance</span><span>distance = moment ÷ force</span></p><p class="fx-note">If the distance is in cm, the moment is in N cm. <a class="fx-link" href="../igcse-physics-notes/#turning-effect" aria-label="Notes on moment">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Principle of moments</h3><div class="fx-f"><span>total clockwise moment = total anticlockwise moment</span></div></div>
+            <div class="fx-info"><p class="fx-sym">All about the same pivot, in the same unit</p><p class="fx-note">True when the object is in equilibrium. Measure distances from the pivot, not from the end of the ruler. <a class="fx-link" href="../igcse-physics-notes/#turning-effect" aria-label="Notes on principle of moments">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Momentum <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>p = mv</span></div></div>
+            <div class="fx-info"><p class="fx-sym">p momentum (kg m/s) · m mass (kg) · v velocity (m/s)</p><p class="fx-re"><b>Rearranged</b> <span>m = p ÷ v</span><span>v = p ÷ m</span></p><p class="fx-note">Momentum has a direction: choose one way as positive. <a class="fx-link" href="../igcse-physics-notes/#momentum" aria-label="Notes on momentum">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Impulse <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>impulse = FΔt = Δ(mv)</span></div></div>
+            <div class="fx-info"><p class="fx-sym">impulse (N s) · F force (N) · Δt time (s) · Δ(mv) change in momentum (kg m/s)</p><p class="fx-note">For a fixed change in momentum, a longer time means a smaller force (airbags, crumple zones). <a class="fx-link" href="../igcse-physics-notes/#momentum" aria-label="Notes on impulse">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Force and momentum <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>F = Δp ÷ Δt</span></div></div>
+            <div class="fx-info"><p class="fx-sym">F resultant force (N) · Δp change in momentum (kg m/s) · Δt time (s)</p><p class="fx-re"><b>Rearranged</b> <span>Δp = FΔt</span><span>Δt = Δp ÷ F</span></p><p class="fx-note">If an object bounces back, its velocity changes sign, so Δp is bigger than you expect. <a class="fx-link" href="../igcse-physics-notes/#momentum" aria-label="Notes on force and momentum">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Conservation of momentum <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>total momentum before = total momentum after</span></div></div>
+            <div class="fx-info"><p class="fx-sym">kg m/s on both sides</p><p class="fx-note">For a collision or explosion with no external force. If objects stick together, add their masses. <a class="fx-link" href="../igcse-physics-notes/#momentum" aria-label="Notes on conservation of momentum">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Kinetic energy <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>E<sub>k</sub> = ½mv<sup>2</sup></span></div></div>
+            <div class="fx-info"><p class="fx-sym">E<sub>k</sub> kinetic energy (J) · m mass (kg) · v speed (m/s)</p><p class="fx-re"><b>Rearranged</b> <span>v = √(2E<sub>k</sub> ÷ m)</span><span>m = 2E<sub>k</sub> ÷ v<sup>2</sup></span></p><p class="fx-note">Square only the speed, not ½mv. <a class="fx-link" href="../igcse-physics-notes/#energy-work-power" aria-label="Notes on kinetic energy">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Gravitational potential energy <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>ΔE<sub>p</sub> = mgΔh</span></div></div>
+            <div class="fx-info"><p class="fx-sym">ΔE<sub>p</sub> change in energy (J) · m mass (kg) · g (N/kg) · Δh change in height (m)</p><p class="fx-re"><b>Rearranged</b> <span>Δh = ΔE<sub>p</sub> ÷ (mg)</span><span>m = ΔE<sub>p</sub> ÷ (gΔh)</span></p><p class="fx-note">Use the vertical height, not the distance along a slope. <a class="fx-link" href="../igcse-physics-notes/#energy-work-power" aria-label="Notes on gravitational potential energy">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Work done</h3><div class="fx-f"><span>W = Fd = ΔE</span></div></div>
+            <div class="fx-info"><p class="fx-sym">W work done (J) · F force (N) · d distance in the direction of the force (m) · ΔE energy transferred (J)</p><p class="fx-re"><b>Rearranged</b> <span>F = W ÷ d</span><span>d = W ÷ F</span></p><p class="fx-note">Here W means work, not weight. No movement means no work done. <a class="fx-link" href="../igcse-physics-notes/#energy-work-power" aria-label="Notes on work done">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Power</h3><div class="fx-f"><span>P = W ÷ t</span><span>P = ΔE ÷ t</span></div></div>
+            <div class="fx-info"><p class="fx-sym">P power (W) · W work done (J) · ΔE energy transferred (J) · t time (s)</p><p class="fx-re"><b>Rearranged</b> <span>ΔE = Pt</span><span>t = ΔE ÷ P</span></p><p class="fx-note">1 W = 1 J/s. Change kW to W and minutes to seconds. <a class="fx-link" href="../igcse-physics-notes/#energy-work-power" aria-label="Notes on power">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Efficiency <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>efficiency = useful energy output ÷ total energy input (× 100%)</span><span>efficiency = useful power output ÷ total power input (× 100%)</span></div></div>
+            <div class="fx-info"><p class="fx-sym">No unit, or a percentage</p><p class="fx-re"><b>Rearranged</b> <span>useful output = efficiency × total input</span></p><p class="fx-note">Never more than 100%. If yours is, you have divided the wrong way round. <a class="fx-link" href="../igcse-physics-notes/#energy-work-power" aria-label="Notes on efficiency">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Pressure</h3><div class="fx-f"><span>p = F ÷ A</span></div></div>
+            <div class="fx-info"><p class="fx-sym">p pressure (Pa) · F force (N) · A area (m<sup>2</sup>)</p><p class="fx-re"><b>Rearranged</b> <span>F = pA</span><span>A = F ÷ p</span></p><p class="fx-note">1 Pa = 1 N/m<sup>2</sup>. The force must be at right angles to the area. <a class="fx-link" href="../igcse-physics-notes/#pressure" aria-label="Notes on pressure">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Pressure in a liquid <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>Δp = ρgΔh</span></div></div>
+            <div class="fx-info"><p class="fx-sym">Δp change in pressure (Pa) · ρ density (kg/m<sup>3</sup>) · g (N/kg) · Δh change in depth (m)</p><p class="fx-re"><b>Rearranged</b> <span>Δh = Δp ÷ (ρg)</span><span>ρ = Δp ÷ (gΔh)</span></p><p class="fx-note">This is the pressure from the liquid only. Add atmospheric pressure if asked for the total. <a class="fx-link" href="../igcse-physics-notes/#pressure" aria-label="Notes on pressure in a liquid">Notes&nbsp;→</a></p></div>
+        </div>
+        </section>
+
+        <section class="fx-topic">
+        <h2 id="thermal">2. Thermal physics</h2>
+        <div class="fx">
+            <div class="fx-main"><h3>Kelvin temperature</h3><div class="fx-f"><span>T = θ + 273</span></div></div>
+            <div class="fx-info"><p class="fx-sym">T temperature (K) · θ temperature (°C)</p><p class="fx-re"><b>Rearranged</b> <span>θ = T − 273</span></p><p class="fx-note">A temperature change is the same size in °C and in K, so do not add 273 to a change. <a class="fx-link" href="../igcse-physics-notes/#particle-model" aria-label="Notes on kelvin temperature">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Pressure and volume of a gas <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>p<sub>1</sub>V<sub>1</sub> = p<sub>2</sub>V<sub>2</sub></span></div></div>
+            <div class="fx-info"><p class="fx-sym">p pressure (Pa) · V volume (m<sup>3</sup> or cm<sup>3</sup>)</p><p class="fx-re"><b>Rearranged</b> <span>p<sub>2</sub> = p<sub>1</sub>V<sub>1</sub> ÷ V<sub>2</sub></span><span>V<sub>2</sub> = p<sub>1</sub>V<sub>1</sub> ÷ p<sub>2</sub></span></p><p class="fx-note">For a fixed mass of gas at constant temperature. Any units work if both sides match. <a class="fx-link" href="../igcse-physics-notes/#particle-model" aria-label="Notes on pressure and volume of a gas">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Specific heat capacity <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>c = ΔE ÷ (mΔθ)</span></div></div>
+            <div class="fx-info"><p class="fx-sym">c (J/(kg °C)) · ΔE energy supplied (J) · m mass (kg) · Δθ temperature change (°C)</p><p class="fx-re"><b>Rearranged</b> <span>ΔE = mcΔθ</span><span>Δθ = ΔE ÷ (mc)</span></p><p class="fx-note">Read the unit of c: if it is J/(g °C), use grams. <a class="fx-link" href="../igcse-physics-notes/#thermal-properties" aria-label="Notes on specific heat capacity">Notes&nbsp;→</a></p></div>
+        </div>
+        </section>
+
+        <section class="fx-topic">
+        <h2 id="waves">3. Waves</h2>
+        <div class="fx">
+            <div class="fx-main"><h3>Wave speed</h3><div class="fx-f"><span>v = fλ</span></div></div>
+            <div class="fx-info"><p class="fx-sym">v wave speed (m/s) · f frequency (Hz) · λ wavelength (m)</p><p class="fx-re"><b>Rearranged</b> <span>f = v ÷ λ</span><span>λ = v ÷ f</span></p><p class="fx-note">Works for every wave: water, sound and light. Change kHz, MHz and cm first. <a class="fx-link" href="../igcse-physics-notes/#wave-properties" aria-label="Notes on wave speed">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Law of reflection</h3><div class="fx-f"><span>i = r</span></div></div>
+            <div class="fx-info"><p class="fx-sym">i angle of incidence · r angle of reflection (degrees)</p><p class="fx-note">Measure both angles from the normal, not from the mirror. <a class="fx-link" href="../igcse-physics-notes/#light-reflection-refraction" aria-label="Notes on law of reflection">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Refractive index (speeds) <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>n = speed of light in air ÷ speed of light in the material</span></div></div>
+            <div class="fx-info"><p class="fx-sym">No unit</p><p class="fx-re"><b>Rearranged</b> <span>speed in material = speed in air ÷ n</span></p><p class="fx-note">Light is slower in glass and water, so n is more than 1. <a class="fx-link" href="../igcse-physics-notes/#light-reflection-refraction" aria-label="Notes on refractive index (speeds)">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Refractive index (angles) <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>n = sin i ÷ sin r</span></div></div>
+            <div class="fx-info"><p class="fx-sym">i angle in air · r angle in the material (degrees, from the normal)</p><p class="fx-re"><b>Rearranged</b> <span>sin r = sin i ÷ n</span><span>sin i = n sin r</span></p><p class="fx-note">For light going from air into the material. Calculator in degree mode. <a class="fx-link" href="../igcse-physics-notes/#light-reflection-refraction" aria-label="Notes on refractive index (angles)">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Critical angle <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>n = 1 ÷ sin c</span></div></div>
+            <div class="fx-info"><p class="fx-sym">c critical angle (degrees)</p><p class="fx-re"><b>Rearranged</b> <span>sin c = 1 ÷ n</span></p><p class="fx-note">Total internal reflection needs an angle inside the material greater than c. <a class="fx-link" href="../igcse-physics-notes/#light-reflection-refraction" aria-label="Notes on critical angle">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Speed of sound</h3><div class="fx-f"><span>speed = distance ÷ time</span></div></div>
+            <div class="fx-info"><p class="fx-sym">m/s, m, s</p><p class="fx-re"><b>Rearranged</b> <span>distance = speed × time</span><span>time = distance ÷ speed</span></p><p class="fx-note">For an echo, the sound travels there and back, so the distance is doubled. <a class="fx-link" href="../igcse-physics-notes/#sound" aria-label="Notes on speed of sound">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Ultrasound and sonar <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>depth = speed × echo time ÷ 2</span></div></div>
+            <div class="fx-info"><p class="fx-sym">depth (m) · speed (m/s) · time (s)</p><p class="fx-re"><b>Rearranged</b> <span>echo time = 2 × depth ÷ speed</span></p><p class="fx-note">Divide by 2 because the pulse goes down and back. <a class="fx-link" href="../igcse-physics-notes/#sound" aria-label="Notes on ultrasound and sonar">Notes&nbsp;→</a></p></div>
+        </div>
+        </section>
+
+        <section class="fx-topic">
+        <h2 id="electricity">4. Electricity and magnetism</h2>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Current and charge <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>I = Q ÷ t</span></div></div>
+            <div class="fx-info"><p class="fx-sym">I current (A) · Q charge (C) · t time (s)</p><p class="fx-re"><b>Rearranged</b> <span>Q = It</span><span>t = Q ÷ I</span></p><p class="fx-note">Time in seconds. <a class="fx-link" href="../igcse-physics-notes/#current-voltage-resistance" aria-label="Notes on current and charge">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>E.m.f. <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>E = W ÷ Q</span></div></div>
+            <div class="fx-info"><p class="fx-sym">E e.m.f. (V) · W work done by the source (J) · Q charge (C)</p><p class="fx-re"><b>Rearranged</b> <span>W = EQ</span><span>Q = W ÷ E</span></p><p class="fx-note">For moving charge around the complete circuit. <a class="fx-link" href="../igcse-physics-notes/#current-voltage-resistance" aria-label="Notes on e.m.f.">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Potential difference <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>V = W ÷ Q</span></div></div>
+            <div class="fx-info"><p class="fx-sym">V p.d. (V) · W work done (J) · Q charge (C)</p><p class="fx-re"><b>Rearranged</b> <span>W = VQ</span><span>Q = W ÷ V</span></p><p class="fx-note">For charge passing through one component. <a class="fx-link" href="../igcse-physics-notes/#current-voltage-resistance" aria-label="Notes on potential difference">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Resistance</h3><div class="fx-f"><span>R = V ÷ I</span></div></div>
+            <div class="fx-info"><p class="fx-sym">R resistance (Ω) · V p.d. (V) · I current (A)</p><p class="fx-re"><b>Rearranged</b> <span>V = IR</span><span>I = V ÷ R</span></p><p class="fx-note">Use the p.d. across that component and the current through it. <a class="fx-link" href="../igcse-physics-notes/#current-voltage-resistance" aria-label="Notes on resistance">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Resistance of a wire <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>R ∝ L</span><span>R ∝ 1 ÷ A</span></div></div>
+            <div class="fx-info"><p class="fx-sym">L length · A cross-sectional area</p><p class="fx-note">Double the length, double R. Double the area, halve R. Double the diameter gives 4 times the area, so a quarter of R. <a class="fx-link" href="../igcse-physics-notes/#current-voltage-resistance" aria-label="Notes on resistance of a wire">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Electrical power</h3><div class="fx-f"><span>P = IV</span></div></div>
+            <div class="fx-info"><p class="fx-sym">P power (W) · I current (A) · V p.d. (V)</p><p class="fx-re"><b>Rearranged</b> <span>I = P ÷ V</span><span>V = P ÷ I</span></p><p class="fx-note">Use it to choose a fuse: find the normal current, then pick the next rating above it. <a class="fx-link" href="../igcse-physics-notes/#electrical-energy" aria-label="Notes on electrical power">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Electrical energy</h3><div class="fx-f"><span>E = IVt</span></div></div>
+            <div class="fx-info"><p class="fx-sym">E energy (J) · I current (A) · V p.d. (V) · t time (s)</p><p class="fx-re"><b>Rearranged</b> <span>t = E ÷ (IV)</span><span>I = E ÷ (Vt)</span></p><p class="fx-note">Here E means energy, not e.m.f. <a class="fx-link" href="../igcse-physics-notes/#electrical-energy" aria-label="Notes on electrical energy">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Cost of electricity</h3><div class="fx-f"><span>energy (kW h) = power (kW) × time (h)</span><span>cost = number of kW h × price of 1 kW h</span></div></div>
+            <div class="fx-info"><p class="fx-sym">kW, hours, kW h</p><p class="fx-note">The one place you do not use W and s. 1 kW h = 3.6 × 10<sup>6</sup> J. <a class="fx-link" href="../igcse-physics-notes/#electrical-energy" aria-label="Notes on cost of electricity">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Resistors in series</h3><div class="fx-f"><span>R = R<sub>1</sub> + R<sub>2</sub> + …</span></div></div>
+            <div class="fx-info"><p class="fx-sym">All in Ω</p><p class="fx-note">The same current flows through each one. <a class="fx-link" href="../igcse-physics-notes/#circuits" aria-label="Notes on resistors in series">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Two resistors in parallel <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>1 ÷ R = 1 ÷ R<sub>1</sub> + 1 ÷ R<sub>2</sub></span></div></div>
+            <div class="fx-info"><p class="fx-sym">All in Ω</p><p class="fx-re"><b>Rearranged</b> <span>R = R<sub>1</sub>R<sub>2</sub> ÷ (R<sub>1</sub> + R<sub>2</sub>)</span></p><p class="fx-note">Remember the last step: turn 1 ÷ R upside down. The answer is smaller than either resistor. <a class="fx-link" href="../igcse-physics-notes/#circuits" aria-label="Notes on two resistors in parallel">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>P.d. and current in circuits <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>series: V = V<sub>1</sub> + V<sub>2</sub> + …</span><span>junction: total current in = total current out</span></div></div>
+            <div class="fx-info"><p class="fx-sym">V in volts, I in amps</p><p class="fx-note">In parallel, every branch has the same p.d. <a class="fx-link" href="../igcse-physics-notes/#circuits" aria-label="Notes on p.d. and current in circuits">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Potential divider <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>R<sub>1</sub> ÷ R<sub>2</sub> = V<sub>1</sub> ÷ V<sub>2</sub></span></div></div>
+            <div class="fx-info"><p class="fx-sym">R in Ω · V in volts</p><p class="fx-re"><b>Rearranged</b> <span>V<sub>1</sub> = V<sub>2</sub>R<sub>1</sub> ÷ R<sub>2</sub></span></p><p class="fx-note">The bigger resistance takes the bigger share of the p.d. <a class="fx-link" href="../igcse-physics-notes/#circuit-components" aria-label="Notes on potential divider">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Transformer</h3><div class="fx-f"><span>V<sub>p</sub> ÷ V<sub>s</sub> = N<sub>p</sub> ÷ N<sub>s</sub></span></div></div>
+            <div class="fx-info"><p class="fx-sym">V voltage (V) · N number of turns · p primary · s secondary</p><p class="fx-re"><b>Rearranged</b> <span>V<sub>s</sub> = V<sub>p</sub>N<sub>s</sub> ÷ N<sub>p</sub></span><span>N<sub>s</sub> = N<sub>p</sub>V<sub>s</sub> ÷ V<sub>p</sub></span></p><p class="fx-note">Step-up means more turns on the secondary. Works with a.c. only. <a class="fx-link" href="../igcse-physics-notes/#transformer" aria-label="Notes on transformer">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Ideal transformer <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>I<sub>p</sub>V<sub>p</sub> = I<sub>s</sub>V<sub>s</sub></span></div></div>
+            <div class="fx-info"><p class="fx-sym">I current (A) · V voltage (V)</p><p class="fx-re"><b>Rearranged</b> <span>I<sub>s</sub> = I<sub>p</sub>V<sub>p</sub> ÷ V<sub>s</sub></span><span>I<sub>p</sub> = I<sub>s</sub>V<sub>s</sub> ÷ V<sub>p</sub></span></p><p class="fx-note">Only if it is 100% efficient. Voltage up means current down. <a class="fx-link" href="../igcse-physics-notes/#transformer" aria-label="Notes on ideal transformer">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Power lost in cables <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>P = I<sup>2</sup>R</span></div></div>
+            <div class="fx-info"><p class="fx-sym">P power lost (W) · I current in the cable (A) · R resistance of the cable (Ω)</p><p class="fx-re"><b>Rearranged</b> <span>R = P ÷ I<sup>2</sup></span><span>I = √(P ÷ R)</span></p><p class="fx-note">Half the current gives a quarter of the loss: the reason for high-voltage transmission. <a class="fx-link" href="../igcse-physics-notes/#transformer" aria-label="Notes on power lost in cables">Notes&nbsp;→</a></p></div>
+        </div>
+        </section>
+
+        <section class="fx-topic">
+        <h2 id="nuclear">5. Nuclear physics</h2>
+        <div class="fx">
+            <div class="fx-main"><h3>Neutrons in a nucleus</h3><div class="fx-f"><span>number of neutrons = A − Z</span></div></div>
+            <div class="fx-info"><p class="fx-sym">A nucleon number · Z proton number</p><p class="fx-note">A is the top number in nuclide notation, Z is the bottom one. <a class="fx-link" href="../igcse-physics-notes/#nuclear-atom" aria-label="Notes on neutrons in a nucleus">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Background correction <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>corrected count rate = measured count rate − background count rate</span></div></div>
+            <div class="fx-info"><p class="fx-sym">counts/s or counts/min</p><p class="fx-note">Do this before you halve anything. <a class="fx-link" href="../igcse-physics-notes/#radioactivity" aria-label="Notes on background correction">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx">
+            <div class="fx-main"><h3>Half-life</h3><div class="fx-f"><span>number of half-lives = time ÷ half-life</span><span>fraction left = (½)<sup>number of half-lives</sup></span></div></div>
+            <div class="fx-info"><p class="fx-sym">Same time unit for both</p><p class="fx-note">After 1, 2, 3 half-lives: ½, ¼, ⅛ left. It never halves to zero. <a class="fx-link" href="../igcse-physics-notes/#radioactivity" aria-label="Notes on half-life">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Decay equations <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>alpha: A − 4, Z − 2</span><span>beta: A unchanged, Z + 1</span><span>gamma: no change</span></div></div>
+            <div class="fx-info"><p class="fx-sym">A nucleon number · Z proton number</p><p class="fx-note">Check that the top numbers balance and the bottom numbers balance. <a class="fx-link" href="../igcse-physics-notes/#radioactivity" aria-label="Notes on decay equations">Notes&nbsp;→</a></p></div>
+        </div>
+        </section>
+
+        <section class="fx-topic">
+        <h2 id="space">6. Space physics</h2>
+        <div class="fx">
+            <div class="fx-main"><h3>Light travel time</h3><div class="fx-f"><span>time = distance ÷ speed of light</span></div></div>
+            <div class="fx-info"><p class="fx-sym">time (s) · distance (m) · speed 3.0 × 10<sup>8</sup> m/s</p><p class="fx-re"><b>Rearranged</b> <span>distance = speed of light × time</span></p><p class="fx-note">Change km to m first. <a class="fx-link" href="../igcse-physics-notes/#solar-system" aria-label="Notes on light travel time">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Orbital speed <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>v = 2πr ÷ T</span></div></div>
+            <div class="fx-info"><p class="fx-sym">v average orbital speed (m/s) · r average orbit radius (m) · T orbital period (s)</p><p class="fx-re"><b>Rearranged</b> <span>T = 2πr ÷ v</span><span>r = vT ÷ 2π</span></p><p class="fx-note">r is measured from the centre of the object being orbited. Change days to seconds: × 24 × 3600. <a class="fx-link" href="../igcse-physics-notes/#solar-system" aria-label="Notes on orbital speed">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Hubble constant <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>H<sub>0</sub> = v ÷ d</span></div></div>
+            <div class="fx-info"><p class="fx-sym">H<sub>0</sub> (per second) · v speed the galaxy is moving away (m/s) · d distance to it (m)</p><p class="fx-re"><b>Rearranged</b> <span>d = v ÷ H<sub>0</sub></span><span>v = H<sub>0</sub>d</span></p><p class="fx-note">H<sub>0</sub> is about 2.2 × 10<sup>−18</sup> per second. <a class="fx-link" href="../igcse-physics-notes/#stars-universe" aria-label="Notes on hubble constant">Notes&nbsp;→</a></p></div>
+        </div>
+        <div class="fx fx-s">
+            <div class="fx-main"><h3>Age of the Universe <span class="s-tag">Supplement</span></h3><div class="fx-f"><span>age ≈ d ÷ v = 1 ÷ H<sub>0</sub></span></div></div>
+            <div class="fx-info"><p class="fx-sym">age in seconds</p><p class="fx-note">Divide by 3.15 × 10<sup>7</sup> to change seconds into years. <a class="fx-link" href="../igcse-physics-notes/#stars-universe" aria-label="Notes on age of the universe">Notes&nbsp;→</a></p></div>
+        </div>
+        </section>
+
+        <section class="fx-topic">
+        <h2 id="units">Units and numbers to know</h2>
+        <p>Most lost marks in calculations come from units, not from the formula. Convert <em>before</em> you substitute.</p>
+        <div class="two">
+            <table><thead><tr><th>To change</th><th>Do this</th></tr></thead><tbody><tr><td>km → m</td><td>× 1000</td></tr><tr><td>cm → m</td><td>÷ 100</td></tr><tr><td>mm → m</td><td>÷ 1000</td></tr><tr><td>g → kg</td><td>÷ 1000</td></tr><tr><td>minutes → s</td><td>× 60</td></tr><tr><td>hours → s</td><td>× 3600</td></tr><tr><td>cm<sup>2</sup> → m<sup>2</sup></td><td>÷ 10 000</td></tr><tr><td>cm<sup>3</sup> → m<sup>3</sup></td><td>÷ 1 000 000</td></tr><tr><td>g/cm<sup>3</sup> → kg/m<sup>3</sup></td><td>× 1000</td></tr><tr><td>km/h → m/s</td><td>÷ 3.6</td></tr><tr><td>kW → W, kJ → J</td><td>× 1000</td></tr><tr><td>mA → A</td><td>÷ 1000</td></tr><tr><td>MHz → Hz</td><td>× 1 000 000</td></tr><tr><td>kW h → J</td><td>× 3 600 000</td></tr></tbody></table>
+            <table><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>g on Earth</td><td>9.8 N/kg (also 9.8 m/s<sup>2</sup>)</td></tr><tr><td>Absolute zero</td><td>−273 °C = 0 K</td></tr><tr><td>Water</td><td>melts at 0 °C, boils at 100 °C</td></tr><tr><td>Speed of sound in air</td><td>about 330–350 m/s</td></tr><tr><td>Human hearing</td><td>20 Hz to 20 000 Hz</td></tr><tr class=fx-s><td>Speed of light in a vacuum <span class="s-tag">Supplement</span></td><td>3.0 × 10<sup>8</sup> m/s</td></tr><tr class=fx-s><td>1 light-year <span class="s-tag">Supplement</span></td><td>9.5 × 10<sup>15</sup> m</td></tr><tr class=fx-s><td>Hubble constant <span class="s-tag">Supplement</span></td><td>2.2 × 10<sup>−18</sup> per second</td></tr></tbody></table>
+        </div>
+        </section>
+
+        <section class="no-print">
+        <h2 id="rearranging">How to rearrange any formula</h2>
+        <p>One rule covers everything: <strong>do the same thing to both sides</strong> until the letter you want is on its own.</p>
+        <div class="worked-example">
+            <h3>Want something on the top?</h3>
+            <p>Find F from p = F ÷ A. F is divided by A, so multiply both sides by A: <strong>pA = F</strong>.</p>
+            <h3>Want something on the bottom?</h3>
+            <p>Find t from v = s ÷ t. Multiply both sides by t: vt = s. Then divide both sides by v: <strong>t = s ÷ v</strong>.</p>
+            <h3 class="fx-s">Want something that is squared? <span class="s-tag">Supplement</span></h3>
+            <p class="fx-s">Find v from E<sub>k</sub> = ½mv<sup>2</sup>. Multiply by 2: 2E<sub>k</sub> = mv<sup>2</sup>. Divide by m: 2E<sub>k</sub> ÷ m = v<sup>2</sup>. Square root last: <strong>v = √(2E<sub>k</sub> ÷ m)</strong>.</p>
+        </div>
+        <p>Still unsure? Put the numbers into the original formula first, then solve it like a maths equation. It is just as valid.</p>
+
+        <h2 id="practice">Practice: which formula?</h2>
+        <p>Choose the formula yourself before you open the working. These are original questions, not past-paper ones.</p>
+        <ol class="qs">
+            <li><p>A cyclist travels 1.8 km in 5.0 minutes. Calculate the average speed in m/s.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Average speed</p><p>1.8 km = 1800 m and 5.0 min = 300 s</p><p>speed = 1800 ÷ 300 = <b>6.0 m/s</b></p></details></li>
+            <li><p>A stone has a mass of 250 g and a volume of 100 cm<sup>3</sup>. Calculate its density in g/cm<sup>3</sup>.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Density: ρ = m ÷ V</p><p>ρ = 250 ÷ 100 = <b>2.5 g/cm<sup>3</sup></b></p></details></li>
+            <li><p>Calculate the weight of a 65 kg student on Earth.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Weight: W = mg</p><p>W = 65 × 9.8 = 637 N = <b>640 N</b> (2 significant figures)</p></details></li>
+            <li><p>A kettle is rated 2300 W, 230 V. Calculate the current in it.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Electrical power: P = IV, so I = P ÷ V</p><p>I = 2300 ÷ 230 = <b>10 A</b></p></details></li>
+            <li><p>A sound wave has a speed of 340 m/s and a wavelength of 0.85 m. Calculate its frequency.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Wave speed: v = fλ, so f = v ÷ λ</p><p>f = 340 ÷ 0.85 = <b>400 Hz</b></p></details></li>
+            <li><p>A 1.5 kW heater is used for 30 minutes on each of 4 days. Electricity costs $0.40 per kW h. Calculate the total cost.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Cost of electricity</p><p>time = 4 × 0.5 h = 2.0 h</p><p>energy = 1.5 × 2.0 = 3.0 kW h</p><p>cost = 3.0 × 0.40 = <b>$1.20</b></p></details></li>
+            <li><p>A transformer changes 230 V to 11.5 V. The primary coil has 1200 turns. Calculate the number of turns on the secondary coil.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Transformer: N<sub>s</sub> = N<sub>p</sub>V<sub>s</sub> ÷ V<sub>p</sub></p><p>N<sub>s</sub> = 1200 × 11.5 ÷ 230 = <b>60 turns</b></p></details></li>
+            <li><p>The count rate from a source falls from 800 counts/s to 100 counts/s in 24 hours. These values are already corrected for background. Calculate the half-life.</p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Half-life</p><p>800 → 400 → 200 → 100 is 3 half-lives</p><p>half-life = 24 ÷ 3 = <b>8.0 hours</b></p></details></li>
+            <li class="fx-s"><p>A 900 kg car speeds up from 10 m/s to 25 m/s in 6.0 s. Calculate the resultant force on it. <span class="s-tag">Supplement</span></p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Two steps: a = Δv ÷ Δt, then F = ma</p><p>a = (25 − 10) ÷ 6.0 = 2.5 m/s<sup>2</sup></p><p>F = 900 × 2.5 = 2250 N = <b>2300 N</b> (2 significant figures)</p></details></li>
+            <li class="fx-s"><p>A ball is dropped from rest at a height of 5.0 m. Ignoring air resistance, calculate its speed just before it lands. <span class="s-tag">Supplement</span></p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Energy: loss of ΔE<sub>p</sub> = gain in E<sub>k</sub></p><p>mgΔh = ½mv<sup>2</sup>, and m cancels</p><p>v = √(2gΔh) = √(2 × 9.8 × 5.0) = √98 = <b>9.9 m/s</b></p></details></li>
+            <li class="fx-s"><p>A 2.0 kW heater warms 0.50 kg of water from 20 °C to 80 °C. The specific heat capacity of water is 4200 J/(kg °C). Calculate the shortest time this could take. <span class="s-tag">Supplement</span></p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Two steps: ΔE = mcΔθ, then t = ΔE ÷ P</p><p>ΔE = 0.50 × 4200 × 60 = 126 000 J</p><p>t = 126 000 ÷ 2000 = <b>63 s</b></p><p>This is the shortest time because it assumes no energy is lost to the surroundings.</p></details></li>
+            <li class="fx-s"><p>A 6.0 Ω and a 3.0 Ω resistor are connected in parallel to a 12 V battery. Calculate the current from the battery. <span class="s-tag">Supplement</span></p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Two steps: parallel resistance, then I = V ÷ R</p><p>1 ÷ R = 1 ÷ 6.0 + 1 ÷ 3.0 = 0.50, so R = 2.0 Ω</p><p>I = 12 ÷ 2.0 = <b>6.0 A</b></p></details></li>
+            <li class="fx-s"><p>Glass has a refractive index of 1.5. Calculate its critical angle. <span class="s-tag">Supplement</span></p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Critical angle: sin c = 1 ÷ n</p><p>sin c = 1 ÷ 1.5 = 0.667</p><p>c = <b>42°</b></p></details></li>
+            <li class="fx-s"><p>A galaxy is moving away at 4.4 × 10<sup>6</sup> m/s. Use H<sub>0</sub> = 2.2 × 10<sup>−18</sup> per second to estimate its distance. <span class="s-tag">Supplement</span></p>
+                <details><summary>Show the formula and working</summary><p class="q-how">Hubble constant: d = v ÷ H<sub>0</sub></p><p>d = (4.4 × 10<sup>6</sup>) ÷ (2.2 × 10<sup>−18</sup>) = <b>2.0 × 10<sup>24</sup> m</b></p></details></li>
+        </ol>
+        <div class="tip-box"><strong>Set it out like this every time</strong>Formula, then numbers, then answer with its unit. If your arithmetic slips, the first two lines can still earn marks.</div>
+        </section>
+
+        <div class="related">
+            <h2>Keep going</h2>
+            <div class="related-grid">
+                <a class="related-card" href="../igcse-physics-notes/">
+                    <span class="tag">Physics</span>
+                    <h3>IGCSE Physics Notes</h3>
+                </a>
+                <a class="related-card" href="../igcse-physics-past-papers/">
+                    <span class="tag">Physics</span>
+                    <h3>Physics past papers by topic</h3>
+                </a>
+                <a class="related-card" href="../igcse-physics-paper-6/">
+                    <span class="tag">Physics</span>
+                    <h3>Physics Paper 6 practice</h3>
+                </a>
+            </div>
         </div>
     </article>
 
@@ -300,13 +771,36 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
         "@context": "https://schema.org",
         "@type": "LearningResource",
         "name": "IGCSE Physics Formula Sheet",
-        "description": "All the key formulas you need for IGCSE Physics, with units and explanations for each one.",
+        "description": "Every Cambridge IGCSE Physics (0625) formula on one page, with units, rearranged versions, common slips, a self-test mode and practice questions.",
         "educationalLevel": "IGCSE",
         "about": { "@type": "Thing", "name": "Physics" },
         "author": { "@type": "Person", "name": "Paula" },
         "inLanguage": "en",
         "isAccessibleForFree": true
     }
+    </script>
+    <script>
+    (function () {
+        var root = document.querySelector('.content'), all = document.getElementById('fx-all'), core = document.getElementById('fx-core'), test = document.getElementById('fx-test');
+        document.querySelectorAll('.fx').forEach(function (fx) {
+            var b = document.createElement('button');
+            b.type = 'button'; b.className = 'fx-cover'; b.textContent = 'Show formula';
+            b.addEventListener('click', function () { fx.classList.add('shown'); });
+            fx.querySelector('.fx-main').appendChild(b);
+        });
+        function level(coreOnly) {
+            root.classList.toggle('core-only', coreOnly);
+            core.setAttribute('aria-pressed', coreOnly); all.setAttribute('aria-pressed', !coreOnly);
+        }
+        all.addEventListener('click', function () { level(false); });
+        core.addEventListener('click', function () { level(true); });
+        test.addEventListener('click', function () {
+            var on = root.classList.toggle('testing');
+            test.setAttribute('aria-pressed', on);
+            document.querySelectorAll('.fx.shown').forEach(function (f) { f.classList.remove('shown'); });
+        });
+        document.getElementById('fx-print').addEventListener('click', function () { window.print(); });
+    })();
     </script>
 </body>
 </html>

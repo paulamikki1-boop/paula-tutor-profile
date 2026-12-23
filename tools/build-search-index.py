@@ -27,6 +27,13 @@ PAGES = [
 ]
 
 
+# short guides: one <article class="content">, split at each <h2 id="...">
+GUIDES = [
+    ("Physics", "igcse-physics-formula-sheet"),
+    ("Economics", "igcse-economics-essay-structure-guide"),
+]
+
+
 def text(fragment):
     fragment = re.sub(r"<(script|style|svg)\b.*?</\1>", " ", fragment, flags=re.S)
     fragment = re.sub(r"<[^>]+>", " ", fragment)
@@ -61,6 +68,15 @@ for subject, slug in PAGES:
                     anchor = sub.group(1) if sub else m.group(1)
             else:
                 chunk += part
+
+for subject, slug in GUIDES:
+    page = (ROOT / "resources" / slug / "index.html").read_text()
+    article = page[page.index('<article class="content">'):page.index('<div class="related">')]
+    title = text(re.search(r"<h1>(.*?)</h1>", article, re.S).group(1))
+    parts = re.split(r'<h2 id="([a-z0-9-]+)">(.*?)</h2>', article, flags=re.S)
+    for anchor, heading, body in zip(parts[1::3], parts[2::3], parts[3::3]):
+        entries.append({"s": subject, "u": f"{slug}/", "id": anchor,
+                        "t": title, "h": text(heading), "x": text(body)})
 
 out = ROOT / "resources" / "search-index.json"
 out.write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")))
