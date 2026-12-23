@@ -217,7 +217,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
 - **Study pack builder (Nov 2026):** `tools/study-pack/build_study_pack.py <subject> --out <dir outside repo>` builds Compact PDF +
   one Detailed PDF per section + Obsidian vault + READ ME FIRST.txt + zip straight from the live notes page (see its README).
   Owner chose no open-password; copy/edit blocked, © watermark/footer, no website mentions, past papers left out.
-  Chemistry pack built 28 Nov 2026, rebuilt 7 Dec 2026 after the new diagrams (compact 104 pp, detailed 14 PDFs/149 pp, vault 15 notes/74 diagrams) with a Shopee
+  Chemistry pack built 28 Nov 2026, rebuilt 7 Dec and again 23 Dec 2026 after the distillation additions (compact 106 pp, detailed 14 PDFs/152 pp, vault 15 notes/76 diagrams) with a Shopee
   listing text + two 1080² listing images (made outside the repo, sent to the owner).
   Biology pack rebuilt 10 Dec 2026 after the 66 new notes diagrams (compact 123 pp, detailed 23 PDFs/178 pp, vault 24 notes/
   76 diagrams; the 62 past-paper SVGs are left out) + new listing images. Contents page numbers now come from the PDF's named
@@ -237,7 +237,7 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   whenever notes change (shows its build date). With `--packs chemistry` (default) it embeds the Chemistry study pack and,
   when "Full study pack" is ticked, saves one zip per buyer: pack + `4 Interactive Notes (personal copy).html` (owner chose
   option C, 28 Nov 2026, and to **keep the past papers in the paid web copy** despite the resale caution). Current build:
-  `--packs chemistry,biology` (~43 MB, rebuilt 10 Dec 2026 after the new Biology diagrams); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
+  `--packs chemistry,biology` (~43 MB, last rebuilt 23 Dec 2026 after the Chemistry distillation additions); each pack adds ~9–11 MB, so over ~40 MB switch to one Order Maker per subject.
   Shopee listing text + 1080² images updated for the 4-format pack (kept outside the repo).
   Listing images (cover, contents + 4 real sample pages) now come from `tools/study-pack/listing_images.py` (see its README).
 - Shopee: digital items use the "Virtual Goods" shipping channel, which since 1 Sep 2026 needs Seller KYC as a
