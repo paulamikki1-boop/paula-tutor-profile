@@ -716,6 +716,11 @@ h3[id^="st-"], h3[id^="pp-"] { scroll-margin-top: 16px; }
 .subnav-flyout .subnav-item { padding: 7px 16px; }
 @media (max-width: 768px) { h3[id^="st-"], h3[id^="pp-"] { scroll-margin-top: 60px; } .subnav-item { padding-top: 8px; padding-bottom: 8px; } }
 @media print { .subnav, .subnav-flyout, .nav-caret { display: none !important; } }
+.side-link { display: block; margin: 14px 12px 6px; padding: 12px 14px; border-radius: 14px; background: rgba(74,144,217,0.16); border: 1px solid rgba(74,144,217,0.45); color: #fff; text-decoration: none; transition: background 0.15s; }
+.side-link:hover { background: rgba(74,144,217,0.28); }
+.side-link strong { display: block; font-size: 14px; }
+.side-link span { display: block; font-size: 12px; color: #c9d6e8; margin-top: 2px; }
+@media print { .side-link { display: none !important; } }
 /* >>> hub-style layer (applied by .claude/skills/paula-web-design/scripts/apply_hub_layer.py; edit the skill's copy, then re-run) */
 @media screen {
 :root {
@@ -924,6 +929,10 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <h1>IGCSE Business Notes</h1>
     <div class="syllabus">Cambridge IGCSE Business 0264 &middot; 2027&ndash;2029 (formerly Business Studies 0450)</div>
   </div>
+  <a class="side-link" href="../igcse-flashcards/#business">
+    <strong>Flashcards &rarr;</strong>
+    <span>55 cards: definitions, formulas and key facts</span>
+  </a>
 
   <div class="nav-section-label">Start Here</div>
   <div class="nav-item active" data-section="exam-technique" onclick="showSection('exam-technique')">
@@ -1465,6 +1474,15 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
       </tbody>
     </table></div>
     <p>New businesses are especially likely to fail: they have little experience, no established customers or brand, and limited finance.</p>
+    <h4>Weigh it up: internal or external growth?</h4>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Method</th><th>Works best when…</th><th>Be careful when…</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Internal (organic) growth</strong></td><td>The owners want to stay in control, there is time to grow slowly, and the business has retained profit to use</td><td>Rivals are growing fast: opening one shop at a time may leave them with most of the market</td></tr>
+        <tr><td><strong>External growth (merger or takeover)</strong></td><td>The business needs customers, skills or a new market quickly</td><td>The two businesses work in very different ways: staff may leave and expected savings may not appear</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>Should a family-owned chain of four bakeries grow by taking over a rival with six shops?</strong><br>The takeover would more than double the number of shops at once and remove a competitor. However, the family would probably need a large loan, and it has never managed ten shops. If the rival is profitable and its managers agree to stay, the takeover is worth the risk. If not, opening one or two shops a year from retained profit is safer. <strong>The deciding factor is whether the family can finance and manage the larger business</strong>, not only how much market share it gains.</div>
 
     <h3 id="st-business-activity-4">1.4 Types of business organisation</h3>
     <h4>1.4.1 Different types of business organisation</h4>
@@ -1514,6 +1532,17 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <h4>Social enterprises</h4>
     <p>A <strong>social enterprise</strong> is a business that has social and/or environmental objectives as well as financial ones. It sells goods or services like any business, but uses most of its profit to support its cause. Example: a caf&eacute; that trains and employs young people with disabilities and reinvests its profit in more training places.</p>
     <div class="background-note"><span class="bg-label">Background</span>A <strong>public corporation</strong> is a business owned and controlled by the government in the public sector. It can provide essential services that may not be profitable and protect jobs, but without a profit motive it may be inefficient and rely on government subsidies.</div>
+    <h4>Weigh it up: which type of organisation?</h4>
+    <div class="table-wrap"><table>
+      <thead><tr><th>If the owner cares most about…</th><th>Then lean towards…</th><th>But the price is…</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Keeping control and making quick decisions</strong></td><td>Sole trader</td><td>Unlimited liability, and limited finance</td></tr>
+        <tr><td><strong>Sharing work, skills and costs</strong></td><td>Partnership</td><td>Shared profit, possible disagreements, and usually unlimited liability</td></tr>
+        <tr><td><strong>Protecting personal possessions</strong></td><td>Private limited company</td><td>More legal steps and cost, and shares cannot be sold to the general public</td></tr>
+        <tr><td><strong>Raising very large sums</strong></td><td>Public limited company</td><td>Accounts are public, and the original owners may lose control</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>Farid, a sole trader, repairs phones. He wants to borrow to open three more shops. Should he form a private limited company?</strong><br>A company would give Farid limited liability, so if the new shops failed he would lose only what he had invested. This matters more now, because he is about to take on a much larger debt. He could also sell shares to friends and family. The disadvantages, such as set-up costs and more paperwork, are small compared with that risk. <strong>I would recommend the change because of the size of the new loan.</strong> If he were staying with one shop and no debt, remaining a sole trader would be simpler and cheaper.</div>
 
     <h3 id="st-business-activity-5">1.5 Business objectives and stakeholder objectives</h3>
     <h4>1.5.1 Business objectives</h4>
@@ -1781,6 +1810,16 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
       <li>Other benefits such as training courses and discounts.</li>
     </ul>
     <div class="background-note"><span class="bg-label">Background</span>Unions may take <strong>industrial action</strong> (overtime ban, go-slow, strike) if negotiations fail. For the business, a union gives one point of contact for negotiating with many workers, but strikes can stop production and raise costs. Members pay a membership fee.</div>
+    <h4>Weigh it up: which leadership style?</h4>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Situation</th><th>Style that fits</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><strong>An emergency, or many new and unskilled workers</strong></td><td>Autocratic</td><td>Decisions are fast and instructions are clear, although workers may feel ignored</td></tr>
+        <tr><td><strong>Skilled workers whose ideas could improve the product</strong></td><td>Democratic</td><td>Workers feel valued and better decisions may be made, but discussion takes time</td></tr>
+        <tr><td><strong>Creative experts who know their job well</strong></td><td>Laissez-faire</td><td>Freedom encourages new ideas, but there is little control if work falls behind</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>A restaurant manager is autocratic. Several experienced cooks have left. Should the manager become more democratic?</strong><br>Asking the cooks about menus and working hours would meet their need for respect, so fewer may leave and recruitment costs would fall. During a busy evening, though, there is no time to discuss each order, and clear instructions are still needed. <strong>The best answer is a mixture:</strong> democratic in weekly planning meetings and autocratic during service. The style should suit the situation, not only the manager.</div>
 
     <h3 id="st-people-3">2.3 Methods of communication</h3>
     <h4>2.3.1 Why communication is important</h4>
@@ -1926,6 +1965,16 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     </ul>
     <div class="background-note"><span class="bg-label">Background</span><strong>Job enlargement</strong> adds more tasks of a similar level to a job. <strong>Team working</strong> gives a group responsibility for a section of work; it meets social needs and can improve ideas and quality.</div>
     <div class="tip-box"><div class="tip-label">Examiner Tip</div>In a &ldquo;which method&rdquo; question, match the method to the workers in the case. Piece-rate suits factory workers making identical items but not nurses or teachers; commission suits sales staff; job enrichment suits skilled, experienced staff who are bored rather than underpaid. Compare at least two methods, then justify your choice.</div>
+    <h4>Weigh it up: how useful are the three theories?</h4>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Theory</th><th>Strengths</th><th>Limits</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Maslow</strong></td><td>Reminds managers that people want more than money, and gives a clear order to work through</td><td>People do not all have the same needs in the same order, and it is hard to know which level each worker has reached</td></tr>
+        <tr><td><strong>Taylor</strong></td><td>Easy to use where output can be counted. Workers can raise their own pay by producing more</td><td>Work becomes repetitive, quality may suffer, and it does not suit jobs such as nursing or teaching where output is hard to measure</td></tr>
+        <tr><td><strong>Herzberg</strong></td><td>Explains why a pay rise alone may not make people work harder for long. Points managers towards interesting work and recognition</td><td>Making low-skilled jobs more interesting can be difficult and costly, and some workers do say that pay is their main reason for working</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>A clothing factory pays its workers by the hour, and output is low. Should it change to piece-rate pay?</strong><br>Taylor’s ideas suggest that piece-rate would raise output, because each extra shirt earns the worker more. This suits the factory, as shirts are easy to count. However, workers may rush, and returned shirts would damage the brand. Herzberg would add that boredom would still be there. <strong>Piece-rate is a good choice only if the factory also pays for shirts that pass a quality check.</strong> Job rotation would cost little and would deal with the boredom.</div>
 
     <div class="checklist"><h4>Quick Checklist</h4><ul>
       <li>I can describe the stages of recruitment, including employment agencies and online recruitment, and the main selection methods.</li>
@@ -2235,6 +2284,17 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
       </tr></tbody>
     </table></div>
     <div class="background-note"><span class="bg-label">Background</span>Ways to reduce the risks: a <strong>joint venture</strong> with a local firm (shares its local knowledge), <strong>licensing</strong> a local firm to make the product, <strong>franchising</strong>, or selling through local <strong>agents</strong> and distributors.</div>
+    <h4>Weigh it up: which pricing method?</h4>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Method</th><th>Choose it when…</th><th>Avoid it when…</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Penetration</strong></td><td>The market is competitive and the product is new to it. Low prices win customers quickly</td><td>Costs are high or customers link a low price with poor quality</td></tr>
+        <tr><td><strong>Skimming</strong></td><td>The product is new and different, with few substitutes</td><td>Rivals can copy it quickly</td></tr>
+        <tr><td><strong>Competitive</strong></td><td>Rivals sell almost the same thing</td><td>The business has much higher costs than its rivals</td></tr>
+        <tr><td><strong>Cost-plus</strong></td><td>The business wants every sale to cover its costs plus a profit</td><td>Customers can easily buy a cheaper product: this method ignores what they will pay</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>A small company has invented a school bag that charges a phone. Should it use price skimming?</strong><br>Nobody else sells this bag, so some customers will pay a high price, and this would help to recover the cost of developing it. But school students have little money, and a large rival could copy the idea within months. <strong>Skimming is the better choice for the first few months</strong>, while the bag is unique. The company should plan to lower the price when copies appear. If it had a patent, it could keep the high price for longer.</div>
 
     <h3 id="st-marketing-4">3.4 Legal controls</h3>
 
@@ -2345,6 +2405,15 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
         <tr><td><strong>For employees</strong></td><td>Dangerous, heavy or boring tasks are done by machines; chances to learn new skills; safer working conditions</td><td>Job losses (redundancy) as machines replace people; fear of change lowers morale; need to retrain; remaining jobs may be more closely monitored</td></tr>
       </tbody>
     </table></div>
+    <h4>Weigh it up: should a business invest in technology?</h4>
+    <p>New technology is not always the right answer. Four questions help you to judge it:</p>
+    <ul>
+      <li><strong>How large is output?</strong> An expensive machine needs high output to bring the cost per unit down.</li>
+      <li><strong>Is the work repetitive?</strong> Machines do the same task well many times, but people adapt better to one-off orders.</li>
+      <li><strong>What do customers pay for?</strong> Some buy because a product is handmade or because they like personal service.</li>
+      <li><strong>Can the business afford it?</strong> Think about the purchase, training, repairs and possible redundancy payments.</li>
+    </ul>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>Should a small business that makes hand-painted mugs buy a printing machine?</strong><br>The machine would make hundreds of mugs a day at a low cost for each one. At present, though, the business sells only 40 mugs a week, so the machine would stand still most of the time. Its customers also pay a high price because each mug is different. <strong>It should not buy the machine unless it wants to enter the mass market</strong>, which would be a different business with stronger competitors.</div>
 
     <h3 id="st-operations-3">4.3 Sustainable production of goods and services</h3>
 
@@ -2486,6 +2555,8 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <p><strong>Factors when deciding which country to locate in:</strong> lower wages and land costs; being nearer to new markets; avoiding import tariffs and other trade barriers by producing inside the market; government incentives (grants, lower taxes); political stability; laws and regulations (employment, environment, taxes); infrastructure; language and culture; exchange-rate risk. Moving production abroad (<strong>relocation</strong>) also carries risks: communication problems, quality control at a distance, and damage to reputation if working conditions are poor.</p>
     <div class="tip-box"><div class="tip-label">Recommending a location</div>Pick the two or three factors that matter most for <em>this</em> business (footfall for a caf&eacute;; raw materials and transport for a factory using heavy inputs; labour cost for a labour-intensive manufacturer) and compare the options in the case using its data, then justify your choice.</div>
     <div class="background-note"><span class="bg-label">Background</span>Governments use planning permission to stop businesses locating in residential or protected areas, and may offer grants to attract firms to areas of high unemployment.</div>
+    <h4>Weigh it up: a cheap site or a busy site?</h4>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>A new juice bar can rent a shop in a busy mall for RM9000 a month or one in a quiet street for RM3000. Which should it choose?</strong><br>A juice bar depends on people who are walking past and decide to buy, so footfall matters more than anything else. The mall should bring many more sales, but the rent is RM6000 a month higher. If each juice gives a contribution of RM6, the mall must sell 6000 ÷ 6 = 1000 <em>more</em> juices a month, about 33 a day, to cover the extra rent. In a busy mall this seems possible, so <strong>the mall is the better choice if the owner can afford the rent in the first few slow months.</strong> For a business that takes orders online, the cheaper site would win.</div>
 
     <div class="checklist"><h4>Quick Checklist</h4><ul>
       <li>I can calculate labour productivity (in units per employee) and explain why efficiency matters and how to increase it.</li>
@@ -2882,6 +2953,16 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <div class="mnemonic"><strong>SPICED</strong>: <strong>S</strong>trong currency (originally &ldquo;Strong <strong>P</strong>ound&rdquo;): <strong>I</strong>mports <strong>C</strong>heaper, <strong>E</strong>xports <strong>D</strong>earer. A weak currency does the opposite.</div>
     <div class="tip-box"><div class="tip-label">Watch the whole business</div>Many businesses both import and export. A Malaysian furniture maker that imports timber and exports tables gains from a depreciation on its export price but loses on its timber costs. Say which effect is likely to be bigger in the case.</div>
     <div class="background-note"><span class="bg-label">Background</span> Exchange rate calculations are not assessed, but this shows the idea. A table sells for RM900. At RM4.50 = US$1 it costs an American buyer 900 &divide; 4.50 = <strong>US$200</strong>. If the ringgit appreciates to RM4.00 = US$1, the same table costs 900 &divide; 4.00 = <strong>US$225</strong>, so American demand is likely to fall unless the business cuts its ringgit price.</div>
+    <h4>Weigh it up: is a multinational company good for the host country?</h4>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Effect</th><th>Large benefit when…</th><th>Small benefit, or harm, when…</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Jobs</strong></td><td>Many local people are hired and trained, including managers</td><td>Only low-paid jobs go to local people, or the factory is mostly automated</td></tr>
+        <tr><td><strong>Local businesses</strong></td><td>The company buys its materials from local suppliers</td><td>It imports its materials, or local rivals are forced to close</td></tr>
+        <tr><td><strong>Tax and exports</strong></td><td>Profits are taxed in the country and goods are sold abroad</td><td>Most of the profit is sent home, or the country gave large tax cuts to attract the company</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example-block"><div class="ex-label">Judgement in action</div><strong>Should a government give a foreign car maker a tax-free period of five years to open a factory?</strong><br>The factory could create 2000 jobs, and local firms might supply seats and tyres. This raises incomes and later tax revenue. But the government would receive no tax on its profit for five years, and the company could leave when the period ends. <strong>It is worth doing if the area has high unemployment and the company agrees to train workers and use local suppliers</strong>, because these benefits would remain. Without these conditions, the country might give up tax and gain little.</div>
 
     <h3 id="st-external-3">6.3 Business and the environment</h3>
     <h4>6.3.1 Environmental issues</h4>

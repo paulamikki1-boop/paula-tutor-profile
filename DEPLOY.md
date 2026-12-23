@@ -40,6 +40,12 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Topical Past Papers (180 questions by topic; each unit links back to its notes)
 │   ├── igcse-physics-multiple-choice/
 │   │   └── index.html                          — Papers 1/2 practice: 183 original questions by topic, instant marking, 40-question timed test
+│   ├── igcse-economics-multiple-choice/
+│   │   └── index.html                          — Paper 1 practice: 106 original questions by topic, 40-question timed test (60 min)
+│   ├── igcse-accounting-multiple-choice/
+│   │   └── index.html                          — Paper 1 practice: 84 original questions by topic, 40-question timed test (90 min)
+│   ├── igcse-flashcards/
+│   │   └── index.html                          — 440 flashcards for six subjects, by topic; progress saved in the browser
 │   ├── igcse-physics-paper-6/
 │   │   └── index.html                          — Physics Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by type
 │   ├── igcse-biology-notes/

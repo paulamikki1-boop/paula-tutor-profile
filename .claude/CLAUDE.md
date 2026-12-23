@@ -186,6 +186,15 @@ it sets how to plan, split the work into steps, check the result in a browser an
     **14 grouped topics** (the notes have 28 sections; `h2 id` = the first notes section in the group, e.g. `#circuits` also covers circuit
     components and electrical safety), 11 SVGs, g = 9.8, scores in `pt-mcq:physics`. Count also on the hub card and both Physics sidebar boxes.
     SVGs on these pages must not use `id`/`url(#…)` (markers, gradients): the timed test copies questions and strips ids, so arrowheads vanish.
+  - `resources/igcse-economics-multiple-choice/` (106 questions, 9 grouped topics, 60-minute test) and `resources/igcse-accounting-multiple-choice/`
+    (84 questions, 7 topics, 90-minute test), Dec 2026: same build and rules as the science ones but no Core/Extended switch (one tier).
+    Topic `h2 id`s are not always notes section names. Business has none: 0264 has no multiple-choice paper. A CSS/JS fix must go in all five pages.
+  - `resources/igcse-flashcards/` (Dec 2026): one page, 440 original cards (Biology 104, Chemistry 78, Physics 90, Economics 50, Business 55,
+    Accounting 63). Each `section.subj#<subject>` holds `section.deck#<subject>-<notes section id>`; each card is a `div[data-c]` with `dt`/`dd`
+    (`.sup` = Supplement, hidden on Core). Don't change `data-c`: saved progress (`pt-cards`) uses it. Links: `#physics`, `#physics-forces`,
+    `#physics-all`. Counts also on the hub card (data-subject "All subjects", shown under all six filters) and in each notes sidebar box.
+  - Notes additions, Dec 2026: Economics Topic 4 got 9 SVGs and Accounting 10 (at least one in Topics 1–6); 13 Chemistry and 12 Physics worked
+    examples; 8 "Weigh it up" h4 boxes in Business, most with a "Judgement in action" example.
   - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,
     and the hub's "A Level" filter button is removed. Put all three back when it is written.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;

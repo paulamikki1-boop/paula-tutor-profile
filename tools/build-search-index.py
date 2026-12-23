@@ -34,6 +34,8 @@ GUIDES = [
     ("Chemistry", "igcse-chemistry-multiple-choice"),
     ("Biology", "igcse-biology-multiple-choice"),
     ("Physics", "igcse-physics-multiple-choice"),
+    ("Economics", "igcse-economics-multiple-choice"),
+    ("Accounting", "igcse-accounting-multiple-choice"),
 ]
 
 
@@ -82,6 +84,13 @@ for subject, slug in GUIDES:
     for anchor, heading, body in zip(parts[1::3], parts[2::3], parts[3::3]):
         entries.append({"s": subject, "u": f"{slug}/", "id": anchor,
                         "t": title, "h": text(heading), "x": text(body)})
+
+# flashcards: one entry per subject (the cards repeat definitions that are already indexed from the notes)
+page = (ROOT / "resources" / "igcse-flashcards" / "index.html").read_text()
+for sid, body in re.findall(r'<section class="subj" id="([a-z]+)"(.*?)(?=<section class="subj"|<section class="study")', page, flags=re.S):
+    decks = [text(h) for h in re.findall(r"<h3>(.*?)</h3>", body, flags=re.S)]
+    entries.append({"s": sid.capitalize(), "u": "igcse-flashcards/", "id": sid, "t": "IGCSE Flashcards",
+                    "h": f"{sid.capitalize()} flashcards", "x": "Flashcards, flash cards, revision cards: " + ", ".join(decks)})
 
 out = ROOT / "resources" / "search-index.json"
 out.write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")))
