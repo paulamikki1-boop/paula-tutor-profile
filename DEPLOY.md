@@ -22,6 +22,8 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Full resource page (Exam Guide, all 12 topics, illustrated examples; each topic links to its past papers)
 │   ├── igcse-chemistry-past-papers/
 │   │   └── index.html                          — Topical past papers (168 real 0620 Paper 4 questions by topic; each unit links back to its notes)
+│   ├── igcse-chemistry-multiple-choice/
+│   │   └── index.html                          — Papers 1/2 practice: 129 original questions by topic, instant marking, 40-question timed test
 │   ├── igcse-chemistry-paper-6/
 │   │   └── index.html                          — Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by question type
 │   ├── igcse-biology-paper-6/
