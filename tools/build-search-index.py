@@ -31,6 +31,7 @@ PAGES = [
 GUIDES = [
     ("Physics", "igcse-physics-formula-sheet"),
     ("Economics", "igcse-economics-essay-structure-guide"),
+    ("Chemistry", "igcse-chemistry-multiple-choice"),
 ]
 
 
@@ -73,6 +74,8 @@ for subject, slug in GUIDES:
     page = (ROOT / "resources" / slug / "index.html").read_text()
     article = page[page.index('<article class="content">'):page.index('<div class="related">')]
     title = text(re.search(r"<h1>(.*?)</h1>", article, re.S).group(1))
+    # multiple-choice pages: leave out explanations, answer keys, buttons and the empty test section
+    article = re.sub(r'<div class="(?:ex|key|bar)".*?</div>|<section class="test".*', " ", article, flags=re.S)
     parts = re.split(r'<h2 id="([a-z0-9-]+)">(.*?)</h2>', article, flags=re.S)
     for anchor, heading, body in zip(parts[1::3], parts[2::3], parts[3::3]):
         entries.append({"s": subject, "u": f"{slug}/", "id": anchor,

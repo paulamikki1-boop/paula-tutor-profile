@@ -172,6 +172,13 @@ it sets how to plan, split the work into steps, check the result in a browser an
     - `resources/igcse-economics-essay-structure-guide/` (Dec 2026, 0455 2027–2029): paragraph shape, frames for Explain [4] / Analyse [6] /
       Discuss [6] / Discuss [8], one answer at three levels, evaluation table, 12 original [8] essay plans.
     - `resources/igcse-chemistry-past-paper-technique/` (older).
+  - `resources/igcse-chemistry-multiple-choice/` (Dec 2026, owner asked; pilot for other subjects): 129 **original** MCQs for 0620 Papers 1/2
+    (79 Core, 50 Supplement `li.mcq.sup`), 10–12 per topic in `section.topic[data-topic]` with `h2 id` = notes section name (`#metals` opens
+    it). Each `li.mcq` holds `data-a` (0–3 = A–D), a stable `data-q` id (don't change: saved scores use it), `.opts` buttons, `.ex` explanation
+    with a link to the notes `st-` anchor; `.key` is the print-only answer list (keep it in step with `data-a`). Core/Extended switch, instant
+    marking saved in localStorage `pt-mcq:chemistry`, timed test (40 questions, 45 min, topic weights in `WEIGHTS`; each topic needs at
+    least that many Core questions), print = questions then answers. No real Cambridge MCQs are quoted. Letters are balanced A–D
+    and numerical options run in ascending order, as in the real papers. If the count changes, update the hub card and both Chemistry sidebar boxes.
   - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,
     and the hub's "A Level" filter button is removed. Put all three back when it is written.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;
