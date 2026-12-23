@@ -166,7 +166,14 @@ it sets how to plan, split the work into steps, check the result in a browser an
     Real 0625 Paper 4 (41/42/43) questions 2020–2025, verbatim + cited, original answers, 50 SVG diagrams (41 added Nov 2026,
     reviewed); parts on content dropped from the 2026–2028 syllabus (logic gates etc.) skipped. A few papers say take g = 10 N/kg
     and their answers follow that. No "Get it marked" links (marking page only offers full-paper marking for Physics).
-  - Older stubs: chemistry past-paper technique, A-level biology definitions, physics formula sheet, economics essay guide.
+  - Short guides (single article pages, no sidebar; indexed for search through `GUIDES` in `tools/build-search-index.py`, by `h2 id`):
+    - `resources/igcse-physics-formula-sheet/` (Dec 2026): 55 formulas (23 Core, 32 Supplement) taken from Key Equations in the Physics
+      notes, so change both together; Core/Extended filter, "Test yourself" hides formulas, print layout, 14 original practice questions.
+    - `resources/igcse-economics-essay-structure-guide/` (Dec 2026, 0455 2027–2029): paragraph shape, frames for Explain [4] / Analyse [6] /
+      Discuss [6] / Discuss [8], one answer at three levels, evaluation table, 12 original [8] essay plans.
+    - `resources/igcse-chemistry-past-paper-technique/` (older).
+  - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,
+    and the hub's "A Level" filter button is removed. Put all three back when it is written.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;
   questions RM10–20 / essays RM20–40 (Business/Econ/English); 48-hour turnaround; form opens WhatsApp prefilled.
   Accounting not yet listed (owner to decide). Economics model answers have "Get it marked" links that prefill the form.

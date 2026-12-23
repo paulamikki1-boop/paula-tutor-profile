@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IGCSE Economics Essay Structure Guide | Paula — IGCSE &amp; A Level Tutor</title>
-    <meta name="description" content="How to structure your IGCSE Economics essays for maximum marks, with paragraph frameworks and example plans.">
+    <meta name="description" content="How to structure IGCSE Economics (0455) Paper 2 answers: paragraph frames, one essay shown at three levels, evaluation ideas and 12 essay plans.">
     <link rel="canonical" href="https://paulamikki1-boop.github.io/paula-tutor-profile/resources/igcse-economics-essay-structure-guide/">
     <meta property="og:title" content="IGCSE Economics Essay Structure Guide — Free Study Resource">
     <meta property="og:description" content="How to structure your Economics essays for maximum marks, with paragraph frameworks and example plans.">
@@ -27,6 +27,7 @@
         }
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'DM Sans', sans-serif; color: var(--navy); background: var(--white); line-height: 1.7; }
+
         .nav { background: var(--navy); padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
         .nav a { text-decoration: none; }
         .nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; color: var(--white); }
@@ -35,22 +36,92 @@
         .nav-links a:hover { color: var(--white); }
         .whatsapp-btn { display: inline-flex; align-items: center; gap: 0.4rem; background: #25d366; color: var(--white) !important; padding: 0.5rem 1.1rem; border-radius: 6px; font-weight: 600; font-size: 0.9rem; transition: background 0.2s; }
         .whatsapp-btn:hover { background: #1da851; }
+
         .breadcrumbs { padding: 1rem 1.5rem; font-size: 0.85rem; color: var(--muted); max-width: 800px; margin: 0 auto; }
         .breadcrumbs a { color: var(--accent); text-decoration: none; }
         .breadcrumbs a:hover { text-decoration: underline; }
+
         .content { max-width: 800px; margin: 0 auto; padding: 0 1.5rem 2rem; }
         .content h1 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 700; color: var(--navy); margin-bottom: 0.75rem; line-height: 1.25; }
         .content .intro { font-size: 1.05rem; color: var(--muted); margin-bottom: 2rem; border-left: 3px solid var(--accent); padding-left: 1rem; }
-        .coming-soon {
+
+        .content h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--blue); margin: 2.5rem 0 0.75rem; }
+        .content h3 { font-size: 1.1rem; font-weight: 600; margin: 1.75rem 0 0.5rem; color: var(--blue-mid); }
+        .content p { margin-bottom: 1rem; }
+        .content ul, .content ol { margin: 0 0 1rem 1.5rem; }
+        .content li { margin-bottom: 0.4rem; }
+
+        .content blockquote {
+            background: var(--off-white);
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+            font-style: italic;
+            color: var(--blue);
+        }
+
+        .tip-box {
+            background: #f0f7e6;
+            border: 1px solid #c3dea0;
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+        }
+        .tip-box.warning {
+            background: #fef6e6;
+            border-color: #f0d080;
+        }
+        .tip-box strong { display: block; margin-bottom: 0.35rem; }
+
+        .worked-example {
             background: var(--off-white);
             border: 1px solid #dde4ee;
             border-radius: 10px;
-            padding: 2.5rem;
-            text-align: center;
-            margin: 2rem 0;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
         }
-        .coming-soon h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--blue); margin-bottom: 0.5rem; }
-        .coming-soon p { color: var(--muted); }
+        .worked-example h3 { margin-top: 0; color: var(--blue); }
+        .worked-example .question {
+            background: var(--white);
+            border: 1px solid #dde4ee;
+            border-radius: 6px;
+            padding: 1rem;
+            margin: 0.75rem 0;
+            font-style: italic;
+        }
+        .worked-example .answer { margin-top: 1rem; }
+        .worked-example .answer p:first-child { font-weight: 600; color: var(--blue-mid); }
+
+        .content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0 1.5rem;
+        }
+        .content th, .content td {
+            padding: 0.6rem 0.75rem;
+            border: 1px solid #dde4ee;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+        .content th { background: var(--sky); font-weight: 600; color: var(--blue); }
+        .content tr:nth-child(even) td { background: var(--off-white); }
+
+        .related { margin: 3rem 0 2rem; }
+        .related h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--blue); margin-bottom: 1rem; }
+        .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+        .related-card {
+            background: var(--off-white);
+            border: 1px solid #dde4ee;
+            border-radius: 8px;
+            padding: 1.25rem;
+            text-decoration: none;
+            color: inherit;
+            transition: box-shadow 0.2s;
+        }
+        .related-card:hover { box-shadow: 0 2px 10px rgba(10,22,40,0.08); }
+        .related-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--navy); margin-bottom: 0.35rem; }
+        .related-card .tag { font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.45rem; border-radius: 3px; background: var(--sky); color: var(--blue); }
+
         .cta-section {
             background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 100%);
             color: var(--white);
@@ -61,10 +132,75 @@
         .cta-section h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; margin-bottom: 0.75rem; }
         .cta-section p { color: var(--sky); margin-bottom: 1.25rem; }
         .cta-section .whatsapp-btn { font-size: 1rem; padding: 0.7rem 1.5rem; }
+
         .footer { background: var(--navy); color: var(--sky); text-align: center; padding: 1.5rem; font-size: 0.85rem; }
         .footer a { color: var(--accent); text-decoration: none; }
-        @media (max-width: 600px) { .content h1 { font-size: 1.7rem; } }
-    
+
+        @media print {
+            .nav, .breadcrumbs, .cta-section, .footer, .related, .whatsapp-btn { display: none !important; }
+            body { font-size: 11pt; line-height: 1.5; color: #000; background: #fff; }
+            .content { max-width: 100%; padding: 0; margin: 0; }
+            .content h1 { font-size: 20pt; color: #000; }
+            .content h2 { font-size: 14pt; color: #333; page-break-after: avoid; }
+            .content h3 { font-size: 12pt; color: #333; page-break-after: avoid; }
+            .worked-example, .tip-box, blockquote { border: 1px solid #ccc; page-break-inside: avoid; }
+            a { color: #000; text-decoration: none; }
+            a[href]::after { content: none; }
+        }
+
+        @media (max-width: 600px) {
+            .content h1 { font-size: 1.7rem; }
+        }
+
+        /* this page */
+        .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+        .toc a { font-size: 14px; font-weight: 500; color: #0a1628; text-decoration: none; background: #fff; border: 1px solid #e1e7f0; border-radius: 999px; padding: 7px 14px; }
+        .toc a:hover { border-color: #2563eb; }
+        .content h2[id] { scroll-margin-top: 24px; }
+        .content p, .content li { max-width: 76ch; }
+        .content p a, .content .tip-box a, .topic a { color: #2563eb; }
+        .tw { overflow-x: auto; }
+        .moves { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 1.25rem !important; }
+        .moves li { border-radius: 16px; padding: 16px 18px; margin: 0 !important; font-size: 15.5px; line-height: 1.5; color: #0a1628; }
+        .moves b { display: block; font-size: 18px; }
+        .moves li:nth-child(1), mark.a { background: #dce9fd; }
+        .moves li:nth-child(2), mark.b { background: #fdebc8; }
+        .moves li:nth-child(3), mark.c { background: #d5f0e4; }
+        .moves li:nth-child(4), mark.d { background: #ebe2fa; }
+        mark { color: #0a1628; padding: 2px 4px; border-radius: 5px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+        .key { font-size: 14px; font-weight: 600; margin: 0 !important; }
+        .key mark { margin-right: 6px; padding: 3px 10px; }
+        .worked-example p { color: #0a1628; }
+        .worked-example .question { font-style: normal; font-weight: 600; margin-top: 0; max-width: none; }
+        .worked-example > p:last-child { margin-bottom: 0; }
+        .frame { background: #f0f4fa; border: 1.5px dashed #9fb4d0; border-radius: 16px; padding: 16px 20px; margin: 0 0 14px; color: #0a1628; }
+        .frame p { margin: 0 0 8px; } .frame p:last-child { margin: 0; }
+        .frame i { font-style: normal; background: #fff; border-radius: 6px; padding: 1px 7px; color: #1e3a5f; border: 1px solid #d5deea; }
+        .bigq { font-size: 19px; font-weight: 600; color: #0a1628; }
+        .lvl { background: #fff; border: 1px solid #e1e7f0; border-radius: 20px; padding: 20px 24px; margin-bottom: 14px; }
+        .lvl p { color: #0a1628; }
+        .content .lvl h3 { margin: 0 0 10px; font-weight: 500; }
+        .lvl h3 span { font-weight: 700; margin-right: 6px; }
+        .lvl.top { border: 2px solid #0a7b5e; }
+        .lvl .why { font-size: 15.5px; color: #46546a; border-top: 1px solid #e1e7f0; padding-top: 12px; margin: 0; }
+        .content h3.topic { margin: 28px 0 10px; } .topic a { font-size: 14px; font-weight: 500; text-decoration: none; margin-left: 6px; }
+        .plan { background: #fff; border: 1px solid #e1e7f0; border-radius: 16px; margin-bottom: 10px; padding: 0 20px; }
+        .plan summary { cursor: pointer; padding: 15px 0; font-weight: 600; color: #0a1628; }
+        .plan .mk { color: #46546a; font-weight: 500; }
+        .sides { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+        .side { border-radius: 12px; padding: 14px 16px; background: #eaf6f1; } .side.no { background: #fdf3e1; }
+        .side h4 { font-size: 15px; margin: 0 0 6px; color: #0a1628; }
+        .side ul { margin-left: 1.1rem; margin-bottom: 0; } .side li { font-size: 15px; line-height: 1.55; color: #0a1628; }
+        .ticks { list-style: none; margin-left: 0 !important; }
+        .ticks li { position: relative; padding-left: 32px; } .ticks li::before { content: ''; position: absolute; left: 0; top: 5px; width: 16px; height: 16px; border: 1.5px solid #0a7b5e; border-radius: 4px; }
+        @media (max-width: 720px) {
+            .moves, .sides { grid-template-columns: 1fr; }
+            .moves { gap: 8px; }
+            .plan, .lvl { padding-left: 16px; padding-right: 16px; }
+            .tw table:not(.fit) { min-width: 560px; }
+        }
+        @media print { .toc, .no-print { display: none; } .content, .content h1, .content h2, .content h3 { font-family: 'DM Sans', Arial, sans-serif; } .plan, .lvl, .side { break-inside: avoid; } }
+
 /* >>> hub-style layer (applied by .claude/skills/paula-web-design/scripts/apply_hub_layer.py; edit the skill's copy, then re-run) */
 @media screen {
 :root {
@@ -260,14 +396,217 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     </div>
 
     <article class="content">
-        <h1>IGCSE Economics Essay Structure Guide</h1>
-        <p class="intro">
-            How to structure your Economics essays for maximum marks, with paragraph frameworks and example plans.
-        </p>
+<h1>IGCSE Economics Essay Structure Guide</h1>
+        <p class="intro">How to build the longer answers in Cambridge IGCSE Economics Paper 2 (0455, exams 2027&ndash;2029): one paragraph shape, a frame for every question type, one answer improved level by level, and 12 ready-made essay plans.</p>
 
-        <div class="coming-soon">
-            <h2>Coming Soon</h2>
-            <p>This resource is currently being prepared. Check back soon, or message Paula on WhatsApp to be notified when it is ready.</p>
+        <nav class="toc" aria-label="On this page"><a href="#which">Which questions</a><a href="#paragraph">The paragraph</a><a href="#frames">Answer frames</a><a href="#levels">Same answer, three levels</a><a href="#evaluation">Evaluation</a><a href="#plans">12 essay plans</a><a href="#checklist">Checklist</a></nav>
+
+        <h2 id="which">1. Which questions need an essay?</h2>
+        <p>Paper 2 lasts 2 hours and carries 80 marks. You do not write one long essay. You write several short, tightly built answers, and the command word tells you which kind.</p>
+        <div class="tw"><table>
+            <thead><tr><th>Question</th><th>What earns marks</th><th>Shape</th><th>Time</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Explain two&hellip; [4]</strong></td><td>Each point named (1) and explained (1)</td><td>2 short paragraphs</td><td>5 min</td></tr>
+                <tr><td><strong>Analyse&hellip; [6]</strong></td><td>One mark for each correct link in a chain</td><td>2 developed paragraphs</td><td>8 min</td></tr>
+                <tr><td><strong>Discuss&hellip; [6]</strong><br>Section A, last part</td><td>One mark per point or development, at most 4 for either side</td><td>1 paragraph for, 1 against</td><td>8 min</td></tr>
+                <tr><td><strong>Discuss&hellip; [8]</strong><br>Section B, part (d)</td><td>Marked in levels: how well both sides are developed</td><td>2 for, 2 against, conclusion</td><td>11 min</td></tr>
+            </tbody>
+        </table></div>
+        <p>Definitions, identify and calculation questions need a line or two, not a paragraph. For timing, command words and diagrams, see <a href="../igcse-economics-notes/#exam-technique">Exam Technique in the notes</a>.</p>
+
+        <h2 id="paragraph">2. The paragraph that works everywhere</h2>
+        <p>Nearly every mark above the easy ones comes from <em>linking</em> ideas. Build each paragraph in four moves:</p>
+        <ol class="moves">
+            <li><b>Point</b>Answer the question in one sentence.</li>
+            <li><b>Because</b>Say why, using an economic term.</li>
+            <li><b>So</b>Add the next effect, then the next.</li>
+            <li><b>Link</b>Finish on the exact words of the question.</li>
+        </ol>
+        <div class="worked-example">
+            <h3>See it in action</h3>
+            <p class="question">How might a rise in the rate of interest affect a furniture maker?</p>
+            <p><mark class="a">A higher rate of interest is likely to reduce the firm&rsquo;s sales.</mark> <mark class="b">This is because borrowing becomes more expensive, and many people buy furniture on credit.</mark> <mark class="c">So demand for furniture falls, which means the firm sells fewer items and its total revenue falls.</mark> <mark class="d">As its loan repayments may also rise, the furniture maker&rsquo;s profit is likely to fall.</mark></p>
+            <p class="key"><mark class="a">Point</mark> <mark class="b">Because</mark> <mark class="c">So</mark> <mark class="d">Link</mark></p>
+        </div>
+        <div class="tip-box"><strong>The &ldquo;so what?&rdquo; test</strong>After each sentence, ask &ldquo;so what?&rdquo; If there is an answer, write it down: that is your next mark. Stop when you reach the thing the question asked about.</div>
+
+        <h2 id="frames">3. A frame for each question type</h2>
+        <p>Use these sentence starters until the shape feels natural, then drop them.</p>
+
+        <h3>Explain two&hellip; [4]</h3>
+        <div class="frame"><p>One reason is <i>point 1</i>. This means that <i>how it works</i>.</p><p>Another reason is <i>point 2</i>. This leads to <i>how it works</i>.</p></div>
+        <div class="worked-example">
+            <p class="question">Explain two reasons why a person may decide to save more of their income. [4]</p>
+            <p>One reason is a rise in the rate of interest (1). This increases the reward for saving, so keeping money in a bank becomes more attractive than spending it (1).</p>
+            <p>Another reason is that the person may expect to lose their job (1). They save more now so that they can still pay for necessities if their income falls (1).</p>
+        </div>
+        <p>Stop at two. A third reason earns nothing.</p>
+
+        <h3>Analyse&hellip; [6]</h3>
+        <div class="frame"><p><i>Change</i> will affect <i>topic</i> by <i>first effect</i>. As a result, <i>second effect</i>, which causes <i>third effect</i>.</p><p>In addition, <i>second route</i>. This means <i>effect</i>, and therefore <i>outcome in the question</i>.</p></div>
+        <div class="worked-example">
+            <p class="question">Analyse how higher government spending on education may cause economic growth. [6]</p>
+            <p>Better education gives workers more skills (1). Skilled workers can produce more in each hour, so labour productivity rises (1). This increases the quality of the country&rsquo;s factors of production, so the economy can produce a higher output (1).</p>
+            <p>A skilled labour force may also attract multinational companies (1). They set up factories and offices, which raises investment and employment (1). Higher employment raises incomes and spending, so total demand and real GDP rise (1).</p>
+        </div>
+        <p>No &ldquo;however&rdquo; is needed. <em>Analyse</em> asks how something happens, not whether it is good, so arguing the other side wastes time.</p>
+
+        <h3>Discuss whether or not&hellip; [6] (Section A)</h3>
+        <p>Marked point by point with a limit of 4 for one side, so a one-sided answer cannot score more than 4. Aim for three good links each way, and take your facts from the information given.</p>
+        <div class="frame"><p>It might be beneficial because <i>point, using a figure from the data</i>. This would <i>effect</i>, so <i>effect</i>.</p><p>However, it might not, because <i>a different reason</i>. This would <i>effect</i>, so <i>effect</i>.</p></div>
+        <div class="worked-example">
+            <p class="question">Maravia (an invented country) earns 40% of its export revenue from tourism. Its government plans to spend $2bn on a new airport. Discuss whether or not the airport would benefit Maravia&rsquo;s economy. [6]</p>
+            <p>It would benefit the economy because more tourists could visit (1). Tourism already brings in 40% of export revenue, so the current account balance could improve (1). Hotels and restaurants would employ more workers, which would reduce unemployment (1).</p>
+            <p>However, the $2bn has an opportunity cost: it could have been spent on hospitals or schools (1). The country would also rely even more on tourism (1), so a world recession that cut foreign visitors&rsquo; incomes would cause a larger fall in output and jobs (1).</p>
+        </div>
+
+        <h3>Discuss whether or not&hellip; [8] (Section B)</h3>
+        <div class="frame">
+            <p><b>For, 1:</b> One argument for is <i>point</i>. Because&hellip; so&hellip; which means&hellip;</p>
+            <p><b>For, 2:</b> It could also <i>different point</i>. Because&hellip; so&hellip; which means&hellip;</p>
+            <p><b>Against, 1:</b> However, <i>a new reason, not the first one reversed</i>. Because&hellip; so&hellip;</p>
+            <p><b>Against, 2:</b> Another problem is <i>point</i>. Because&hellip; so&hellip;</p>
+            <p><b>Conclusion:</b> Overall <i>your answer</i>, because <i>strongest reason</i>. This depends on <i>key condition</i>.</p>
+        </div>
+        <p>Skip the introduction. Defining every word in the question uses up time you need for the arguments.</p>
+
+        <h2 id="levels">4. The same answer at three levels</h2>
+        <p>Three students answer this Section B question. All three know the topic. What changes is how far they <em>develop</em> it.</p>
+        <p class="bigq">Discuss whether or not a government should place a tax on sugary drinks. [8]</p>
+        <div class="lvl"><h3><span>Level 1</span> 1&ndash;2 marks</h3>
+            <p>A tax on sugary drinks is good because sugary drinks are bad for you. The government will get money. But people will not like it because the price will go up and shops will sell less.</p>
+            <p class="why"><strong>Why it stops here:</strong> four true statements, none explained. There is no chain, and hardly any economics.</p></div>
+        <div class="lvl"><h3><span>Level 2</span> 3&ndash;5 marks</h3>
+            <p>An indirect tax raises the cost of supplying sugary drinks, so supply falls and the price rises. This causes demand to contract, so people drink less sugar and become healthier. Healthier workers take fewer days off, so productivity may rise. The government also earns tax revenue, which it can spend on hospitals. However, some people will not like paying more.</p>
+            <p class="why"><strong>What improved:</strong> a proper chain and correct terms. <strong>Why it stops here:</strong> the second side is one undeveloped sentence, so the answer is still one-sided.</p></div>
+        <div class="lvl top"><h3><span>Level 3</span> 6&ndash;8 marks</h3>
+            <p>Sugary drinks are a demerit good: they are more harmful than consumers realise, so too many are consumed. An indirect tax raises firms&rsquo; costs, so supply falls and the price rises. Demand contracts and people consume less sugar. This may reduce illness, so workers take less time off and productivity rises.</p>
+            <p>The tax also raises revenue. The government could spend it on healthcare or on teaching children about diet, which would reduce the problem further.</p>
+            <p>However, demand may be price inelastic if people drink these products out of habit. The quantity bought would then fall by a smaller percentage than the price rises, so health would improve only a little. People on low incomes would also be affected most, because the tax takes a larger percentage of their income. The tax is regressive and could increase income inequality.</p>
+            <p>Drinks firms may also sell less and employ fewer workers. Those who lose their jobs would pay less income tax and may need benefits, which would reduce the government&rsquo;s gain.</p>
+            <p>Overall, the tax is worth introducing if there are cheap, healthy substitutes, because demand would then be more elastic and people could switch without being worse off. If there are not, it will mostly raise revenue from low-income families rather than change what they drink.</p>
+            <p class="why"><strong>Why it reaches the top:</strong> two developed arguments on each side, accurate terms, reasons that are genuinely different, and a conclusion with a condition.</p></div>
+        <div class="tip-box"><strong>Notice what did not change</strong>The Level 3 answer uses the same basic ideas as the Level 1 answer. You do not need to know more facts. You need to take each one three steps further.</div>
+
+        <h2 id="evaluation">5. Evaluation: getting to &ldquo;it depends&rdquo;</h2>
+        <p>&ldquo;It depends&rdquo; earns nothing by itself. Say <strong>what</strong> it depends on and <strong>how</strong> that changes the answer. Pick one of these:</p>
+        <div class="tw"><table class="fit">
+            <thead><tr><th>It depends on&hellip;</th><th>How to use it</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Elasticity</strong></td><td>If demand is price inelastic, a tax raises revenue but hardly reduces consumption.</td></tr>
+                <tr><td><strong>Time</strong></td><td>Training costs money now, but productivity rises only after a few years.</td></tr>
+                <tr><td><strong>Size of the change</strong></td><td>A 0.25 percentage point rise in the interest rate may not change anyone&rsquo;s spending.</td></tr>
+                <tr><td><strong>Cause of the problem</strong></td><td>Cutting demand helps with demand-pull inflation, not with cost-push.</td></tr>
+                <tr><td><strong>State of the economy</strong></td><td>If there is high unemployment, extra demand raises output. Near full employment, it mostly raises prices.</td></tr>
+                <tr><td><strong>How money is used</strong></td><td>Tax revenue spent on schools does more for growth than the same amount wasted.</td></tr>
+                <tr><td><strong>How others react</strong></td><td>A tariff protects jobs only if trading partners do not retaliate.</td></tr>
+                <tr><td><strong>Who is affected</strong></td><td>Free trade may help consumers but harm workers in industries that cannot compete.</td></tr>
+            </tbody>
+        </table></div>
+        <div class="tip-box warning"><strong>Two habits that waste marks</strong>Reversing your first argument (&ldquo;if demand does not rise, jobs will not rise&rdquo;) is not a new point. Nor is a conclusion that only repeats the essay: add the condition that decides it.</div>
+
+        <h2 id="plans">6. 12 essay plans to practise with</h2>
+        <p>Each question is original and in the style of Section B part (d). Try your own two-minute plan first, then open ours. An arrow (&rarr;) shows a link you would write out as a sentence.</p>
+
+        <h3 class="topic">Topic 2: The allocation of resources <a href="../igcse-economics-notes/#allocation-of-resources">Notes&nbsp;→</a></h3>
+        <details class="plan"><summary>Discuss whether or not a government should set a maximum price for rented housing. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it should</h4><ul><li>Rent is held below the equilibrium price → low-income tenants can afford a home → they have more left for food and other necessities → living standards rise and poverty falls.</li><li>Tenants have little choice because housing is a necessity → landlords could charge very high rents → a limit protects tenants from this.</li></ul></div><div class="side no"><h4>Why it should not</h4><ul><li>Rent below equilibrium → demand extends and supply contracts → a shortage → some people cannot find a home at any price.</li><li>Landlords earn less → they spend less on repairs or sell the property → fewer and poorer-quality homes in the long run.</li></ul></div></div>
+            <p><strong>It depends on</strong> how far below equilibrium the limit is, and whether the government also builds homes to fill the shortage.</p>
+            <p><strong>Conclusion:</strong> It helps people who already have a home to rent, but without extra supply it harms those still looking. Subsidising new housing may work better because it raises supply.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not a government should subsidise public transport. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it should</h4><ul><li>Subsidy lowers firms’ costs → supply rises → fares fall → more people travel by bus and train instead of by car → less pollution and congestion → lower external costs.</li><li>Lower fares help people on low incomes → they can travel to more jobs → unemployment may fall.</li></ul></div><div class="side no"><h4>Why it should not</h4><ul><li>The money has an opportunity cost → less can be spent on, for example, healthcare or education → these may bring greater benefits.</li><li>Firms receiving a subsidy face less pressure to cut costs → they may become inefficient or keep the money as profit → fares hardly fall.</li></ul></div></div>
+            <p><strong>It depends on</strong> the PED for public transport, and whether services are reliable enough for drivers to switch.</p>
+            <p><strong>Conclusion:</strong> It is worth doing in crowded cities, where the external costs of cars are high, as long as the service is good enough for people to leave their cars.</p>
+        </details>
+
+        <h3 class="topic">Topic 3: Microeconomic decision makers <a href="../igcse-economics-notes/#microeconomic-decision-makers">Notes&nbsp;→</a></h3>
+        <details class="plan"><summary>Discuss whether or not consumers are harmed when a market becomes a monopoly. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why they are harmed</h4><ul><li>There are no close substitutes → demand is more price inelastic → the firm can raise its price and still earn more revenue → consumers’ purchasing power falls.</li><li>There is no competition → less pressure to improve → quality and choice may fall.</li></ul></div><div class="side no"><h4>Why they may not be harmed</h4><ul><li>One large firm can gain economies of scale → average cost falls → it may charge less than several small firms could.</li><li>High profits can pay for research and development → new and better products → consumers benefit in the long run.</li></ul></div></div>
+            <p><strong>It depends on</strong> whether the firm passes on its lower costs, and whether the government regulates its prices.</p>
+            <p><strong>Conclusion:</strong> Consumers are usually worse off unless economies of scale are large and the monopoly is regulated, as with water supply.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not a worker will benefit from joining a trade union. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why they will</h4><ul><li>The union bargains for many workers at once → it has more power than one person → employers are more likely to agree to higher pay → the worker’s income rises.</li><li>The union can give legal advice and press for safer conditions → fewer accidents and unfair dismissals → better job security.</li></ul></div><div class="side no"><h4>Why they may not</h4><ul><li>Members pay a fee and lose pay during a strike → disposable income falls, at least for a time.</li><li>If the wage is pushed up faster than productivity → the firm’s costs rise → it may employ fewer workers or use machines → the worker could lose their job.</li></ul></div></div>
+            <p><strong>It depends on</strong> the size of the union, how easily workers can be replaced, and whether the firm is profitable enough to pay more.</p>
+            <p><strong>Conclusion:</strong> Workers with skills that are hard to replace gain most. Where the firm can easily automate, the gain in pay may cost jobs.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not a firm will benefit from growing larger. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>A larger firm buys raw materials in bulk → suppliers give a discount → average cost falls → profit per unit rises.</li><li>It can sell more products in more markets → a fall in demand for one matters less → risk is spread.</li></ul></div><div class="side no"><h4>Why it may not</h4><ul><li>More workers and more layers of management → slower and poorer communication → mistakes and delays → average cost rises (diseconomies of scale).</li><li>A large firm may lose the personal service that customers value → some move to smaller rivals → revenue falls.</li></ul></div></div>
+            <p><strong>It depends on</strong> the type of product, and how quickly and by what method the firm grows.</p>
+            <p><strong>Conclusion:</strong> Growth pays where fixed costs are high, such as car making. A hairdresser may gain little, because customers pay for personal service.</p>
+        </details>
+
+        <h3 class="topic">Topic 4: Government and the macroeconomy <a href="../igcse-economics-notes/#government-macroeconomy">Notes&nbsp;→</a></h3>
+        <details class="plan"><summary>Discuss whether or not raising the rate of interest will reduce inflation. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>Borrowing costs more → households and firms borrow and spend less → total demand falls → firms have less reason to raise prices → inflation falls.</li><li>A higher rate attracts foreign savers → demand for the currency rises → it appreciates → imports cost less → cost-push pressure eases.</li></ul></div><div class="side no"><h4>Why it may not</h4><ul><li>If inflation is cost-push, such as a rise in world oil prices → lower demand does not remove the cause → prices keep rising.</li><li>If households and firms are very confident → they keep borrowing despite the higher rate → total demand hardly changes.</li></ul></div></div>
+            <p><strong>It depends on</strong> the cause of the inflation, the size of the rise and the time allowed for it to work.</p>
+            <p><strong>Conclusion:</strong> It is likely to work against demand-pull inflation, though slowly and at the risk of higher unemployment. Against cost-push inflation, supply-side policy may be better.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not a cut in income tax will reduce unemployment. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>Disposable income rises → households spend more → total demand rises → firms raise output → they need more workers → cyclical unemployment falls.</li><li>People keep more of what they earn → working pays more compared with benefits → some unemployed people accept jobs sooner.</li></ul></div><div class="side no"><h4>Why it may not</h4><ul><li>Households may save the extra income or spend it on imports → demand for domestic output hardly changes → few jobs are created.</li><li>If unemployment is structural → people lack the skills firms want → higher demand does not make them employable.</li></ul></div></div>
+            <p><strong>It depends on</strong> the type of unemployment, consumer confidence, and who receives the tax cut.</p>
+            <p><strong>Conclusion:</strong> It is most effective against cyclical unemployment, especially if low earners, who spend most of any extra income, receive it. Structural unemployment needs training instead.</p>
+        </details>
+
+        <h3 class="topic">Topic 5: Economic development <a href="../igcse-economics-notes/#economic-development">Notes&nbsp;→</a></h3>
+        <details class="plan"><summary>Discuss whether or not an increase in population will benefit a developing country. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>A larger population can bring a larger labour force → more output can be produced → real GDP may rise.</li><li>More people → more demand for goods and services → firms expand and may gain economies of scale → more jobs.</li></ul></div><div class="side no"><h4>Why it will not</h4><ul><li>If output grows more slowly than population → real GDP per head falls → average living standards fall.</li><li>More children → more spending needed on schools and healthcare → less left for roads and other investment → development slows.</li></ul></div></div>
+            <p><strong>It depends on</strong> why the population is growing (births or immigration of workers), and whether there are enough jobs and resources.</p>
+            <p><strong>Conclusion:</strong> It is a benefit if the extra people are of working age and can find jobs. If growth comes from a high birth rate, costs come first and any gains much later.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not economic growth will reduce poverty. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>Higher output → firms need more workers → unemployment falls → more families earn an income → absolute poverty falls.</li><li>Higher incomes and spending → more tax revenue without raising tax rates → government can spend more on benefits, schools and clinics.</li></ul></div><div class="side no"><h4>Why it will not</h4><ul><li>The gains may go mainly to owners of capital and skilled workers → low earners see little change → income inequality widens → relative poverty may rise.</li><li>Growth based on new technology → machines replace unskilled workers → some people lose their jobs.</li></ul></div></div>
+            <p><strong>It depends on</strong> which industries grow, and how the government uses the extra tax revenue.</p>
+            <p><strong>Conclusion:</strong> Growth makes it easier to cut poverty but does not do so by itself. It works best when it creates jobs for unskilled workers.</p>
+        </details>
+
+        <h3 class="topic">Topic 6: International trade and globalisation <a href="../igcse-economics-notes/#international-trade">Notes&nbsp;→</a></h3>
+        <details class="plan"><summary>Discuss whether or not a government should place tariffs on imports. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it should</h4><ul><li>A tariff makes imports dearer → consumers switch to domestic goods → domestic firms sell more → jobs are protected.</li><li>New (infant) industries are shielded from large foreign rivals → they have time to grow and gain economies of scale → they may later compete without help.</li></ul></div><div class="side no"><h4>Why it should not</h4><ul><li>Consumers pay higher prices and have less choice → their purchasing power falls → living standards fall.</li><li>Other countries may retaliate with their own tariffs → exports fall → jobs are lost in export industries.</li></ul></div></div>
+            <p><strong>It depends on</strong> whether good domestic substitutes exist, how long the tariff lasts, and how trading partners react.</p>
+            <p><strong>Conclusion:</strong> A temporary tariff for a promising new industry can be justified. A permanent one is more likely to protect inefficient firms at consumers’ expense.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not a country will benefit when multinational companies (MNCs) set up there. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>MNCs build factories and hire local workers → employment and incomes rise → spending rises → living standards improve.</li><li>They bring new technology and train staff → productivity rises → local firms may copy these methods → economic growth.</li></ul></div><div class="side no"><h4>Why it may not</h4><ul><li>Profits may be sent back to the home country → less is reinvested locally → the gain in income is smaller than it looks.</li><li>Large MNCs may drive small local firms out of business, or use up natural resources and pollute → jobs are lost and external costs rise.</li></ul></div></div>
+            <p><strong>It depends on</strong> the type of jobs created, the tax the MNC pays, and how strong the country’s laws are.</p>
+            <p><strong>Conclusion:</strong> The country is likely to gain if the MNC hires and trains local people and pays its taxes. Weak regulation makes the costs more likely.</p>
+        </details>
+        <details class="plan"><summary>Discuss whether or not a depreciation of its currency will improve a country’s current account balance. <span class="mk">[8]</span></summary>
+            <div class="sides"><div class="side yes"><h4>Why it will</h4><ul><li>Export prices fall in foreign currency → foreign buyers demand more → if demand is price elastic, export revenue rises.</li><li>Import prices rise in the home currency → consumers switch to domestic goods → spending on imports falls if demand is price elastic.</li></ul></div><div class="side no"><h4>Why it may not</h4><ul><li>If the country must import fuel, food or raw materials, demand is price inelastic → it buys nearly as much at higher prices → import spending rises.</li><li>Dearer imported raw materials → firms’ costs rise → export prices rise → some of the advantage is lost.</li></ul></div></div>
+            <p><strong>It depends on</strong> the PED for its exports and imports, and whether its firms have spare capacity to produce more.</p>
+            <p><strong>Conclusion:</strong> It is more likely to work in the long run, once buyers find substitutes and firms expand. In the short run the balance may even get worse.</p>
+        </details>
+
+        <p class="sub">Topic 1 (the basic economic problem) is short, so it is more useful as a tool than as an essay topic: opportunity cost is a good argument against almost any government spending.</p>
+
+        <h2 id="checklist">7. Two-minute check before you move on</h2>
+        <ul class="ticks">
+            <li>I answered the command word: <em>analyse</em> is one direction, <em>discuss</em> is both.</li>
+            <li>Every paragraph has at least three links, not one statement.</li>
+            <li>I used economic terms: <em>disposable income</em>, not &ldquo;money&rdquo;; <em>demand contracts</em>, not &ldquo;people stop buying&rdquo;.</li>
+            <li>My second side has its own reasons.</li>
+            <li>My conclusion gives a judgement and what it depends on.</li>
+            <li>In Section A, I used facts or figures from the information given.</li>
+        </ul>
+        <div class="tip-box"><strong>Want your answer marked?</strong>Practise with <a href="../igcse-economics-past-papers/#pp-unit1">real Paper 2 questions and model answers</a>, or <a href="../../marking/">send Paula an essay to mark</a> and see exactly where the marks were won and lost.</div>
+
+        <div class="related">
+            <h2>Keep going</h2>
+            <div class="related-grid">
+                <a class="related-card" href="../igcse-economics-notes/">
+                    <span class="tag">Economics</span>
+                    <h3>IGCSE Economics Notes</h3>
+                </a>
+                <a class="related-card" href="../igcse-economics-past-papers/">
+                    <span class="tag">Economics</span>
+                    <h3>Economics past papers by topic</h3>
+                </a>
+                <a class="related-card" href="../../marking/">
+                    <span class="tag">Marking</span>
+                    <h3>Get an essay marked</h3>
+                </a>
+            </div>
         </div>
     </article>
 
@@ -300,7 +639,7 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
         "@context": "https://schema.org",
         "@type": "LearningResource",
         "name": "IGCSE Economics Essay Structure Guide",
-        "description": "How to structure your IGCSE Economics essays for maximum marks, with paragraph frameworks and example plans.",
+        "description": "How to structure IGCSE Economics (0455) Paper 2 answers: paragraph frames, one essay shown at three levels, evaluation ideas and 12 essay plans.",
         "educationalLevel": "IGCSE",
         "about": { "@type": "Thing", "name": "Economics" },
         "author": { "@type": "Person", "name": "Paula" },
