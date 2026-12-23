@@ -32,6 +32,7 @@ GUIDES = [
     ("Physics", "igcse-physics-formula-sheet"),
     ("Economics", "igcse-economics-essay-structure-guide"),
     ("Chemistry", "igcse-chemistry-multiple-choice"),
+    ("Biology", "igcse-biology-multiple-choice"),
 ]
 
 

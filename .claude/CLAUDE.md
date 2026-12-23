@@ -179,6 +179,9 @@ it sets how to plan, split the work into steps, check the result in a browser an
     marking saved in localStorage `pt-mcq:chemistry`, timed test (40 questions, 45 min, topic weights in `WEIGHTS`; each topic needs at
     least that many Core questions), print = questions then answers. No real Cambridge MCQs are quoted. Letters are balanced A–D
     and numerical options run in ascending order, as in the real papers. If the count changes, update the hub card and both Chemistry sidebar boxes.
+  - `resources/igcse-biology-multiple-choice/` (Dec 2026, same build, markup and rules as the Chemistry one; its CSS and JS are copies, so change
+    both together): 183 original MCQs for 0610 Papers 1/2 (129 Core, 54 Supplement), 6–12 per topic in all 21 topics, scores in
+    `pt-mcq:biology`. Past papers link in "Keep going" → notes `#pp-unit1`. Count also appears on the hub card and the Biology sidebar box.
   - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,
     and the hub's "A Level" filter button is removed. Put all three back when it is written.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;
