@@ -368,6 +368,21 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
   .content h2 { margin-top: 44px; }
   .price-card, .form-card, .compare-card { padding: 22px; border-radius: 22px; }
 }
+/* Shapes: the corner says what a box is for. Keep this block last in the layer so it wins.
+   Sharp = something to read. One curved corner = a card that takes you somewhere. Rounded = something to press, or a friendly tip. */
+.main .card, .structure-card, .example-block, .model-task, .convention-item, .table-wrap, .diagram, .model-text, .model-annotation, .formula-box,
+.background-note, .mistake-box, .content table, .content blockquote, .worked-example, .worked-example .question, .content .step, .form-card,
+.content .mcq, .result, .mock, .fx, .qs > li, .frame, .lvl, .side, .moves li, .fin, .sidebar, .subnav-flyout { border-radius: 0; }
+.nav-item, .subnav-item, .nav-item .nav-icon, .step-num, .tile b { border-radius: 0; }
+.tag, .related-card .tag, .key-term, .form-badge, .section-header .form-badge, .hero-note, .model-score, .syl-tag, .s-tag, .soon-tag { border-radius: 0; }
+.cards-grid .card, .related-card, .tile, .js .deck, .js .deck h3 a::after, .price-card, .compare-card { border-radius: 0 0 28px 0; }
+.pp-link-box, .side-link, .pdf-promo { border-radius: 0 0 20px 0; }
+.content .flip { border-radius: 0 0 56px 0; }
+.cta-section { border-radius: 0 0 88px 0; }
+.tip-box, .content .tip-box, .checklist { border-radius: 20px; }
+.tip-box { border: 1px solid #c9dcf7; }
+@media (max-width: 768px) { .cta-section { border-radius: 0 0 56px 0; } }
+/* end shapes */
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 }
 /* <<< hub-style layer */

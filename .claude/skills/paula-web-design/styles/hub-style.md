@@ -1,7 +1,7 @@
 # Style: hub
 
 The look of the portfolio hub, applied to all three sites in November 2026. Friendly and modern: light grey-blue
-page, white rounded cards, one dark navy accent panel per page, bold tight headings, small monospace labels.
+page, white cards with a mix of sharp and curved corners, one dark navy accent panel per page, bold tight headings, small monospace labels.
 `hub-style.css` is the complete stylesheet of the tutor homepage in this style; start from it.
 
 ## Tokens
@@ -27,8 +27,12 @@ Type: h1 `clamp(40px, 6–7vw, 68–80px)`, weight 700, letter-spacing `-.035em`
 `clamp(28px, 3.6vw, 40px)`, weight 700, `-.025em`. Body 16px (lead 19px), line-height 1.6. Mono labels 12–12.5px,
 uppercase, letter-spacing `.08em`.
 
-Radius: buttons 12px (small 10px), chips and inputs 12–14px, strip 16px, fact cards 20px, feature cards 28px, big
-panels 32px, pills 999px. Layout: `.wrap` max-width 1120px with 24px side padding; sections have 88px top padding
+Corners (owner asked for variety, Dec 2026: don't round every box). The corner says what a box is for:
+**sharp (0)** = something to read (facts, tables, diagrams, worked examples, questions, forms, tags, dark panels, photos);
+**one curved corner, bottom right** = a card that takes you somewhere (small 20–28px, large 56px, closing panel 88px);
+**rounded** = something to press (buttons 10–12px, filter pills, inputs, answer options) or a friendly tip/checklist (20px).
+Reviews are speech bubbles (`20px 20px 20px 0`). On inner pages these rules are the "Shapes" block at the end of
+`hub-pages-layer.css`; add any new box class there. Layout: `.wrap` max-width 1120px with 24px side padding; sections have 88px top padding
 (64px on phones).
 
 ## Components
@@ -40,17 +44,17 @@ panels 32px, pills 999px. Layout: `.wrap` max-width 1120px with 24px side paddin
   Under 860px the links collapse behind a Menu button (tutor site) or hide, leaving the brand and button.
 - **Hero**: two columns (1.15fr / .85fr). Left: eyebrow pill with a green dot, h1 with one phrase in a gradient
   (`.g1` blue for teaching, `.g2` green for SEO), lead paragraph, primary + ghost buttons, optional stat row.
-  Right: square photo in a white padded frame (28px radius) with two floating chips (`.chip-a` top left,
+  Right: square photo in a white padded frame (one curved corner) with two floating chips (`.chip-a` top left,
   `.chip-b` bottom right), each a bold figure over a short caption. On phones the photo goes above the text and
   the chips move to the frame's edges.
-- **Strip**: white 16px-radius bar of mono labels under the hero (tools, exam boards).
+- **Strip**: white sharp-cornered bar of mono labels under the hero (tools, exam boards).
 - **Section head**: mono kicker, h2, and an optional short paragraph on the right.
-- **Fact cards** (`.fact`): white, 20px radius, mono number `01`, h3, short text or a bulleted list. Grids of 3 or 4.
+- **Fact cards** (`.fact`): white, sharp corners, mono number `01`, h3, short text or a bulleted list. Grids of 3 or 4.
   A tinted `.fact-cta` card can close a grid with a button.
-- **Feature cards** (`.card`): 28px radius, shadow, mono tag, large h3; `.card-dark` is the navy version with an
+- **Feature cards** (`.card`): one curved corner (56px), shadow, mono tag, large h3; `.card-dark` is the navy version with an
   arrow tile. Whole card is a link when it leads somewhere; it lifts 4px on hover.
-- **Dark panel** (`.results`): navy 32px-radius block for proof (wins list plus image grid). One per page.
-- **Contact panel** (`.contact`): navy-to-green diagonal gradient, 32px radius; heading and text on the left,
+- **Dark panel** (`.results`): navy sharp-cornered block for proof (wins list plus image grid). One per page.
+- **Contact panel** (`.contact`): navy-to-green diagonal gradient, one curved corner (88px); heading and text on the left,
   translucent link rows or a white form card on the right. Always the last block before the footer.
 - **Footer**: one quiet line, copyright left and cross-links to the other sites right.
 
