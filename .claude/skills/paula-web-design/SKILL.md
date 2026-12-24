@@ -4,7 +4,7 @@ description: >-
   Design or redesign web pages for Paula's sites (the portfolio hub, the SEO portfolio, the tutor site and its notes,
   marking and shop pages) in one of her saved visual styles. Use this whenever Paula asks to design, redesign, restyle,
   refresh or "make it match" a page or site, to build a new page that should look like her other sites, or to add a
-  new saved style. Currently one style is saved: "hub" (bold DM Sans headings, soft gradient backdrop, large rounded
+  new saved style. Currently one style is saved: "hub" (bold DM Sans headings, soft gradient backdrop, large
   cards, floating stat chips), used on all three live sites.
 ---
 
