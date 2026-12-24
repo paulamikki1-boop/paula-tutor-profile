@@ -481,6 +481,19 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <section class="cards-section">
         <div class="cards-grid" id="cards-grid">
 
+            <a class="card" href="../resources/igcse-flashcards/" data-subject="All subjects" data-level="IGCSE">
+                <div class="card-tags">
+                    <span class="tag tag-subject">All subjects</span>
+                    <span class="tag tag-level">IGCSE</span>
+                </div>
+                <h2>IGCSE Flashcards</h2>
+                <p class="card-desc">440 cards for Biology, Chemistry, Physics, Economics, Business and Accounting. Learn definitions, formulas and key facts by topic, with your progress saved.</p>
+                <span class="card-format">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    Read online
+                </span>
+            </a>
+
             <a class="card" href="../resources/igcse-chemistry-notes/" data-subject="Chemistry" data-level="IGCSE">
                 <div class="card-tags">
                     <span class="tag tag-subject">Chemistry</span>
@@ -613,6 +626,19 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
                 </span>
             </a>
 
+            <a class="card" href="../resources/igcse-accounting-multiple-choice/" data-subject="Accounting" data-level="IGCSE">
+                <div class="card-tags">
+                    <span class="tag tag-subject">Accounting</span>
+                    <span class="tag tag-level">IGCSE</span>
+                </div>
+                <h2>IGCSE Accounting Multiple Choice Practice</h2>
+                <p class="card-desc">84 original questions in the style of 0452 Paper 1, with instant marking and explanations. Practise by topic or take a 40-question timed test.</p>
+                <span class="card-format">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    Read online
+                </span>
+            </a>
+
             <a class="card" href="../resources/igcse-business-notes/" data-subject="Business Studies" data-level="IGCSE">
                 <div class="card-tags">
                     <span class="tag tag-subject">Business Studies</span>
@@ -633,6 +659,19 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
                 </div>
                 <h2>IGCSE Physics Notes: All 6 Topics</h2>
                 <p class="card-desc">Revision notes for the Cambridge 0625 2026&ndash;2028 syllabus: motion and forces, thermal physics, waves, electricity and magnetism, nuclear and space. Diagrams, worked calculations, an exam guide, illustrated examples and topical past papers.</p>
+                <span class="card-format">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    Read online
+                </span>
+            </a>
+
+            <a class="card" href="../resources/igcse-physics-multiple-choice/" data-subject="Physics" data-level="IGCSE">
+                <div class="card-tags">
+                    <span class="tag tag-subject">Physics</span>
+                    <span class="tag tag-level">IGCSE</span>
+                </div>
+                <h2>IGCSE Physics Multiple Choice Practice</h2>
+                <p class="card-desc">183 original questions in the style of 0625 Papers 1 and 2, with instant marking and explanations. Practise by topic or take a 40-question timed test.</p>
                 <span class="card-format">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                     Read online
@@ -704,6 +743,19 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
                 </span>
             </a>
 
+            <a class="card" href="../resources/igcse-economics-multiple-choice/" data-subject="Economics" data-level="IGCSE">
+                <div class="card-tags">
+                    <span class="tag tag-subject">Economics</span>
+                    <span class="tag tag-level">IGCSE</span>
+                </div>
+                <h2>IGCSE Economics Multiple Choice Practice</h2>
+                <p class="card-desc">106 original questions in the style of 0455 Paper 1, with instant marking and explanations. Practise by topic or take a 40-question timed test.</p>
+                <span class="card-format">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    Read online
+                </span>
+            </a>
+
             <a class="card" href="../resources/igcse-economics-essay-structure-guide/" data-subject="Economics" data-level="IGCSE">
                 <div class="card-tags">
                     <span class="tag tag-subject">Economics</span>
@@ -766,7 +818,7 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
         function applyFilters() {
             var visibleCount = 0;
             cards.forEach(function(card) {
-                var matchSubject = !filters.subject || card.getAttribute('data-subject') === filters.subject;
+                var matchSubject = !filters.subject || card.getAttribute('data-subject') === filters.subject || (card.getAttribute('data-subject') === 'All subjects' && /^(Chem|Phys|Bio|Econ|Bus|Acc)/.test(filters.subject));
                 var matchLevel = !filters.level || card.getAttribute('data-level') === filters.level;
                 var show = matchSubject && matchLevel;
                 card.style.display = show ? '' : 'none';
