@@ -46,6 +46,9 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Paper 1 practice: 84 original questions by topic, 40-question timed test (90 min)
 │   ├── igcse-flashcards/
 │   │   └── index.html                          — 440 flashcards for six subjects, by topic; progress saved in the browser
+│   ├── my-progress/
+│   │   ├── index.html                          — quiz scores and flashcards by topic, what to revise next, send to Paula or a parent
+│   │   └── data.js                             — made by tools/build-progress-data.py; re-run after changing questions or cards
 │   ├── igcse-physics-paper-6/
 │   │   └── index.html                          — Physics Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by type
 │   ├── igcse-biology-notes/
