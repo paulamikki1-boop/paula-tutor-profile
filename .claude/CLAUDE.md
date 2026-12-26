@@ -193,6 +193,11 @@ it sets how to plan, split the work into steps, check the result in a browser an
     Accounting 63). Each `section.subj#<subject>` holds `section.deck#<subject>-<notes section id>`; each card is a `div[data-c]` with `dt`/`dd`
     (`.sup` = Supplement, hidden on Core). Don't change `data-c`: saved progress (`pt-cards`) uses it. Links: `#physics`, `#physics-forces`,
     `#physics-all`. Counts also on the hub card (data-subject "All subjects", shown under all six filters) and in each notes sidebar box.
+  - `resources/my-progress/` (Dec 2026, owner asked): reads the saved quiz (`pt-mcq:<subject>`) and flashcard (`pt-cards`) results in the student's
+    browser and shows, per subject (`#chemistry` etc.), totals, "Revise next" (max 3), every topic with a Strong / In progress / Needs work /
+    Not started label, and an editable WhatsApp report ("Send to Paula" / "Send to a parent" / Copy). Saves nothing itself. Question and card
+    ids come from `data.js`: **after adding or changing quiz questions or flashcards run** `python3 tools/build-progress-data.py`. Economics quiz topics
+    are grouped into the 6 flashcard topics by `GROUP` in that script. Linked from the hub, the five quiz pages and the flashcards (`p.mine`).
   - Notes additions, Dec 2026: Economics Topic 4 got 9 SVGs and Accounting 10 (at least one in Topics 1–6); 13 Chemistry and 12 Physics worked
     examples; 8 "Weigh it up" h4 boxes in Business, most with a "Judgement in action" example.
   - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,

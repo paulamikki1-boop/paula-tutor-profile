@@ -221,6 +221,8 @@
             .clock { gap: 12px; padding-left: 14px; } .result { padding: 20px 16px; }
             .content .bar .score { width: 100%; }
         }
+        .mine a { color: #2563eb; font-weight: 600; text-decoration: none; } .in-test .mine, .in-study .mine { display: none; }
+        @media print { .mine { display: none; } }
         @media print {
             @page { size: A4; margin: 14mm; }
             .content, .content h1, .content h2, .content h3 { font-family: 'DM Sans', Arial, sans-serif; }
@@ -474,6 +476,8 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
             </div>
             <div class="tip-box"><strong>How to get more marks on this paper</strong>Answer every question: there is no penalty for a wrong answer. Cover the options and think of your own answer first. If you are stuck, cross out the options you know are wrong, choose, and move on. You have just over two minutes for each question. You may use a calculator, and the calculation questions are quicker if you write down your working.</div>
         </div>
+
+        <p class="mine"><a href="../my-progress/#accounting">See my progress and what to revise next &rarr;</a></p>
 
         <p class="back"><a href="#top">&larr; All topics</a></p>
 

@@ -188,6 +188,8 @@
         @media (max-width: 860px) { .tabs { grid-template-columns: repeat(3, 1fr); } .js .decks { grid-template-columns: 1fr; gap: 8px; } }
         @media (max-width: 480px) { .tabs a { padding: 10px; } .tabs b { font-size: 14.5px; } .txt { font-size: 21px; } .flip.a .txt { font-size: 18.5px; } }
         @media (hover: none) { .content .keys { display: none; } }
+        .mine a { color: #2563eb; font-weight: 600; text-decoration: none; } .in-test .mine, .in-study .mine { display: none; }
+        @media print { .mine { display: none; } }
         @media print {
             @page { size: A4; margin: 14mm; }
             .content, .content h2, .content h3 { font-family: 'DM Sans', Arial, sans-serif; }
@@ -428,6 +430,7 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
     <article class="content">
 <h1>IGCSE Flashcards</h1>
         <p class="intro">440 cards for six subjects: definitions, formulas, tests and facts to know by heart. Say your answer out loud before you turn the card. Your progress is saved on this device.</p>
+        <p class="mine"><a href="../my-progress/">See my progress and what to revise next &rarr;</a></p>
         <noscript><p class="tip-box">Turn on JavaScript to flip the cards. All the questions and answers are listed below.</p></noscript>
         <nav class="tabs" aria-label="Subjects"><a href="#biology" data-s="biology"><b>Biology</b><small>104 cards</small></a><a href="#chemistry" data-s="chemistry"><b>Chemistry</b><small>78 cards</small></a><a href="#physics" data-s="physics"><b>Physics</b><small>90 cards</small></a><a href="#economics" data-s="economics"><b>Economics</b><small>50 cards</small></a><a href="#business" data-s="business"><b>Business</b><small>55 cards</small></a><a href="#accounting" data-s="accounting"><b>Accounting</b><small>63 cards</small></a></nav>
 
