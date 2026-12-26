@@ -17,6 +17,7 @@ PAGES = [
     ("Chemistry", "igcse-chemistry-past-papers"),
     ("Chemistry", "igcse-chemistry-paper-6"),
     ("Physics", "igcse-physics-notes"),
+    ("Maths", "igcse-maths-notes"),
     ("Physics", "igcse-physics-past-papers"),
     ("Physics", "igcse-physics-paper-6"),
     ("Economics", "igcse-economics-notes"),
