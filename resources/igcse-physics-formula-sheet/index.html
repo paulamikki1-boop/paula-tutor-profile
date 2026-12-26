@@ -400,6 +400,26 @@ body { font-family: var(--sans); background: var(--page); color: var(--ink); -we
 .tip-box { border: 1px solid #c9dcf7; }
 @media (max-width: 768px) { .cta-section { border-radius: 0 0 56px 0; } }
 /* end shapes */
+/* Alignment: one centred 780px column; text and boxes share both edges; anything narrower than the column sits in the middle.
+   Rows of small boxes are flex so that a part-filled last row is centred, not left hanging. */
+.main { max-width: 860px; margin: 0 auto; }
+.main p, .main ul, .main ol, .section-header .purpose, .content p, .content ul, .content ol, .content li, .content .intro { max-width: none; }
+.content { max-width: 828px; }
+.diagram, .content .stem table, .stem .fig { margin-left: auto; margin-right: auto; }
+.diagram figcaption { text-align: center; }
+.mnemonic { justify-content: center; }
+.steps { grid-template-columns: repeat(2, 1fr); }
+.conventions, .tiles, .js .decks, .cards-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.conventions > *, .tiles > *, .js .decks > * { flex: 0 1 calc((100% - 24px) / 3); min-width: 0; }
+.conventions > :nth-child(1):nth-last-child(4), .conventions > :nth-child(1):nth-last-child(4) ~ *, .conventions > :nth-child(1):nth-last-child(2), .conventions > :nth-child(1):nth-last-child(2) ~ * { flex-basis: calc((100% - 12px) / 2); }
+.cards-grid .card { flex: 0 1 calc((100% - 40px) / 3); min-width: 0; }
+@media (max-width: 1010px) { .cards-grid .card { flex-basis: calc((100% - 20px) / 2); } }
+@media (max-width: 860px) { .js .decks > * { flex-basis: 100%; } }
+@media (max-width: 768px) { .main { max-width: 100%; } .conventions > * { flex-basis: calc((100% - 12px) / 2); } }
+@media (max-width: 760px) { .tiles > * { flex-basis: 100%; } }
+@media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+@media (max-width: 680px) { .cards-grid .card { flex-basis: 100%; } }
+/* end alignment */
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 }
 /* <<< hub-style layer */

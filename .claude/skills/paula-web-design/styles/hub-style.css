@@ -123,8 +123,9 @@ a.subject-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); b
 
 /* Results */
 .results { background: var(--navy); border-radius: 0; padding: 40px; color: #b9c6da; }
-.wins { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; margin-bottom: 28px; }
-.wins li { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 0; padding: 14px 16px; font-size: 15px; line-height: 1.45; }
+.wins { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 28px; }
+.wins li { flex: 0 1 calc((100% - 20px) / 3); background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 0; padding: 14px 16px; font-size: 15px; line-height: 1.45; }
+@media (max-width: 860px) { .wins li { flex-basis: 100%; } }
 .wins strong { display: block; font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: #8fbdf0; font-weight: 500; margin-bottom: 2px; }
 .photos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .photo-item { background: #fff; border-radius: 0; overflow: hidden; cursor: zoom-in; transition: transform .2s; }

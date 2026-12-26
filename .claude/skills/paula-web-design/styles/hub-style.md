@@ -32,7 +32,11 @@ Corners (owner asked for variety, Dec 2026: don't round every box). The corner s
 **one curved corner, bottom right** = a card that takes you somewhere (small 20–28px, large 56px, closing panel 88px);
 **rounded** = something to press (buttons 10–12px, filter pills, inputs, answer options) or a friendly tip/checklist (20px).
 Reviews are speech bubbles (`20px 20px 20px 0`). On inner pages these rules are the "Shapes" block at the end of
-`hub-pages-layer.css`; add any new box class there. Layout: `.wrap` max-width 1120px with 24px side padding; sections have 88px top padding
+`hub-pages-layer.css`; add any new box class there. 
+Alignment (owner asked, Dec 2026: no boxes hanging on the left): inner pages use one centred 780px column where text and
+boxes share both edges; narrower things (diagrams, small tables) are centred; a part-filled last row of cards is centred,
+four small boxes go 2 × 2. Rules are the "Alignment" block in `hub-pages-layer.css`. Body text stays left-aligned.
+Layout: `.wrap` max-width 1120px with 24px side padding; sections have 88px top padding
 (64px on phones).
 
 ## Components
