@@ -208,8 +208,17 @@ it sets how to plan, split the work into steps, check the result in a browser an
     are grouped into the 6 flashcard topics by `GROUP` in that script. Linked from the hub, the five quiz pages and the flashcards (`p.mine`).
   - Notes additions, Dec 2026: Economics Topic 4 got 9 SVGs and Accounting 10 (at least one in Topics 1–6); 13 Chemistry and 12 Physics worked
     examples; 8 "Weigh it up" h4 boxes in Business, most with a "Judgement in action" example.
-  - `resources/a-level-biology-key-definitions/` is an empty stub, **hidden** (owner agreed Dec 2026): noindex, off the hub and sitemap,
-    and the hub's "A Level" filter button is removed. Put all three back when it is written.
+  - **A Level notes** (Cambridge International, owner asked Dec 2026; four stages: 1 AS Biology, 2 AS Chemistry 9701, 3 A2 Biology, 4 A2 Chemistry; AS and A2 on
+    separate pages; show the owner after each stage. No past papers, quizzes or flashcards yet). Hub cards use data-level "A Level"; its filter button is back.
+    - `resources/as-biology-notes/` (stage 1, Dec 2026; **9700**, labelled exams 2025–2030: the 2025–2027 and 2028–2030 syllabuses, both version 2, have the same
+      learning outcomes and papers). `#exam-guide` (P1 1h15 40 MCQ 31%, P2 1h15 60 marks 46%, P3 2h 40 marks 23% of AS; 17 command words; Paper 3 practical and
+      maths skills), then 11 topics in syllabus order: `#cell-structure`, `#biological-molecules`, `#enzymes`, `#membranes-transport`, `#mitotic-cell-cycle`,
+      `#nucleic-acids`, `#transport-plants`, `#transport-mammals`, `#gas-exchange`, `#infectious-diseases`, `#immunity`. h3 ids `st-<section>-<n>`, numbered as the
+      syllabus (1.1, 1.2 …). 91 original SVG figures (≤ 430 wide), 26 worked examples, 81 practice questions, a checklist per topic. Same CSS/JS and markup as the Maths notes
+      (`.m`, `.fr`, `details` answers); marks shown with `.mk`. Statistics (chi-squared, t-test, SD) belong to A2 and are left out on purpose. Independently reviewed
+      against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
+    - `resources/a-level-biology-key-definitions/` (written Dec 2026, was a hidden stub): 148 original AS definitions, one `div.fx` each inside `h2 id` = the notes
+      section id; "Hide definitions" / "Hide terms" self-test, print layout. If the count changes, update the intro, meta description, hub card and DEPLOY.md. Add A2 terms in stage 3.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;
   questions RM10–20 / essays RM20–40 (Business/Econ/English); 48-hour turnaround; form opens WhatsApp prefilled.
   Accounting not yet listed (owner to decide). Economics model answers have "Get it marked" links that prefill the form.

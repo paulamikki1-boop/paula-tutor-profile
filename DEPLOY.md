@@ -55,10 +55,12 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Physics Paper 6 (Alternative to Practical): revision notes, a full real practice paper, real questions by type
 │   ├── igcse-biology-notes/
 │   │   └── index.html                          — Full resource page (all 21 topics, sidebar-navigated)
+│   ├── as-biology-notes/
+│   │   └── index.html                          — Full resource page (Cambridge 9700 AS Level, 11 topics, exam guide with Paper 3 and maths skills)
 │   ├── igcse-english-writing-forms/
 │   │   └── index.html                          — Full resource page (sidebar-navigated notes)
 │   ├── a-level-biology-key-definitions/
-│   │   └── index.html                          — Hidden stub (noindex; not on the hub or in the sitemap until written)
+│   │   └── index.html                          — 148 AS definitions by topic (9700), hide terms or definitions to self-test, print
 │   ├── igcse-physics-formula-sheet/
 │   │   └── index.html                          — Formula sheet: 55 formulas, Core filter, self-test, print, practice
 │   └── igcse-economics-essay-structure-guide/
