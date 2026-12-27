@@ -166,6 +166,14 @@ it sets how to plan, split the work into steps, check the result in a browser an
     Real 0625 Paper 4 (41/42/43) questions 2020–2025, verbatim + cited, original answers, 50 SVG diagrams (41 added Nov 2026,
     reviewed); parts on content dropped from the 2026–2028 syllabus (logic gates etc.) skipped. A few papers say take g = 10 N/kg
     and their answers follow that. No "Get it marked" links (marking page only offers full-paper marking for Physics).
+  - `resources/igcse-maths-notes/` (Dec 2026, owner chose 0580; labelled exams 2025–2030: the 2028–2030 content is the same as 2025–2027). Core and
+    Extended on one page: Extended-only material has `key-term` "Extended", everything else is for both. `#exam-guide` (P1/P3 Core 1h30 80 marks,
+    P2/P4 Extended 2h 100 marks, 50% each; P1/P2 non-calculator; no multiple-choice papers; 13 command words), `#formulas` (given / not given),
+    then 34 topic sections from `#number-sets` (1.1–1.3) to `#cumulative-histograms` (9.6–9.7). 153 original worked examples, 75 original SVG
+    figures (≤ 380 wide), 148 "Try these" questions with answers in `details`. Independently reviewed
+    against the syllabus (box-and-whisker plots were removed from 0580 in 2025: do not add them). Markup: `.m` maths text, `.fr` stacked fraction, `.rt` root, `.cv` column
+    vector, `.ov` vector arrow, `.h` visually hidden text so search reads "3 / 4". h3 ids `st-<section>-<n>`. No past papers,
+    flashcards or My Progress link yet. Built from fragments outside the repo; edit the page HTML directly now.
   - Short guides (single article pages, no sidebar; indexed for search through `GUIDES` in `tools/build-search-index.py`, by `h2 id`):
     - `resources/igcse-physics-formula-sheet/` (Dec 2026): 55 formulas (23 Core, 32 Supplement) taken from Key Equations in the Physics
       notes, so change both together; Core/Extended filter, "Test yourself" hides formulas, print layout, 14 original practice questions.
@@ -289,5 +297,5 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   page on cambridgeinternational.org (link "2026-2028 syllabus" → `/Images/<id>-2026-2028-syllabus.pdf`).
 - Business notes now follow 0264 (P1 4×20: 2/4/6/8; P2 case 4×20: 8/12). No real 0264 papers exist yet (first exams 2027);
   when they appear, past-paper sections could add them. Owner's sample questions were OxfordAQA 9225 style; model answers use original cases.
-- Possible next: Physics PDFs, Maths notes, Business PDFs, Economics detailed PDFs, custom domain
+- Possible next: Maths practice quiz and flashcards feeding My Progress (promised next), mock papers, Physics PDFs, Business PDFs, Economics detailed PDFs, custom domain
   (Cloudflare Pages or Netlify), Accounting on the marking page, store name (top picks: "Notes by Paula", "A* Starts Here").
