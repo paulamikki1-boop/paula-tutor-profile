@@ -18,6 +18,7 @@ PAGES = [
     ("Chemistry", "igcse-chemistry-paper-6"),
     ("Physics", "igcse-physics-notes"),
     ("Maths", "igcse-maths-notes"),
+    ("A Level Biology", "as-biology-notes"),
     ("Physics", "igcse-physics-past-papers"),
     ("Physics", "igcse-physics-paper-6"),
     ("Economics", "igcse-economics-notes"),
@@ -30,6 +31,7 @@ PAGES = [
 
 # short guides: one <article class="content">, split at each <h2 id="...">
 GUIDES = [
+    ("A Level Biology", "a-level-biology-key-definitions"),
     ("Physics", "igcse-physics-formula-sheet"),
     ("Economics", "igcse-economics-essay-structure-guide"),
     ("Chemistry", "igcse-chemistry-multiple-choice"),
