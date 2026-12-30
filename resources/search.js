@@ -114,6 +114,7 @@
     var subject = { 'igcse-biology-notes': 'Biology', 'igcse-chemistry-notes': 'Chemistry', 'igcse-economics-notes': 'Economics',
                     'igcse-accounting-notes': 'Accounting', 'igcse-business-notes': 'Business',
                     'igcse-english-writing-forms': 'English', 'as-biology-notes': 'A Level Biology',
+                    'a2-biology-notes': 'A Level Biology',
                     'as-chemistry-notes': 'A Level Chemistry' }[location.pathname.split('/').filter(Boolean).slice(-1)[0]];
     var wrap = document.createElement('div');
     wrap.className = 'sr-wrap';
