@@ -224,8 +224,13 @@ it sets how to plan, split the work into steps, check the result in a browser an
       `#polymerisation`, `#organic-synthesis`, `#analytical-techniques`. 81 original SVG figures (≤ 430 wide), 82 worked examples, 163 practice questions, a checklist per topic.
       Same markup as the Biology page plus `.nuc` (mass number over atomic number). Values follow the syllabus Data section (bond energies, electronegativities). Independently
       reviewed against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
-    - `resources/a-level-biology-key-definitions/` (written Dec 2026, was a hidden stub): 148 original AS definitions, one `div.fx` each inside `h2 id` = the notes
-      section id; "Hide definitions" / "Hide terms" self-test, print layout. If the count changes, update the intro, meta description, hub card and DEPLOY.md. Add A2 terms in stage 3.
+    - `resources/a2-biology-notes/` (stage 3, Dec 2026; **9700**, labelled exams 2025–2030). `#exam-guide` (P4 2h 100 marks 38.5% of A Level, P5 1h15 30 marks 11.5%; planning,
+      analysis and evaluation skills), `#statistics` (SD, SE, 95% CI, error bars, choosing a test; degrees of freedom are not given in the exam), then 8 topics in syllabus order:
+      `#energy-respiration`, `#photosynthesis`, `#homeostasis`, `#control-coordination`, `#inheritance`, `#selection-evolution`, `#classification-biodiversity`, `#genetic-technology`
+      (12–19). 76 original SVG figures (≤ 430 wide), 34 worked examples, 80 practice questions, a checklist per topic. Same markup as the AS page plus `.bar` (x̄). Independently
+      reviewed against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
+    - `resources/a-level-biology-key-definitions/` (written Dec 2026, was a hidden stub): 303 original AS and A2 definitions, one `div.fx` each inside `h2 id` = the notes
+      section id; "Hide definitions" / "Hide terms" self-test, print layout. If the count changes, update the intro, meta description, hub card and DEPLOY.md.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;
   questions RM10–20 / essays RM20–40 (Business/Econ/English); 48-hour turnaround; form opens WhatsApp prefilled.
   Accounting not yet listed (owner to decide). Economics model answers have "Get it marked" links that prefill the form.

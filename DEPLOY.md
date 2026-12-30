@@ -57,12 +57,14 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Full resource page (all 21 topics, sidebar-navigated)
 │   ├── as-biology-notes/
 │   │   └── index.html                          — Full resource page (Cambridge 9700 AS Level, 11 topics, exam guide with Paper 3 and maths skills)
+│   ├── a2-biology-notes/
+│   │   └── index.html                          — Full resource page (Cambridge 9700 A2, topics 12–19, exam guide for Papers 4 and 5, statistics)
 │   ├── as-chemistry-notes/
 │   │   └── index.html                          — Full resource page (Cambridge 9701 AS Level, 22 topics, exam guide with Paper 3 and maths skills)
 │   ├── igcse-english-writing-forms/
 │   │   └── index.html                          — Full resource page (sidebar-navigated notes)
 │   ├── a-level-biology-key-definitions/
-│   │   └── index.html                          — 148 AS definitions by topic (9700), hide terms or definitions to self-test, print
+│   │   └── index.html                          — 303 AS and A2 definitions by topic (9700), hide terms or definitions to self-test, print
 │   ├── igcse-physics-formula-sheet/
 │   │   └── index.html                          — Formula sheet: 55 formulas, Core filter, self-test, print, practice
 │   └── igcse-economics-essay-structure-guide/
