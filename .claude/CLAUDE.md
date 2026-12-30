@@ -229,6 +229,11 @@ it sets how to plan, split the work into steps, check the result in a browser an
       `#energy-respiration`, `#photosynthesis`, `#homeostasis`, `#control-coordination`, `#inheritance`, `#selection-evolution`, `#classification-biodiversity`, `#genetic-technology`
       (12–19). 76 original SVG figures (≤ 430 wide), 34 worked examples, 80 practice questions, a checklist per topic. Same markup as the AS page plus `.bar` (x̄). Independently
       reviewed against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
+    - `resources/a2-chemistry-notes/` (stage 4, Dec 2026; **9701**, labelled exams 2025–2030). `#exam-guide` (P4 2h 100 marks 38.5% of A Level, P5 1h15 30 marks 11.5%; 22 command words;
+      planning, data and evaluation skills with a model plan), then 15 topics in syllabus order (23–37): `#energetics-entropy`, `#electrochemistry`, `#equilibria`, `#reaction-kinetics`,
+      `#group-2`, `#transition-elements`, `#organic-introduction`, `#arenes`, `#halogen-compounds`, `#hydroxy-compounds`, `#carboxylic-acids`, `#nitrogen-compounds`, `#polymerisation`,
+      `#organic-synthesis`, `#analytical-techniques`. 79 original SVG figures (≤ 430 wide), 76 worked examples, 87 practice questions, a checklist per topic. Same markup as the AS page.
+      E° values, NMR shifts and other data follow the syllabus Data section. Independently reviewed against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
     - `resources/a-level-biology-key-definitions/` (written Dec 2026, was a hidden stub): 303 original AS and A2 definitions, one `div.fx` each inside `h2 id` = the notes
       section id; "Hide definitions" / "Hide terms" self-test, print layout. If the count changes, update the intro, meta description, hub card and DEPLOY.md.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;

@@ -21,6 +21,7 @@ PAGES = [
     ("A Level Biology", "as-biology-notes"),
     ("A Level Biology", "a2-biology-notes"),
     ("A Level Chemistry", "as-chemistry-notes"),
+    ("A Level Chemistry", "a2-chemistry-notes"),
     ("Physics", "igcse-physics-past-papers"),
     ("Physics", "igcse-physics-paper-6"),
     ("Economics", "igcse-economics-notes"),
