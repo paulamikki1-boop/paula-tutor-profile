@@ -61,6 +61,8 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Full resource page (Cambridge 9700 A2, topics 12–19, exam guide for Papers 4 and 5, statistics)
 │   ├── as-chemistry-notes/
 │   │   └── index.html                          — Full resource page (Cambridge 9701 AS Level, 22 topics, exam guide with Paper 3 and maths skills)
+│   ├── a2-chemistry-notes/
+│   │   └── index.html                          — Full resource page (Cambridge 9701 A2, topics 23–37, exam guide for Papers 4 and 5)
 │   ├── igcse-english-writing-forms/
 │   │   └── index.html                          — Full resource page (sidebar-navigated notes)
 │   ├── a-level-biology-key-definitions/
