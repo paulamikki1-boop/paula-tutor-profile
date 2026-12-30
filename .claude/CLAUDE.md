@@ -217,6 +217,13 @@ it sets how to plan, split the work into steps, check the result in a browser an
       syllabus (1.1, 1.2 …). 91 original SVG figures (≤ 430 wide), 26 worked examples, 81 practice questions, a checklist per topic. Same CSS/JS and markup as the Maths notes
       (`.m`, `.fr`, `details` answers); marks shown with `.mk`. Statistics (chi-squared, t-test, SD) belong to A2 and are left out on purpose. Independently reviewed
       against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
+    - `resources/as-chemistry-notes/` (stage 2, Dec 2026; **9701**, labelled exams 2025–2030: both syllabuses have the same content). `#exam-guide` (same papers
+      and shares as Biology; 22 command words; Paper 3 with the printed qualitative-analysis tables), then 22 topics in syllabus order: `#atomic-structure`, `#stoichiometry`,
+      `#chemical-bonding`, `#states-of-matter`, `#chemical-energetics`, `#electrochemistry`, `#equilibria`, `#reaction-kinetics`, `#periodic-table`, `#group-2`, `#group-17`,
+      `#nitrogen-sulfur`, `#organic-introduction`, `#hydrocarbons`, `#halogen-compounds`, `#hydroxy-compounds`, `#carbonyl-compounds`, `#carboxylic-acids`, `#nitrogen-compounds`,
+      `#polymerisation`, `#organic-synthesis`, `#analytical-techniques`. 81 original SVG figures (≤ 430 wide), 82 worked examples, 163 practice questions, a checklist per topic.
+      Same markup as the Biology page plus `.nuc` (mass number over atomic number). Values follow the syllabus Data section (bond energies, electronegativities). Independently
+      reviewed against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
     - `resources/a-level-biology-key-definitions/` (written Dec 2026, was a hidden stub): 148 original AS definitions, one `div.fx` each inside `h2 id` = the notes
       section id; "Hide definitions" / "Hide terms" self-test, print layout. If the count changes, update the intro, meta description, hub card and DEPLOY.md. Add A2 terms in stage 3.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;

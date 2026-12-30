@@ -57,6 +57,8 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Full resource page (all 21 topics, sidebar-navigated)
 │   ├── as-biology-notes/
 │   │   └── index.html                          — Full resource page (Cambridge 9700 AS Level, 11 topics, exam guide with Paper 3 and maths skills)
+│   ├── as-chemistry-notes/
+│   │   └── index.html                          — Full resource page (Cambridge 9701 AS Level, 22 topics, exam guide with Paper 3 and maths skills)
 │   ├── igcse-english-writing-forms/
 │   │   └── index.html                          — Full resource page (sidebar-navigated notes)
 │   ├── a-level-biology-key-definitions/
