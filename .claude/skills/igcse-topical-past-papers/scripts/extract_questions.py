@@ -35,8 +35,8 @@ def find_start(t, n, pos):
     # The number may be followed by 2+ spaces, by one space when it has two digits ('10 Carbon-14 …'), or stand alone
     # on its line with the text on the next line. (Page numbers are indented, so JUNK_LINE drops them first.)
     # '(a)' must open a sentence or a sub-part; dichotomous-key rows ('2 (a) two or more teeth') are lower case.
-    direct = re.compile(rf'^[ \t]*{n}\s+(?=\(a\)\s*[A-Z0-9‘“"(])', re.M)
-    prose = re.compile(rf'^[ \t]*{n}(?:[ \t]{{2,}}|(?<=\d\d) |[ \t]*\n[ \t]*)(?=[A-Za-z‘“"])', re.M)
+    direct = re.compile(rf'^[ \t]*{n}\s*(?=\(a\)\s*[A-Z0-9‘“"(])', re.M)
+    prose = re.compile(rf'^[ \t]*{n}(?:[ \t]{{2,}}|(?<=\d\d) |[ \t]*\n[ \t]*)(?=[A-Za-z‘“"]|\d-[A-Z])', re.M)
     first_a = re.compile(r'^[ \t]*(?:\d{1,2}[ \t]+)?\(a\)', re.M)
     m = direct.search(t, pos)
     cands, k = [], pos
@@ -91,6 +91,11 @@ def parse_question(body):
                 stem = body[:m.start()]
             letter, roman, last, letter_stem = m.group(1), None, m.end(), ''
         elif m.group(2):
+            # '(iv)' right after a ')' is a new part only when that ')' closed the part letter: '(b) (i) …' is,
+            # 'stereoisomers in (d)(iv)' inside a sentence is not.
+            line_start = body.rfind('\n', 0, m.start()) + 1
+            if body[line_start:m.start()].strip() and body[last:m.start()].strip():
+                continue
             if roman is None and letter:
                 letter_stem = body[last:m.start()]
             roman, last = m.group(2), m.end()

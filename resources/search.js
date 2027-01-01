@@ -116,7 +116,11 @@
                     'igcse-english-writing-forms': 'English', 'as-biology-notes': 'A Level Biology',
                     'a2-biology-notes': 'A Level Biology',
                     'as-chemistry-notes': 'A Level Chemistry',
-                    'a2-chemistry-notes': 'A Level Chemistry' }[location.pathname.split('/').filter(Boolean).slice(-1)[0]];
+                    'a2-chemistry-notes': 'A Level Chemistry',
+                    'as-biology-past-papers': 'A Level Biology',
+                    'a2-biology-past-papers': 'A Level Biology',
+                    'as-chemistry-past-papers': 'A Level Chemistry',
+                    'a2-chemistry-past-papers': 'A Level Chemistry' }[location.pathname.split('/').filter(Boolean).slice(-1)[0]];
     var wrap = document.createElement('div');
     wrap.className = 'sr-wrap';
     wrap.innerHTML = '<input class="sr-input" type="search" placeholder="Search these notes…" aria-label="Search these notes"><div class="sr-results" hidden></div>';
