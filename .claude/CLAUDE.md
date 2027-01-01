@@ -209,7 +209,7 @@ it sets how to plan, split the work into steps, check the result in a browser an
   - Notes additions, Dec 2026: Economics Topic 4 got 9 SVGs and Accounting 10 (at least one in Topics 1–6); 13 Chemistry and 12 Physics worked
     examples; 8 "Weigh it up" h4 boxes in Business, most with a "Judgement in action" example.
   - **A Level notes** (Cambridge International, owner asked Dec 2026; four stages: 1 AS Biology, 2 AS Chemistry 9701, 3 A2 Biology, 4 A2 Chemistry; AS and A2 on
-    separate pages; show the owner after each stage. No past papers, quizzes or flashcards yet). Hub cards use data-level "A Level"; its filter button is back.
+    separate pages; show the owner after each stage. Topical past papers added Jan 2027, see below; no quizzes or flashcards yet). Hub cards use data-level "A Level"; its filter button is back.
     - `resources/as-biology-notes/` (stage 1, Dec 2026; **9700**, labelled exams 2025–2030: the 2025–2027 and 2028–2030 syllabuses, both version 2, have the same
       learning outcomes and papers). `#exam-guide` (P1 1h15 40 MCQ 31%, P2 1h15 60 marks 46%, P3 2h 40 marks 23% of AS; 17 command words; Paper 3 practical and
       maths skills), then 11 topics in syllabus order: `#cell-structure`, `#biological-molecules`, `#enzymes`, `#membranes-transport`, `#mitotic-cell-cycle`,
@@ -234,6 +234,11 @@ it sets how to plan, split the work into steps, check the result in a browser an
       `#group-2`, `#transition-elements`, `#organic-introduction`, `#arenes`, `#halogen-compounds`, `#hydroxy-compounds`, `#carboxylic-acids`, `#nitrogen-compounds`, `#polymerisation`,
       `#organic-synthesis`, `#analytical-techniques`. 79 original SVG figures (≤ 430 wide), 76 worked examples, 87 practice questions, a checklist per topic. Same markup as the AS page.
       E° values, NMR shifts and other data follow the syllabus Data section. Independently reviewed against the syllabus. Built from fragments outside the repo; edit the page HTML directly now.
+    - **A Level topical past papers** (Jan 2027, owner asked), one page each, same CSS/JS and answer buttons as `igcse-chemistry-past-papers`: `resources/as-biology-past-papers/` (135 questions,
+      Paper 2), `a2-biology-past-papers/` (114, Paper 4), `as-chemistry-past-papers/` (192, Paper 2), `a2-chemistry-past-papers/` (165, Paper 4). Real 9700/9701 questions 2022–2025, verbatim + cited,
+      original answers checked against the mark schemes and independently reviewed. Sections `#pp-unitN` (N = syllabus topic number), h3 `pp-N-n`. Each notes topic has `a.pp-link-box`es (top and `.end`) to its
+      unit. "Note:" lines under a question are ours, not Cambridge's. Questions needing photos or detailed graphs were left out. Examiner reports exist only for 2022, 2023 and F/M 2025, so other
+      questions make no claim about what students usually do. The question counts also appear on the hub cards, in DEPLOY.md and in the notes boxes. Papers 1, 3 and 5 are not covered. Edit the page HTML directly now.
     - `resources/a-level-biology-key-definitions/` (written Dec 2026, was a hidden stub): 303 original AS and A2 definitions, one `div.fx` each inside `h2 id` = the notes
       section id; "Hide definitions" / "Hide terms" self-test, print layout. If the count changes, update the intro, meta description, hub card and DEPLOY.md.
 - `marking/` — paid past-paper marking page: full past papers (Chem/Phys/Bio/Maths) RM10–30 per paper, cheaper in batches;

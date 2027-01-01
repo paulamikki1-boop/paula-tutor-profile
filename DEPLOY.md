@@ -63,6 +63,14 @@ This site is deployed as a collection of static HTML files. No build step is req
 │   │   └── index.html                          — Full resource page (Cambridge 9701 AS Level, 22 topics, exam guide with Paper 3 and maths skills)
 │   ├── a2-chemistry-notes/
 │   │   └── index.html                          — Full resource page (Cambridge 9701 A2, topics 23–37, exam guide for Papers 4 and 5)
+│   ├── as-biology-past-papers/
+│   │   └── index.html                          — Topical Past Papers (9700 Paper 2, 135 questions by topic; each topic links back to its notes)
+│   ├── a2-biology-past-papers/
+│   │   └── index.html                          — Topical Past Papers (9700 Paper 4, 114 questions by topic; each topic links back to its notes)
+│   ├── as-chemistry-past-papers/
+│   │   └── index.html                          — Topical Past Papers (9701 Paper 2, 192 questions by topic; each topic links back to its notes)
+│   ├── a2-chemistry-past-papers/
+│   │   └── index.html                          — Topical Past Papers (9701 Paper 4, 165 questions by topic; each topic links back to its notes)
 │   ├── igcse-english-writing-forms/
 │   │   └── index.html                          — Full resource page (sidebar-navigated notes)
 │   ├── a-level-biology-key-definitions/
