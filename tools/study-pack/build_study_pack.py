@@ -8,6 +8,8 @@ Makes, from resources/igcse-<subject>-notes/index.html (notes only; past-paper s
   2 Detailed Notes/         - one PDF per section (Exam Guide, each topic, Illustrated Examples), spacious, own cover
   3 Obsidian Vault/         - one Markdown note per section, Start Here index, [[links]], #supplement tags, diagrams as PNG
   READ ME FIRST.txt         - what each file is and how to open it
+For A Level pages use as-biology, a2-biology, as-chemistry or a2-chemistry: same pack, no Supplement wording, and the
+practice-question answers move from "Show answer" buttons to an answers box at the end of each topic.
 and zips them as IGCSE-<Subject>-Study-Pack.zip. Every PDF page carries "© Paula" + "personal use only" and a faint
 watermark; PDFs open without a password, with copying/editing switched off (random owner password, not stored).
 Nothing in the pack mentions or links to the free website. Wording is not changed (format conversion only).
@@ -32,14 +34,23 @@ a = ap.parse_args()
 OUT = os.path.abspath(os.path.expanduser(a.out))
 if OUT == REPO or OUT.startswith(REPO + os.sep):
     sys.exit('--out must be outside the repository (the pack is a paid product)')
-SLUG = f'igcse-{a.subject}-notes'
+AL = re.match(r'(as|a2)-', a.subject)                       # A Level page (as-biology, a2-chemistry ...)
+SLUG = f'{a.subject}-notes' if AL else f'igcse-{a.subject}-notes'
 page = open(os.path.join(REPO, 'resources', SLUG, 'index.html')).read()
 soup = BeautifulSoup(page, 'lxml')
-SUBJECT = re.sub(r'^IGCSE\s+|\s+Notes$', '', soup.select_one('.sidebar h1').get_text(strip=True))   # Chemistry
+SUBJECT = re.sub(r'^IGCSE\s+|\s+Notes$|(?<=^AS) Level', '', soup.select_one('.sidebar h1').get_text(strip=True))   # Chemistry
 SYL = soup.select_one('.sidebar .syllabus').get_text(' ', strip=True).replace('·', '·')            # Cambridge IGCSE 0620 · 2026–2028 Syllabus
-CODE = re.search(r'\b0\d{3}\b', SYL).group(0)
+CODE = re.search(r'\b[09]\d{3}\b', SYL).group(0)
 YEARS = (re.search(r'\d{4}\D\d{4}', SYL) or re.search(r'\d{4}', SYL)).group(0)
-PACK = f'IGCSE-{SUBJECT.replace(" ", "-")}-Study-Pack'
+if AL:                                                      # SUBJECT is 'AS Biology' or 'A2 Biology' here
+    LEVEL, FULL = 'A Level', SUBJECT
+    BOARD = f'Cambridge International {"AS Level" if AL.group(1) == "as" else "A Level"} {SUBJECT[3:]} {CODE}'
+    FOR = f'for exams in {YEARS}'
+else:
+    LEVEL, FULL = 'IGCSE', f'IGCSE {SUBJECT}'
+    BOARD = f'Cambridge IGCSE {SUBJECT} {CODE}'
+    FOR = f'{YEARS} syllabus'
+PACK = f'{FULL.replace(" ", "-")}-Study-Pack'
 ROOT = os.path.join(OUT, PACK)
 if os.path.exists(ROOT):
     shutil.rmtree(ROOT)
@@ -54,6 +65,26 @@ for sec in soup.select('div.section'):
         continue
     for x in sec.select('a.pp-link-box, .licence-line'):
         x.decompose()
+    # A Level practice questions: answers sit behind a button on the website, so on paper they go at the end of the topic
+    tries = sec.select('.try')
+    if sum(1 for x in tries if x.select('details')) > 1:
+        sys.exit(f'{sid}: more than one practice set; answer numbers would clash')
+    for x in tries:
+        ol = x.find('ol')
+        if not x.select('details'):
+            continue
+        ans = BeautifulSoup('<div class="answers"><h4>Answers to the practice questions</h4><ol></ol></div>', 'lxml').select_one('.answers')
+        for li in ol.find_all('li', recursive=False):
+            d_ = li.find('details', recursive=False)
+            new = Tag(name='li')
+            if d_ is None:
+                sys.exit(f'{sid}: a practice question has no answer')
+            d_.summary.decompose()
+            for k in list(d_.children):
+                new.append(k.extract())
+            d_.decompose()
+            ans.ol.append(new)
+        sec.append(ans)
     title = sec.select_one('.section-header h2').get_text(' ', strip=True)
     badge = sec.select_one('.section-header .form-badge')
     m = re.match(r'Topic (\d+)', badge.get_text(strip=True)) if badge else None
@@ -66,7 +97,7 @@ extra = 0
 for s in sections:
     if s['num'] is None:
         if sections.index(s) == 0 or not any(t['num'] for t in sections[:sections.index(s)]):
-            s['n'] = 0
+            s['n'] = sections.index(s) if AL else 0          # A2 has two sections before Topic 12 or 23
         else:
             extra += 1; s['n'] = last + extra
     else:
@@ -129,11 +160,26 @@ body { margin: 0; }
 .toc li .pg { font-family: 'DM Mono', monospace; color: #5d6b80; }
 .toc .key { margin-top: 18px; font-size: 13px; color: #5d6b80; line-height: 1.6; }
 '''
+ANSWERS = '''
+.try .mk { white-space: nowrap; }
+.answers { background: var(--mint); border: 1px solid var(--line); padding: 14px 22px; margin: 24px 0 16px; break-before: auto; }
+.answers h4 { margin-top: 0; }
+.answers ol { margin: 0 0 0 22px; }
+.answers > ol > li { padding: 3px 0; break-inside: avoid; }
+.answers > ol > li::marker { font-weight: 700; }
+.answers ul { margin: 2px 0; padding-left: 20px; list-style: disc; }
+.answers li p { margin: 2px 0; }
+.pack .try > ol > li, .pack .formula-box, .pack .step { break-inside: avoid; }
+.answers ul:has(> li:only-child) { list-style: none; padding-left: 0; }
+.pack thead { display: table-header-group; break-inside: avoid; }          /* repeat table headings on the next page */
+.pack tbody tr:first-child, .pack tbody tr:last-child { break-before: avoid; }
+.pack .table-wrap:not(:has(tbody tr:nth-child(8))), .pack .example-block, .pack .checklist { break-inside: avoid; }
+''' if AL else ''
 COMPACT = '.pack { font-size: 14px; } .pack .section-header { margin-bottom: 14px; } .pack p, .pack li { line-height: 1.5; }'
 DETAILED = '.pack .section { break-before: auto; } .pack p, .pack li { line-height: 1.75; } .pack h3 { margin-top: 34px; }'
 
 def doc_html(body, extra_css):
-    return (f'<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><style>{FONTCSS}\n{style}\n{PRINT}\n{extra_css}</style>'
+    return (f'<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><style>{FONTCSS}\n{style}\n{PRINT}\n{ANSWERS}{extra_css}</style>'
             f'</head><body><main class="main pack">{body}</main></body></html>')
 
 def cover(kicker, title, sub):
@@ -144,9 +190,10 @@ def cover(kicker, title, sub):
 def toc(pages=None):
     rows = ''.join(f'<li><span class="no">{s["n"]:02d}</span><a class="t" href="#sec-{s["id"]}">{html.escape(s["title"])}</a>'
                    f'<span class="pg">{pages[i] if pages else "00"}</span></li>' for i, s in enumerate(sections))
-    return (f'<div class="toc"><h2>Contents</h2><ol>{rows}</ol><p class="key"><strong>Supplement</strong> = Extended tier only '
-            f'(Papers 2 and 4). <strong>Background</strong> = useful context beyond the {YEARS} syllabus, not examined. '
-            f'Tip boxes are examiner tips; red boxes are common mistakes; tick the checklist at the end of each topic.</p></div>')
+    return (f'<div class="toc"><h2>Contents</h2><ol>{rows}</ol><p class="key">' + ('' if AL else '<strong>Supplement</strong> = Extended tier only '
+            '(Papers 2 and 4). ') + f'<strong>Background</strong> = useful context beyond the {YEARS} syllabus, not examined. '
+            f'Tip boxes are examiner tips; red boxes are common mistakes; tick the checklist at the end of each topic.'
+            + (' Answers to the practice questions are at the end of each topic.' if AL else '') + '</p></div>')
 
 NODE = r'''
 const { chromium } = require('playwright');
@@ -189,12 +236,12 @@ def finish_pdf(path, title, skip_first=True):
         if skip_first and i == 0:
             continue
         w, h = pg.rect.width, pg.rect.height
-        pg.insert_text((w / 2 - 150, h / 2 + 40), '© Paula · IGCSE Tutor', fontsize=34, color=(0.04, 0.09, 0.16),
+        pg.insert_text((w / 2 - 150, h / 2 + 40), f'© Paula · {LEVEL} Tutor', fontsize=34, color=(0.04, 0.09, 0.16),
                        fill_opacity=0.045, stroke_opacity=0.045, morph=(fitz.Point(w / 2, h / 2), fitz.Matrix(-30)))
         pg.insert_text((36, h - 18), FOOT, fontsize=7.5, color=(0.36, 0.42, 0.5))
         lab = f'{i + 1} / {n}'
         pg.insert_text((w - 36 - fitz.get_text_length(lab, fontsize=8), h - 18), lab, fontsize=8, color=(0.36, 0.42, 0.5))
-    d.set_metadata({'title': title, 'author': 'Paula — IGCSE & A Level Tutor', 'subject': f'Cambridge IGCSE {SUBJECT} {CODE}',
+    d.set_metadata({'title': title, 'author': 'Paula — IGCSE & A Level Tutor', 'subject': BOARD,
                     'creator': 'Paula', 'producer': 'Paula'})
     perms = fitz.PDF_PERM_PRINT | fitz.PDF_PERM_PRINT_HQ | fitz.PDF_PERM_ACCESSIBILITY
     tmp = path + '.tmp'
@@ -230,7 +277,7 @@ def section_pages(path, first=0):
 # compact: two passes so the contents page shows real page numbers
 cname = f'1 {SUBJECT} {CODE} - Compact Revision Notes.pdf'
 cpath = os.path.join(ROOT, cname)
-cbody = lambda pages: (cover(f'Cambridge IGCSE {SUBJECT} {CODE} · {YEARS} syllabus', f'IGCSE {SUBJECT} Compact Revision Notes',
+cbody = lambda pages: (cover(f'{BOARD} · {FOR}', f'{FULL} Compact Revision Notes',
                              f'Every topic in one file: key ideas, definitions, equations, worked examples, diagrams, examiner tips and a checklist for each topic.')
                        + toc(pages) + ''.join(s['html'] for s in sections))
 chtml = os.path.join(work, 'compact.html')
@@ -243,7 +290,7 @@ pages = section_pages(cpath, first=2)
 d = fitz.open(cpath)
 d.set_toc([[1, f'{s["n"]:02d} {s["title"]}', p] for s, p in zip(sections, pages) if p])
 d.saveIncr(); d.close()
-finish_pdf(cpath, f'IGCSE {SUBJECT} {CODE} — Compact Revision Notes')
+finish_pdf(cpath, f'{FULL} {CODE} — Compact Revision Notes')
 
 # detailed: one PDF per section, own cover
 ddir = os.path.join(ROOT, '2 Detailed Notes')
@@ -251,13 +298,13 @@ os.makedirs(ddir)
 jobs = []
 for s in sections:
     h = os.path.join(work, f'd-{s["id"]}.html')
-    kick = f'Detailed Notes · Cambridge IGCSE {SUBJECT} {CODE}' + (f' · Topic {s["num"]}' if s['num'] else '')
+    kick = f'Detailed Notes · {BOARD}' + (f' · Topic {s["num"]}' if s['num'] else '')
     open(h, 'w').write(doc_html(cover(kick, s['title'], s['purpose']) + s['html'], DETAILED))
     s['pdf'] = os.path.join(ddir, f'{s["file"]}.pdf')
     jobs.append(dict(html=h, pdf=s['pdf'], scale=0.92, m='18mm', mb='20mm'))
 render(jobs)
 for s in sections:
-    finish_pdf(s['pdf'], f'IGCSE {SUBJECT} {CODE} — {s["title"]} (Detailed Notes)')
+    finish_pdf(s['pdf'], f'{FULL} {CODE} — {s["title"]} (Detailed Notes)')
 
 # ------------------------------------------------------------------ Obsidian vault
 VAULT = os.path.join(ROOT, f'3 {SUBJECT} {CODE} Obsidian Vault')
@@ -294,6 +341,15 @@ def inline(node):
         cls = ch.get('class') or []
         if ch.name == 'br':
             out.append('<br>')
+        elif 'fr' in cls:                                     # stacked fraction -> (top)/(bottom)
+            top, bot = [inline(x).strip() for x in ch.find_all('span', recursive=False)]
+            wrap = lambda x: f'({x})' if re.search(r'[\s+−×÷-]', x) else x
+            out.append(f'{wrap(top)}/{wrap(bot)}')
+        elif 'nuc' in cls:                                    # mass number over atomic number -> ⁵⁶₂₆
+            m_, z_ = [x.get_text(strip=True) for x in ch.find_all('span', recursive=False)]
+            out.append(script(m_, 'sup') + script(z_, 'sub'))
+        elif 'bar' in cls:
+            out.append(ch.get_text() + '\u0304')
         elif 'key-term' in cls:
             out.append(' *(Background)* ' if 'bg-term' in cls else ' *(Supplement)* #supplement ')
         elif ch.name in ('strong', 'b'):
@@ -317,14 +373,24 @@ def inline(node):
     return re.sub(r'[ \t]+', ' ', s)
 
 def cell(td):
-    parts = []
+    parts, run = [], []                        # text, <sub>, <strong> ... stay together as one line; only blocks start a new one
+    def flush():
+        if run:
+            holder = BeautifulSoup('<x></x>', 'lxml').x
+            for n in run:
+                holder.append(n.__copy__() if isinstance(n, Tag) else NavigableString(str(n)))
+            parts.append(inline(holder).strip())
+            run.clear()
     for ch in td.children:
-        if isinstance(ch, Tag) and ch.name in ('ul', 'ol'):
-            parts += ['• ' + inline(li).strip() for li in ch.find_all('li', recursive=False)]
-        elif isinstance(ch, Tag) and ch.name == 'p':
-            parts.append(inline(ch).strip())
+        if isinstance(ch, Tag) and ch.name in ('ul', 'ol', 'p', 'div'):
+            flush()
+            if ch.name in ('ul', 'ol'):
+                parts.extend('• ' + inline(li).strip() for li in ch.find_all('li', recursive=False))
+            else:
+                parts.append(inline(ch).strip())
         else:
-            parts.append(inline(BeautifulSoup(f'<x>{ch}</x>', 'lxml').x).strip() if isinstance(ch, Tag) else re.sub(r'\s+', ' ', str(ch)).strip())
+            run.append(ch)
+    flush()
     return '<br>'.join(p for p in parts if p).replace('|', '\\|')
 
 def figure(fig):
@@ -428,6 +494,23 @@ def blocks(el, depth=0):
                 t = sc.find('strong', recursive=False); body = sc.find('span', recursive=False)   # not the Supplement tag inside <strong>
                 L.append(f'{num.get_text(strip=True) if num else "-"}. {bold(t)} — {inline(body).strip() if body else ""}')
             L.append('')
+        elif cls == 'answers':                                # folded callout: click to open
+            L.append('> [!success]- Answers to the practice questions')
+            for i, li in enumerate(ch.ol.find_all('li', recursive=False)):
+                parts = []
+                for k in li.children:
+                    if isinstance(k, Tag) and k.name in ('ul', 'ol'):
+                        parts += [inline(x).strip() for x in k.find_all('li', recursive=False)]
+                    elif isinstance(k, Tag) and k.name == 'p':
+                        parts.append(inline(k).strip())
+                    elif str(k).strip():
+                        sys.exit(f'answer {i + 1}: unexpected content {str(k)[:60]}')
+                L.append(f'> {i + 1}. ' + (parts[0] if len(parts) == 1 else ''))
+                if len(parts) > 1:
+                    L += ['>     - ' + x for x in parts]
+            L.append('')
+        elif cls == 'formula-box':
+            L += [f'> {inline(ch).strip()}', '']
         elif cls == 'mnemonic':
             L += ['> ' + ' '.join(inline(sp).strip() for sp in ch.find_all('span', recursive=False)), '']
         else:
@@ -445,9 +528,9 @@ for i, s in enumerate(sections):
     L = [f'# {s["title"]}', '', f'*{s["badge"]}*', '', s['purpose'], '', ' · '.join(nav), ''] + blocks(s['el']) + ['---', ' · '.join(nav), '', f'*{FOOT}*', '']
     md = re.sub(r'\n{3,}', '\n\n', '\n'.join(L))
     open(os.path.join(VAULT, s['file'] + '.md'), 'w').write(md)
-idx = [f'# {SUBJECT} {CODE} - Start Here', '', f'**Cambridge IGCSE {SUBJECT} {CODE} · {YEARS} syllabus · Revision notes by Paula**', '',
+idx = [f'# {SUBJECT} {CODE} - Start Here', '', f'**{BOARD} · {FOR} · Revision notes by Paula**', '',
        '## Contents', ''] + [f'- [[{s["file"]}]]' for s in sections] + [
-       '', '## Key', '', '- *(Supplement)* and the tag #supplement = Extended tier only (Papers 2 and 4). Click the tag to list every Supplement section.',
+       '', '## Key', ''] + ([] if AL else ['- *(Supplement)* and the tag #supplement = Extended tier only (Papers 2 and 4). Click the tag to list every Supplement section.']) + [
        f'- *(Background)* = useful context beyond the {YEARS} syllabus; not examined.',
        '- Tip boxes = examiner tips · warning boxes = common mistakes · example boxes = worked examples · [ ] = checklist you can tick.', '',
        '## How to use these notes', '', '1. Work through one topic at a time; read the diagrams first.',
@@ -474,7 +557,7 @@ SAME_NOTES = ('All four contain the same notes (the interactive version adds the
               if a.with_html and PPQ else f'The {FORMATS} contain the same notes, so use whichever suits you.')
 HTML_OPEN = ('• Interactive Notes (.html): double-click it, or open it in Chrome, Safari or Edge. On a phone, open it from\n'
              '  the Files app and choose Chrome or Safari if asked. No internet needed.\n') if a.with_html else ''
-readme = f'''IGCSE {SUBJECT.upper()} STUDY PACK  ·  Cambridge IGCSE {SUBJECT} {CODE}  ·  {YEARS} syllabus
+readme = f'''{FULL.upper()} STUDY PACK  ·  {BOARD}  ·  {FOR}
 Written by Paula, IGCSE, GCSE & A Level Tutor (Kuala Lumpur)
 ==========================================================================================
 
@@ -483,8 +566,8 @@ Thank you for buying this pack! Here is what is inside and how to open each part
 WHAT'S INSIDE
 -------------
 • {cname}
-   All {len(sections)} sections in one PDF ({len(fitz.open(cpath))} pages): the exam guide, every syllabus topic and the
-   illustrated worked examples. Each topic starts on a new page; the contents page and the bookmarks are clickable.
+   All {len(sections)} sections in one PDF ({len(fitz.open(cpath))} pages): {'the exam guide and every syllabus topic, with worked' if AL else 'the exam guide, every syllabus topic and the'}
+   {'examples, practice questions and answers.' if AL else 'illustrated worked examples.'} Each topic starts on a new page; the contents page and the bookmarks are clickable.
    Best for: quick revision, printing, last-minute review.
 
 • 2 Detailed Notes (folder)
@@ -508,10 +591,10 @@ HOW TO OPEN THE FILES
 
 READING THE NOTES
 -----------------
-• "Supplement" marks Extended-tier content (Papers 2 and 4). Core students can skip it.
+{'• Practice questions come at the end of each topic, with the answers in a green box after the checklist.' if AL else '• "Supplement" marks Extended-tier content (Papers 2 and 4). Core students can skip it.'}
 • "Background" marks useful context beyond the {YEARS} syllabus; it is not examined.
 • Blue boxes are examiner tips, red boxes are common mistakes, and every topic ends with a checklist.
-• The notes follow the Cambridge IGCSE {SUBJECT} {CODE} syllabus for examination in {YEARS.replace("–", " to ").replace("-", " to ")}.
+• The notes follow the {BOARD} syllabus for examination in {YEARS.replace("–", " to ").replace("-", " to ")}.
 
 PLEASE NOTE
 -----------
@@ -548,7 +631,7 @@ for dp, dn, fn in os.walk(ROOT):
         if re.search(r'github\.io|paulamikki1-boop|free (notes|revision)|resources/|/marking|marking (page|service)|'
                      r'get (it|this|your \w+) marked|payhip', txt, re.I):
             bad.append(f)
-        if re.search(r'UCLES|\b0\d{3}/\d{2}/[A-Z]/[A-Z]/\d{2}\b|Topical Past Papers', txt):
+        if re.search(r'UCLES|\b[09]\d{3}/\d{2}/[A-Z]/[A-Z]/\d{2}\b|Topical Past Papers', txt):
             leak.append(f)                                    # past papers must stay out of the pack
 print(f'{zpath}  ({os.path.getsize(zpath) // 1024} KB)')
 print(f'compact: {len(fitz.open(cpath))} pages; detailed: {len(sections)} PDFs, {total_pages} pages; vault: {len(sections) + 1} notes, {len(fig_files)} diagrams')

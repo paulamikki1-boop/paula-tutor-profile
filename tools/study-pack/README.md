@@ -5,6 +5,10 @@ pip install pymupdf beautifulsoup4 lxml
 python3 tools/study-pack/build_study_pack.py chemistry --out <folder outside the repo>
 ```
 
+For A Level use `as-biology`, `a2-biology`, `as-chemistry` or `a2-chemistry` (packs `AS-Biology-Study-Pack` etc.). Differences: no
+Supplement wording, practice-question answers move from the website's "Show answer" buttons to an answers box at the end of each topic
+(a folded callout in Obsidian), and table headings repeat across pages. Run several subjects at the same time; each takes under a minute.
+
 Builds `IGCSE-<Subject>-Study-Pack/` and `.zip` from the **live notes page** (`resources/igcse-<subject>-notes/`), so the
 pack always matches the checked website notes:
 

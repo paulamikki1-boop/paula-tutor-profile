@@ -298,6 +298,11 @@ Sold as two products per subject, delivered as zips to the owner (not in this re
   destinations (text search put short titles like "Enzymes" on the wrong page). The website check ignores ordinary
   "marking point" wording and also flags past-paper material (UCLES, paper references).
 
+- **A Level packs (Jan 2027):** the study pack builder also takes `as-biology`, `a2-biology`, `as-chemistry`, `a2-chemistry`. Owner decided: sell AS,
+  A2 and a bundle of both per subject; past papers left out. AS Biology is the sample shown first; prices suggested, not yet confirmed.
+  Obsidian tables with formulas (`H₂O` split over three lines) were fixed in the builder on 1 Jan 2027, so the Chemistry and Biology packs and the
+  Order Maker built before then need rebuilding.
+
 ## Offline personal copies (selling on Shopee)
 - `tools/offline-edition/make_offline.py <subject> --buyer "Name" --order N --out <folder outside repo>` makes one
   self-contained HTML file per buyer (works offline, embedded DM fonts, notes + past papers merged, no password).
